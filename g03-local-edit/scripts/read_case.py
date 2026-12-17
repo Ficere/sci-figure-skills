@@ -105,6 +105,17 @@ def suggest_canonical(case, json_inputs, capability):
 
     def harvest_nodes(obj, path=""):
         if isinstance(obj, dict):
+            keys = {str(k).lower(): k for k in obj}
+            idk = next((keys[k] for k in ("id", "node_id", "key", "uid") if k in keys), None)
+            labk = next((keys[k] for k in ("label", "name", "title", "text", "label_en",
+                                           "label_zh", "display", "caption") if k in keys), None)
+            if idk is not None and labk is not None and isinstance(obj.get(idk), str) \
+                    and isinstance(obj.get(labk), str):
+                nid, lab = obj[idk], obj[labk]
+                if nid not in node_labels and len(lab) < 160:
+                    node_labels[nid] = lab
+                    node_order.append(nid)
+                return
             # dict id -> label
             if obj and all(isinstance(v, str) for v in obj.values()) and \
                     any(isinstance(k, str) and re.match(r"^[A-Za-z_][\w\-]*$", k) for k in obj):
@@ -112,6 +123,7 @@ def suggest_canonical(case, json_inputs, capability):
                     if k not in node_labels and len(v) < 120:
                         node_labels[k] = v
                         node_order.append(k)
+                return
             for k, v in obj.items():
                 harvest_nodes(v, path + "/" + str(k))
         elif isinstance(obj, list):
@@ -139,8 +151,9 @@ def suggest_canonical(case, json_inputs, capability):
                 ids.append(x)
         label = pick(e, EDGE_LABEL_KEYS)
         dir_field = pick(e, ("direction", "bidirectional", "directed", "arrow"))
-        style = pick(e, ("style", "line_style", "arrow_style", "relation_style"))
-        st = style_from(style or dir_field or "", "arrow")
+        style = pick(e, ("style", "line_style", "arrow_style", "relation_style",
+                         "relation_type", "type"))
+        st = style_from(style or dir_field or label or "", "arrow")
         if isinstance(dir_field, bool) and dir_field is True:
             st = "both"
         if isinstance(dir_field, str) and dir_field.lower() in ("both", "two-way", "bidirectional"):

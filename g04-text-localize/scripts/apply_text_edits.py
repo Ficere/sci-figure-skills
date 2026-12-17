@@ -81,30 +81,34 @@ def mode_colour(region, quant=16):
 
 
 def resolve_font_rule(font_rules, text):
-    """Pick a font path from font_rules.json hints (best effort)."""
+    """Pick a font path from font_rules.json hints (best effort, glyph-checked)."""
     if not isinstance(font_rules, dict):
         return ""
     cjk = figlib.has_cjk(text)
+    sample = "\u56fe" if cjk else "A"
+
+    def usable(p):
+        return bool(p) and figlib.glyph_ok(str(p), sample)
+
     keys = ["cjk_font", "chinese_font", "zh_font", "font_cjk"] if cjk else \
         ["latin_font", "english_font", "en_font", "font_latin"]
     for k in keys:
         v = font_rules.get(k)
         if v:
-            p = v if Path(str(v)).exists() else figlib.fc_match(str(v))
-            if p:
-                return p
+            pth = v if Path(str(v)).exists() else figlib.fc_match(str(v))
+            if usable(pth):
+                return str(pth)
     for k in ("font", "font_family", "font_path", "font_file", "family"):
         v = font_rules.get(k)
         if isinstance(v, dict):
             v = v.get("cjk" if cjk else "latin") or v.get("zh" if cjk else "en") or v.get("default")
         if v:
-            p = str(v)
-            if Path(p).exists():
-                return p
-            hit = figlib.fc_match(p)
-            if hit:
+            pth = str(v)
+            hit = pth if Path(pth).exists() else figlib.fc_match(pth)
+            if usable(hit):
                 return hit
     return ""
+
 
 
 def main():

@@ -137,6 +137,11 @@ def fc_match(query):
     return _fc_match(query)
 
 
+def glyph_ok(path, ch="A"):
+    """Public wrapper: does the font at `path` contain a real glyph for ch?"""
+    return bool(path) and os.path.exists(path) and _glyph_ok(path, ch)
+
+
 def _iter_font_files(roots, max_depth=4):
     seen = 0
     for root in roots:
