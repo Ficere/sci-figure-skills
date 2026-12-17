@@ -1,0 +1,2 @@
+https://github.com/Ficere/sci-figure-skills/tree/main/g04-text-localize
+SKILL.md
