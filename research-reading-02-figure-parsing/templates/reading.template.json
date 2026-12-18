@@ -1,0 +1,77 @@
+{
+  "case_id": "<from case.json>",
+  "status": "answered",
+  "figures": [
+    {
+      "source_id": "artifacts/<case>-fig1.png",
+      "sha256": "<from inventory.json>",
+      "figure_label": "Figure 1 panel (a)",
+      "kind": "line_plot",
+      "quantitative": true,
+      "confidence": "medium",
+      "axes": [
+        {"name": "x", "label": "<axis title as shown>", "scale": "linear", "unit": "<unit or empty>", "unit_status": "stated", "tick_step": "<if readable>"},
+        {"name": "y", "label": "<axis title as shown>", "scale": "log", "unit": "<unit or empty>", "unit_status": "not_stated", "note": "<e.g. tick labels only; no unit printed>", "tick_step": "<if readable>"}
+      ],
+      "series": [
+        {
+          "name": "<legend / series name>",
+          "legend": "<color/line style or 'no legend box'>",
+          "points": [
+            {"x": 0.0, "y": 0.0, "y_error": 0.0, "note": "<optional>",
+             "evidence": {"method": "tick-read", "location": "panel (a) x tick ..., y tick ..."}}
+          ],
+          "trend": "<optional summary of trend>"
+        }
+      ],
+      "features": [
+        {"name": "<scale bar / peak / significance mark / panel label>", "value": "<value>", "unit": "<unit>",
+         "evidence": {"location": "<panel/location>"}, "note": "<optional>"}
+      ],
+      "qualitative_reading": "<>=10 chars: what the figure shows and under what conditions>",
+      "evidence": [{"location": "panel (a) plot area", "what": "<what was read and how>"}],
+      "limitations": ["<e.g. no error bars drawn; overlapping curves at x=...>"]
+    },
+    {
+      "source_id": "artifacts/<case>-fig2.png",
+      "sha256": "<from inventory.json>",
+      "figure_label": "Figure 2",
+      "kind": "photograph",
+      "quantitative": false,
+      "not_quantitative_reason": "<e.g. photograph of specimen; no axes or scale bar>",
+      "confidence": "high",
+      "qualitative_reading": "<what is visible: objects, labels, condition>",
+      "evidence": [{"location": "full image", "what": "<visible features>"}],
+      "limitations": []
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "<C01-P003>",
+      "caption_or_source": "<table title if present>",
+      "columns": ["<header 1>", "<header 2>"],
+      "rows": [["<cell>", "<cell>"]],
+      "units": "<optional>",
+      "notes": "<conditions/groups/footnotes>"
+    }
+  ],
+  "claims": [
+    {"claim_id": "K01", "claim": "<conclusion sentence>", "kind": "direct_read",
+     "source_id": "<table id or image path>", "location": "<row/column or panel/axis>",
+     "quote": "<verbatim cell text when source is a table>", "reading_method": "table_literal",
+     "uncertainty": "<range/±>"},
+    {"claim_id": "K02", "claim": "<conclusion sentence>", "kind": "direct_read",
+     "source_id": "artifacts/<case>-fig1.png", "location": "panel (a) x=..., y=...",
+     "evidence": "<what is visible>", "reading_method": "pixel_calibrated",
+     "uncertainty": "<± range>"},
+    {"claim_id": "K03", "claim": "<inferred conclusion>", "kind": "inferred",
+     "source_id": "artifacts/<case>-fig1.png", "location": "<panel/row>", "basis": "<observations supporting the inference>"},
+    {"claim_id": "K04", "claim": "<what cannot be determined>", "kind": "cannot_determine",
+     "source_id": "artifacts/<case>-fig1.png", "location": "<panel/row>", "why_not": "<missing information>"}
+  ],
+  "uncertainties": ["<unreported error bars / missing unit / unprovided figure / table-vs-text conflict>"],
+  "unprovided_figures": [
+    {"figure": "<Figure N>", "reason": "<caption only; no image supplied in the package>"}
+  ],
+  "contract_fields": {}
+}

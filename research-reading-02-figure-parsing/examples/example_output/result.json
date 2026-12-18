@@ -1,0 +1,219 @@
+{
+  "case_id": "SYN-C01",
+  "status": "answered",
+  "skill": "research-figure-reading",
+  "generated_at": "2026-12-18T23:51:56Z",
+  "result": {
+    "domain": "增材制造：合成应力-应变图与力学性能表（示例）",
+    "summary": {
+      "figures": 1,
+      "tables": 2,
+      "claims": 5,
+      "unprovided": 1,
+      "direct_read": 3,
+      "inferred": 1,
+      "cannot_determine": 1
+    },
+    "figures": [
+      {
+        "source_id": "artifacts/SYN-fig1.png",
+        "sha256": "2e9dcb841eb1715d8c9fe357e15720d74ac32b19a96302d1ef0eaf7e76beada1",
+        "figure_label": "Figure 1 (synthetic stress-strain plot)",
+        "kind": "line_plot",
+        "quantitative": true,
+        "confidence": "medium",
+        "axes": [
+          {
+            "name": "x",
+            "label": "Strain (%)",
+            "scale": "linear",
+            "unit": "%",
+            "unit_status": "stated",
+            "tick_step": "2"
+          },
+          {
+            "name": "y",
+            "label": "Stress (MPa)",
+            "scale": "linear",
+            "unit": "MPa",
+            "unit_status": "stated",
+            "tick_step": "2"
+          }
+        ],
+        "series": [
+          {
+            "name": "synthetic curve",
+            "legend": "single solid blue line (no legend box in image)",
+            "points": [
+              {
+                "x": 2,
+                "y": 2,
+                "evidence": {
+                  "method": "pixel-calibrated",
+                  "location": "panel (a) pixel (92,164) ~ tick 2,2"
+                }
+              },
+              {
+                "x": 5,
+                "y": 5,
+                "evidence": {
+                  "method": "pixel-calibrated",
+                  "location": "panel (a) pixel (170,110) ~ tick 5,5"
+                }
+              },
+              {
+                "x": 8,
+                "y": 8,
+                "evidence": {
+                  "method": "pixel-calibrated",
+                  "location": "panel (a) pixel (248,56) ~ tick 8,8"
+                }
+              }
+            ]
+          }
+        ],
+        "features": [
+          {
+            "name": "curve endpoints",
+            "value": "(0,0) to (10,10)",
+            "evidence": {
+              "location": "panel (a) axes corners"
+            }
+          }
+        ],
+        "qualitative_reading": "A single solid line rises linearly from (0,0) to (10,10); tick spacing is uniform on both axes; no error bars or annotations are visible.",
+        "evidence": [
+          {
+            "location": "panel (a) plot area",
+            "what": "three points read against tick marks; axes endpoints at pixel (40,200) and (300,20)"
+          }
+        ],
+        "limitations": [
+          "no error bars visible",
+          "pixel reading approximate (+/-0.2 units)"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "table_id": "SYN-P001",
+        "caption_or_source": "Table 1. Mechanical properties of specimens",
+        "columns": [
+          "Specimen",
+          "Tensile strength (MPa)",
+          "Elongation (%)"
+        ],
+        "rows": [
+          [
+            "PLA",
+            "45.2",
+            "3.1"
+          ],
+          [
+            "ABS",
+            "32.7",
+            "8.4"
+          ],
+          [
+            "PETG",
+            "50.1",
+            "4.2"
+          ]
+        ],
+        "units": "MPa; %",
+        "notes": "copied verbatim from material.json"
+      },
+      {
+        "table_id": "SYN-P002",
+        "caption_or_source": "Table 2. Surface roughness",
+        "columns": [
+          "Specimen",
+          "Ra (um)"
+        ],
+        "rows": [
+          [
+            "PLA",
+            "1.20"
+          ],
+          [
+            "ABS",
+            "2.35"
+          ],
+          [
+            "PETG",
+            "1.75"
+          ]
+        ],
+        "units": "um",
+        "notes": "copied verbatim from material.json"
+      }
+    ],
+    "report": "reading_report.md"
+  },
+  "claims": [
+    {
+      "claim_id": "K01",
+      "claim": "Table 1 reports PLA tensile strength 45.2 MPa.",
+      "kind": "direct_read",
+      "source_id": "SYN-P001",
+      "location": "row 1, column 'Tensile strength (MPa)'",
+      "quote": "45.2",
+      "reading_method": "table_literal",
+      "uncertainty": "last digit per source table"
+    },
+    {
+      "claim_id": "K02",
+      "claim": "The plotted line passes through stress 5 MPa at strain 5% (synthetic).",
+      "kind": "direct_read",
+      "source_id": "artifacts/SYN-fig1.png",
+      "location": "panel (a) x tick 5, y tick 5",
+      "evidence": "line crosses the grid position x=170 px, y=110 px",
+      "reading_method": "pixel_calibrated",
+      "uncertainty": "+/-0.3 MPa from +/-0.5 px calibration"
+    },
+    {
+      "claim_id": "K03",
+      "claim": "The plotted stress increases monotonically with strain in the synthetic figure.",
+      "kind": "inferred",
+      "source_id": "artifacts/SYN-fig1.png",
+      "location": "panel (a) full curve",
+      "basis": "three read points (2,2), (5,5), (8,8) lie on a straight line and the line has no visible reversal"
+    },
+    {
+      "claim_id": "K04",
+      "claim": "Uncertainty/error bars of the plotted curve cannot be determined from the image.",
+      "kind": "cannot_determine",
+      "source_id": "artifacts/SYN-fig1.png",
+      "location": "panel (a) plot area",
+      "why_not": "no error bars, replicates or uncertainty band are drawn in the supplied image"
+    },
+    {
+      "claim_id": "K05",
+      "claim": "ABS has the largest elongation (8.4%) in Table 1.",
+      "kind": "direct_read",
+      "source_id": "SYN-P001",
+      "location": "rows 1-3, column 'Elongation (%)'",
+      "quote": "8.4",
+      "reading_method": "table_literal",
+      "uncertainty": "none beyond table precision"
+    }
+  ],
+  "uncertainties": [
+    "Figure 1 has no error bars; pixel readings are approximate (+/-0.2 units)",
+    "Figure 2 is caption-only in the package; no pixels supplied"
+  ],
+  "unprovided_figures": [
+    {
+      "figure": "Figure 2",
+      "reason": "caption only in material text; no image supplied in the package"
+    }
+  ],
+  "artifacts": {
+    "report": "reading_report.md",
+    "figures": "figures.json",
+    "tables": "tables.json",
+    "claims": "claims.json",
+    "evidence": "evidence.json",
+    "run_notes": "run_notes.md"
+  }
+}

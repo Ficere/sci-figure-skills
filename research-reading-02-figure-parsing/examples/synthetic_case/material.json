@@ -1,0 +1,43 @@
+{
+  "material_version": "synthetic-2026-12-19",
+  "note": "SYNTHETIC case for pipeline demonstration only: all data are invented",
+  "source": {
+    "paper_id": "SYN-C01-PAPER",
+    "title": "Synthetic figure and table package (demo)",
+    "doi": "not assigned (synthetic)"
+  },
+  "text": {
+    "figure_captions": [
+      "Figure 1. Stress-strain curves of three specimens (synthetic image supplied as artifacts/SYN-fig1.png).",
+      "Figure 2. Numerical simulation snapshots (caption only; no image supplied in this synthetic package)."
+    ],
+    "methods": "Specimens were tested in uniaxial tension (synthetic description).",
+    "notes": "Figure 2 exists only as a caption in this synthetic package; no pixels are supplied."
+  },
+  "tables": [
+    {
+      "id": "SYN-P001",
+      "title": "Table 1. Mechanical properties of specimens",
+      "columns": ["Specimen", "Tensile strength (MPa)", "Elongation (%)"],
+      "rows": [
+        ["PLA", "45.2", "3.1"],
+        ["ABS", "32.7", "8.4"],
+        ["PETG", "50.1", "4.2"]
+      ],
+      "units": "MPa; %",
+      "notes": "Synthetic values; do not cite as real measurements."
+    },
+    {
+      "id": "SYN-P002",
+      "title": "Table 2. Surface roughness",
+      "columns": ["Specimen", "Ra (um)"],
+      "rows": [
+        ["PLA", "1.20"],
+        ["ABS", "2.35"],
+        ["PETG", "1.75"]
+      ],
+      "units": "um",
+      "notes": "Synthetic values."
+    }
+  ]
+}

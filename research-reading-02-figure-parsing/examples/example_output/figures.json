@@ -1,0 +1,94 @@
+{
+  "case_id": "SYN-C01",
+  "generated_at": "2026-12-18T23:51:56Z",
+  "required_images": [
+    {
+      "file": "artifacts/SYN-fig1.png",
+      "required_sha256": "2e9dcb841eb1715d8c9fe357e15720d74ac32b19a96302d1ef0eaf7e76beada1",
+      "exists": true,
+      "actual_sha256": "2e9dcb841eb1715d8c9fe357e15720d74ac32b19a96302d1ef0eaf7e76beada1",
+      "sha_match": true,
+      "ok": true
+    }
+  ],
+  "figures": [
+    {
+      "source_id": "artifacts/SYN-fig1.png",
+      "sha256": "2e9dcb841eb1715d8c9fe357e15720d74ac32b19a96302d1ef0eaf7e76beada1",
+      "figure_label": "Figure 1 (synthetic stress-strain plot)",
+      "kind": "line_plot",
+      "quantitative": true,
+      "confidence": "medium",
+      "axes": [
+        {
+          "name": "x",
+          "label": "Strain (%)",
+          "scale": "linear",
+          "unit": "%",
+          "unit_status": "stated",
+          "tick_step": "2"
+        },
+        {
+          "name": "y",
+          "label": "Stress (MPa)",
+          "scale": "linear",
+          "unit": "MPa",
+          "unit_status": "stated",
+          "tick_step": "2"
+        }
+      ],
+      "series": [
+        {
+          "name": "synthetic curve",
+          "legend": "single solid blue line (no legend box in image)",
+          "points": [
+            {
+              "x": 2,
+              "y": 2,
+              "evidence": {
+                "method": "pixel-calibrated",
+                "location": "panel (a) pixel (92,164) ~ tick 2,2"
+              }
+            },
+            {
+              "x": 5,
+              "y": 5,
+              "evidence": {
+                "method": "pixel-calibrated",
+                "location": "panel (a) pixel (170,110) ~ tick 5,5"
+              }
+            },
+            {
+              "x": 8,
+              "y": 8,
+              "evidence": {
+                "method": "pixel-calibrated",
+                "location": "panel (a) pixel (248,56) ~ tick 8,8"
+              }
+            }
+          ]
+        }
+      ],
+      "features": [
+        {
+          "name": "curve endpoints",
+          "value": "(0,0) to (10,10)",
+          "evidence": {
+            "location": "panel (a) axes corners"
+          }
+        }
+      ],
+      "qualitative_reading": "A single solid line rises linearly from (0,0) to (10,10); tick spacing is uniform on both axes; no error bars or annotations are visible.",
+      "evidence": [
+        {
+          "location": "panel (a) plot area",
+          "what": "three points read against tick marks; axes endpoints at pixel (40,200) and (300,20)"
+        }
+      ],
+      "limitations": [
+        "no error bars visible",
+        "pixel reading approximate (+/-0.2 units)"
+      ]
+    }
+  ]
+}

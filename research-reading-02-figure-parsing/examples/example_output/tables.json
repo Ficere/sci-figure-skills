@@ -1,0 +1,62 @@
+{
+  "case_id": "SYN-C01",
+  "generated_at": "2026-12-18T23:51:56Z",
+  "required_table_ids": [
+    "SYN-P001",
+    "SYN-P002"
+  ],
+  "tables": [
+    {
+      "table_id": "SYN-P001",
+      "caption_or_source": "Table 1. Mechanical properties of specimens",
+      "columns": [
+        "Specimen",
+        "Tensile strength (MPa)",
+        "Elongation (%)"
+      ],
+      "rows": [
+        [
+          "PLA",
+          "45.2",
+          "3.1"
+        ],
+        [
+          "ABS",
+          "32.7",
+          "8.4"
+        ],
+        [
+          "PETG",
+          "50.1",
+          "4.2"
+        ]
+      ],
+      "units": "MPa; %",
+      "notes": "copied verbatim from material.json"
+    },
+    {
+      "table_id": "SYN-P002",
+      "caption_or_source": "Table 2. Surface roughness",
+      "columns": [
+        "Specimen",
+        "Ra (um)"
+      ],
+      "rows": [
+        [
+          "PLA",
+          "1.20"
+        ],
+        [
+          "ABS",
+          "2.35"
+        ],
+        [
+          "PETG",
+          "1.75"
+        ]
+      ],
+      "units": "um",
+      "notes": "copied verbatim from material.json"
+    }
+  ]
+}
