@@ -42,7 +42,16 @@ apparatus/technical route diagram and keep an editable source」。
   .csv/.yaml/.docx/.pdf` 等，可能分散在子目录）。先读 `case.json` 的 `output_contract`
   确认要交哪些文件、叫什么名字；`output_contract` 可能不存在或命名不同——`read_case.py`
   会统一归一成 `contract.json`，`finalize.py` 按契约生成别名文件并在 `result.json` 里
-  回填字段。
+  回填字段。**同族运行时的 `output_contract` 也可能是「结果字段名列表」**（如
+  `["case_id","status","editable_source","export_artifact","content_map","compliance_checks",
+  "exceptions"]`）或字段→说明的字典：此时 `read_case.py` 把它们放进
+  `output_contract_result_fields`，`finalize.py` 仍产出 `diagram.svg`/`diagram.png`/
+  `diagram.pdf`/`content_map.json`/`compliance_checks.json`，并在 `result.json` 填入
+  `editable_source`（SVG 路径）、`export_artifact`（PNG 路径）、`content_map`（每个
+  实体/边→来源+摘录+类型+分区+图例/编码）、`compliance_checks`（SVG/PNG/PDF/图层/命名组/
+  校验/引用/图例/编码等检查项）、`exceptions`（不确定性+限制+门禁问题）；未知字段写
+  `null` 并列 `unmapped_result_fields`。运行时若存在 `artifacts/figure-workorder.json`
+  等 workorder，`read_case.py` 会一并解析并记录。
 - 输出：`/app/output/`（`diagram.svg`、`diagram.png`、`diagram.pdf`、`changes.md`、
   `result.json`，以及契约要求的文件名）。
 - 工作目录：`/app/work/`（中间产物：`canonical.json`、`extracted.json`、
@@ -205,8 +214,11 @@ python3 "$SKILL/scripts/finalize.py" \
 
 `finalize.py` 会：
 
-1. 读 `case.json` 的 `output_contract`，把 `diagram.svg/png/pdf/changes.md` 复制成契约
-   要求的文件名（如 `figure.svg`、`source_record.md`），并在 `result.json` 回填每个字段；
+1. 读 `case.json` 的 `output_contract`（文件路径 / 结果字段列表 / 字段→说明均可），把
+   `diagram.svg/png/pdf/changes.md` 复制成契约要求的文件名（如 `figure.svg`、
+   `source_record.md`），生成 `content_map.json` 与 `compliance_checks.json`，并在
+   `result.json` 回填文件字段与结果字段（`editable_source`、`export_artifact`、
+   `content_map`、`compliance_checks`、`exceptions` 等）；
 2. 生成 `changes.md`（实体表、连接表、图例、数据编码、版面/导出参数、字体、校验结果、
    不确定性、版本与人工确认）；
 3. 做门禁：必需文件存在非空、SVG 可解析且 `node-*`/`edge-*` 组数与 canonical 一致、
