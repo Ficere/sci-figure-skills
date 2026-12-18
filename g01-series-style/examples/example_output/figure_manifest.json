@@ -1,0 +1,252 @@
+{
+ "case_id": "SYN-G01-01",
+ "figures": [
+  {
+   "figure": "series_a",
+   "input": "series_a.svg",
+   "output_svg": "series_a.svg",
+   "output_png": "series_a.png",
+   "canvas_before": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "canvas_after": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "palette_before": [
+    "#ffffff",
+    "#1f3864",
+    "#4472c4",
+    "#2f5597",
+    "#ed7d31",
+    "#b85c18",
+    "#7f7f7f",
+    "#d9e2f3",
+    "#8ea9db",
+    "#333333",
+    "#a5a5a5",
+    "#e2efda",
+    "#a9d08e"
+   ],
+   "palette_after": [
+    "#1f77b4",
+    "#2ca02c",
+    "#333333",
+    "#7f7f7f",
+    "#a5a5a5",
+    "#f2f6fa",
+    "#ff7f0e",
+    "#ffffff"
+   ],
+   "fonts_before": {
+    "Arial": 4,
+    "Times New Roman": 1
+   },
+   "fonts_after": {
+    "DejaVu Sans": 5
+   },
+   "font_sizes_before": {
+    "15.0": 3,
+    "22.0": 1,
+    "12.0": 1
+   },
+   "font_sizes_after": {
+    "20": 1,
+    "14": 3,
+    "11": 1
+   },
+   "stroke_widths_before": {
+    "1": 3,
+    "2.2": 2
+   },
+   "stroke_widths_after": {
+    "1.6": 8
+   },
+   "labels_before": [
+    "实验流程 A：样本前处理（合成示例）",
+    "离心管",
+    "读板机",
+    "离心管",
+    "图注：合成示例"
+   ],
+   "labels_after": [
+    "实验流程 A：样本前处理（合成示例）",
+    "样本管",
+    "读板机",
+    "样本管",
+    "图注：合成示例"
+   ],
+   "primitives_before": 6,
+   "primitives_after": 18,
+   "preview": {
+    "ok": true,
+    "backend": "builtin-pillow",
+    "size": [
+     1280,
+     720
+    ],
+    "nonwhite_ratio": 0.2407,
+    "warnings": []
+   },
+   "sha256_svg": "2d9f9e57080315c70b1f49f006c17c0c315c25094981416567a21f1e8b2553cf",
+   "sha256_png": "9fff99241d7f36eec9f57105cdabbd105b9685cc6fdeb006b757faf27cfb7f6a"
+  },
+  {
+   "figure": "series_b",
+   "input": "series_b.svg",
+   "output_svg": "series_b.svg",
+   "output_png": "series_b.png",
+   "canvas_before": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "canvas_after": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "palette_before": [
+    "#ffffff",
+    "#333333",
+    "#70ad47",
+    "#507e32",
+    "#fff2cc",
+    "#ffd966",
+    "#7f7f7f",
+    "#3b7ddd",
+    "#1f4e79"
+   ],
+   "palette_after": [
+    "#1f77b4",
+    "#2ca02c",
+    "#333333",
+    "#7f7f7f",
+    "#ff7f0e",
+    "#ffffff"
+   ],
+   "fonts_before": {
+    "Helvetica": 4
+   },
+   "fonts_after": {
+    "DejaVu Sans": 4
+   },
+   "font_sizes_before": {
+    "13.0": 2,
+    "18.0": 1,
+    "12.0": 1
+   },
+   "font_sizes_after": {
+    "20": 1,
+    "14": 2,
+    "11": 1
+   },
+   "stroke_widths_before": {
+    "1.5": 2,
+    "1": 1
+   },
+   "stroke_widths_after": {
+    "1.6": 6
+   },
+   "labels_before": [
+    "实验流程 B：培养与检测（合成示例）",
+    "恒温箱",
+    "图注：合成示例（合成数据，仅用于自检）",
+    "酶标仪"
+   ],
+   "labels_after": [
+    "实验流程 B：培养与检测（合成示例）",
+    "培养箱",
+    "图注：合成示例（合成数据，仅用于自检）",
+    "读板机"
+   ],
+   "primitives_before": 4,
+   "primitives_after": 13,
+   "preview": {
+    "ok": true,
+    "backend": "builtin-pillow",
+    "size": [
+     1280,
+     720
+    ],
+    "nonwhite_ratio": 0.1506,
+    "warnings": []
+   },
+   "sha256_svg": "4e814d90c90e303f3e2a8672566cf00da0d14ac7ba24e7b4b6b55c46dfc30e4f",
+   "sha256_png": "53aa0b735c40fcd6e6bcc87f59103278dcac12c905e8181df9410a13464abc94"
+  },
+  {
+   "figure": "series_c",
+   "input": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-c6011c12/outputs/examples/synthetic_case/extra/series_c.svg",
+   "output_svg": "series_c.svg",
+   "output_png": "series_c.png",
+   "canvas_after": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "palette_after": [
+    "#1f77b4",
+    "#2ca02c",
+    "#333333",
+    "#7f7f7f",
+    "#ff7f0e",
+    "#ffffff"
+   ],
+   "fonts_after": {
+    "DejaVu Sans": 3
+   },
+   "font_sizes_after": {
+    "20": 1,
+    "14": 1,
+    "11": 1
+   },
+   "stroke_widths_after": {
+    "1.6": 3
+   },
+   "preview": {
+    "ok": true,
+    "backend": "builtin-pillow",
+    "size": [
+     1280,
+     720
+    ],
+    "nonwhite_ratio": 0.1562,
+    "warnings": []
+   },
+   "sha256_svg": "fe38be785faeebfd1d5b561f81e0400f3d9ec1dff881b59ee49736208ac5dada",
+   "sha256_png": "caf0c5d09a07e8a0a31844aa1ceb4a4bab6fc59caa34ada5eef1606fd9ce134f",
+   "added_by": "upsert_figure.py",
+   "style_check": "PASS"
+  }
+ ],
+ "output_files": [
+  "series_a.svg",
+  "series_a.png",
+  "series_b.svg",
+  "series_b.png"
+ ]
+}

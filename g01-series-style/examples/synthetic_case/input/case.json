@@ -1,0 +1,16 @@
+{
+  "case_id": "SYN-G01-01",
+  "topic_title": "科研绘图·系列图的素材与风格统一",
+  "domain": "湿实验流程系列图（合成示例）",
+  "task_instruction": "读取系列 SVG 与 style.json，统一配色/字体/字号/线宽，按 assets_map 使用指定素材，按 terms.csv 规范术语，交付统一后的 SVG+PNG、可复用样式配置与素材映射、修改记录与 result.json。所有内容仅来自输入文件。",
+  "output_contract": {
+    "case_id": "原样保留",
+    "figures": "统一风格后的系列图稿文件（SVG+PNG 预览）",
+    "style_config": "可复用样式配置",
+    "asset_mapping": "可复用的素材对应关系",
+    "change_log": "修改记录与未解决项"
+  },
+  "style": "style.json",
+  "assets_map": "assets_map.json",
+  "terms": "terms.csv"
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect id="bg" x="0" y="0" width="640" height="360" fill="#FFFFFF"/>
+  <text x="24" y="40" font-family="Helvetica" font-size="18" fill="#333333">实验流程 B：培养与检测（合成示例）</text>
+  <g id="stage-b1">
+    <rect x="24" y="70" width="180" height="110" rx="10" fill="#70AD47" stroke="#507E32" stroke-width="1.5"/>
+    <text x="114" y="132" text-anchor="middle" font-family="Helvetica" font-size="13" fill="#FFFFFF">恒温箱</text>
+  </g>
+  <g id="obj-incubator" transform="translate(300,220)" data-object="incubator">
+    <rect x="0" y="0" width="72" height="72" rx="8" fill="#FFF2CC" stroke="#FFD966" stroke-width="1"/>
+  </g>
+  <text x="24" y="340" font-family="Helvetica" font-size="12" fill="#7F7F7F">图注：合成示例（合成数据，仅用于自检）</text>
+  <text x="420" y="132" font-family="Helvetica" font-size="13" fill="#333333">酶标仪</text>
+  <circle cx="500" cy="125" r="16" fill="#3B7DDD" stroke="#1F4E79" stroke-width="1.5"/>
+</svg>

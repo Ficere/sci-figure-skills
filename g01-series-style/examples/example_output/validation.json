@@ -1,0 +1,202 @@
+{
+ "case_id": "SYN-G01-01",
+ "status": "PASS",
+ "generated_by": "finalize.py",
+ "figures": {
+  "series_a": {
+   "svg": "work/_selfcheck/run/work/normalized/series_a.svg",
+   "png": "work/_selfcheck/run/work/previews/series_a.png",
+   "preview": {
+    "ok": true,
+    "backend": "builtin-pillow",
+    "size": [
+     1280,
+     720
+    ],
+    "nonwhite_ratio": 0.2407,
+    "warnings": []
+   },
+   "colors": [
+    "#1f77b4",
+    "#2ca02c",
+    "#333333",
+    "#7f7f7f",
+    "#a5a5a5",
+    "#f2f6fa",
+    "#ff7f0e",
+    "#ffffff"
+   ],
+   "fonts": {
+    "DejaVu Sans": 5
+   },
+   "sizes": {
+    "20": 1,
+    "14": 3,
+    "11": 1
+   },
+   "strokes": {
+    "1.6": 8
+   },
+   "labels": 5,
+   "assets": [
+    {
+     "asset": "assets/sample_tube.svg",
+     "object": "sample_tube"
+    },
+    {
+     "asset": "assets/sample_tube.svg",
+     "object": "sample_tube"
+    },
+    {
+     "asset": "assets/plate_reader.svg",
+     "object": "plate_reader"
+    }
+   ]
+  },
+  "series_b": {
+   "svg": "work/_selfcheck/run/work/normalized/series_b.svg",
+   "png": "work/_selfcheck/run/work/previews/series_b.png",
+   "preview": {
+    "ok": true,
+    "backend": "builtin-pillow",
+    "size": [
+     1280,
+     720
+    ],
+    "nonwhite_ratio": 0.1506,
+    "warnings": []
+   },
+   "colors": [
+    "#1f77b4",
+    "#2ca02c",
+    "#333333",
+    "#7f7f7f",
+    "#ff7f0e",
+    "#ffffff"
+   ],
+   "fonts": {
+    "DejaVu Sans": 4
+   },
+   "sizes": {
+    "20": 1,
+    "14": 2,
+    "11": 1
+   },
+   "strokes": {
+    "1.6": 6
+   },
+   "labels": 4,
+   "assets": [
+    {
+     "asset": "assets/incubator.svg",
+     "object": "incubator"
+    },
+    {
+     "asset": "assets/plate_reader.svg",
+     "object": "plate_reader"
+    }
+   ]
+  }
+ },
+ "style": {
+  "palette": [
+   "#1f77b4",
+   "#2ca02c",
+   "#333333",
+   "#7f7f7f",
+   "#f2f6fa",
+   "#ff7f0e",
+   "#ffffff"
+  ],
+  "font": "DejaVu Sans",
+  "sizes": [
+   11.0,
+   14.0,
+   20.0
+  ],
+  "size_snap": true,
+  "stroke_widths": [
+   1.6
+  ],
+  "palette_source": "style.json",
+  "font_source": "style.json"
+ },
+ "terms": {
+  "mode": "replace",
+  "pairs": [
+   {
+    "variant": "离心管",
+    "canonical": "样本管"
+   },
+   {
+    "variant": "恒温箱",
+    "canonical": "培养箱"
+   },
+   {
+    "variant": "酶标仪",
+    "canonical": "读板机"
+   }
+  ]
+ },
+ "assets": [
+  {
+   "object": "sample_tube",
+   "asset": "assets/sample_tube.svg",
+   "label": "样本管",
+   "target_figure": "series_a",
+   "placement": null,
+   "count": 2,
+   "raw_path": "objects.sample_tube",
+   "missing": false,
+   "instances_by_figure": {
+    "series_a": 2
+   },
+   "total": 2,
+   "satisfied": true
+  },
+  {
+   "object": "incubator",
+   "asset": "assets/incubator.svg",
+   "label": "培养箱",
+   "target_figure": "series_b",
+   "placement": null,
+   "count": null,
+   "raw_path": "objects.incubator",
+   "missing": false,
+   "instances_by_figure": {
+    "series_b": 1
+   },
+   "total": 1,
+   "satisfied": true
+  },
+  {
+   "object": "plate_reader",
+   "asset": "assets/plate_reader.svg",
+   "label": "读板机",
+   "target_figure": null,
+   "placement": null,
+   "count": null,
+   "raw_path": "objects.plate_reader",
+   "missing": false,
+   "instances_by_figure": {
+    "series_a": 1,
+    "series_b": 1
+   },
+   "total": 2,
+   "satisfied": true
+  }
+ ],
+ "violations": [],
+ "warnings": [
+  {
+   "code": "W_PRIMITIVE_DELTA",
+   "where": "series_a",
+   "message": "primitives 6 -> 18 (placeholder/asset replacement)"
+  },
+  {
+   "code": "W_PRIMITIVE_DELTA",
+   "where": "series_b",
+   "message": "primitives 4 -> 13 (placeholder/asset replacement)"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+  "_comment": "骨架示例：实际文件由 style_profile.py 从输入 style.json + inventory 生成；不要手写覆盖后忘记重跑 apply_style.py。",
+  "case_id": "<case_id>",
+  "style_file": "style.json",
+  "palette": [
+    {"role": "primary", "hex": "#1f77b4", "source_path": "palette.primary"},
+    {"role": "secondary", "hex": "#ff7f0e", "source_path": "palette.secondary"},
+    {"role": "accent", "hex": "#2ca02c", "source_path": "palette.accent"},
+    {"role": "neutral_dark", "hex": "#333333", "source_path": "palette.neutral_dark"},
+    {"role": "neutral_mid", "hex": "#7f7f7f", "source_path": "palette.neutral_mid"},
+    {"role": "background", "hex": "#ffffff", "source_path": "palette.background"}
+  ],
+  "palette_hex": ["#1f77b4", "#ff7f0e", "#2ca02c", "#333333", "#7f7f7f", "#ffffff"],
+  "palette_source": "style.json | first_figure",
+  "color_direct_map": {"#oldhex": "#newhex"},
+  "fonts": {
+    "families": ["DejaVu Sans"],
+    "sizes": [11, 14, 20],
+    "size_snap": true,
+    "source": "style.json | observed_mode",
+    "weight": null,
+    "family_aliases": {}
+  },
+  "stroke_widths": [1.6],
+  "stroke_source": "style.json | observed_mode",
+  "background": "#ffffff",
+  "raw_style": {},
+  "style_notes": [],
+  "observed": {"colors": {}, "font_families": {}, "font_sizes": {}, "stroke_widths": {}},
+  "rules": {
+    "color": "exact -> direct map -> nearest palette; none/url() untouched",
+    "font_family": "every text element set to the first canonical family",
+    "font_size": "snap only when style.json defines sizes",
+    "stroke_width": "snap to canonical widths",
+    "text_content": "never changed except terms.csv canonical replacements",
+    "geometry": "positions/sizes preserved; presentation attrs only",
+    "assets": "see asset_mapping.json"
+  },
+  "unresolved": [],
+  "reuse": {
+    "how_to_add_a_figure": "python3 scripts/upsert_figure.py --work /app/work --figure NEW.svg --out /app/output",
+    "applied_to": ["series_a", "series_b"]
+  }
+}

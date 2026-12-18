@@ -1,0 +1,60 @@
+{
+ "case_id": "SYN-G01-01",
+ "source_file": "assets_map.json",
+ "entries": [
+  {
+   "object": "sample_tube",
+   "asset": "assets/sample_tube.svg",
+   "label": "样本管",
+   "target_figure": "series_a",
+   "placement": null,
+   "count": 2,
+   "raw_path": "objects.sample_tube",
+   "missing": false,
+   "instances_by_figure": {
+    "series_a": 2
+   },
+   "total": 2,
+   "satisfied": true
+  },
+  {
+   "object": "incubator",
+   "asset": "assets/incubator.svg",
+   "label": "培养箱",
+   "target_figure": "series_b",
+   "placement": null,
+   "count": null,
+   "raw_path": "objects.incubator",
+   "missing": false,
+   "instances_by_figure": {
+    "series_b": 1
+   },
+   "total": 1,
+   "satisfied": true
+  },
+  {
+   "object": "plate_reader",
+   "asset": "assets/plate_reader.svg",
+   "label": "读板机",
+   "target_figure": null,
+   "placement": null,
+   "count": null,
+   "raw_path": "objects.plate_reader",
+   "missing": false,
+   "instances_by_figure": {
+    "series_a": 1,
+    "series_b": 1
+   },
+   "total": 2,
+   "satisfied": true
+  }
+ ],
+ "unplaced": [],
+ "notes": [],
+ "how_to_reuse": "Match placeholders by object id/class/data-object/label/text; replace in place. In upsert_figure.py the same map is applied to new figures whose placeholders match the object; entries with target_figure stay bound to that figure.",
+ "placeholder_convention_suggestion": {
+  "group": "<g id=\"obj-<object-slug>\" data-object=\"<object>\">...</g>",
+  "rect": "<rect data-object=\"<object>\" x=\"..\" y=\"..\" width=\"..\" height=\"..\"/>",
+  "label": "<text>Sample tube</text> → icon inserted above label"
+ }
+}

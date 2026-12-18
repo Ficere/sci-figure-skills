@@ -1,0 +1,26 @@
+{
+ "case_id": "SYN-G01-01",
+ "file": "terms.csv",
+ "mode": "replace",
+ "pairs": [
+  {
+   "variant": "离心管",
+   "canonical": "样本管"
+  },
+  {
+   "variant": "恒温箱",
+   "canonical": "培养箱"
+  },
+  {
+   "variant": "酶标仪",
+   "canonical": "读板机"
+  }
+ ],
+ "glossary": [],
+ "columns": [
+  "variant",
+  "canonical",
+  "note"
+ ],
+ "note": "mode=replace: variant→canonical text substitutions were applied to labels. mode=glossary: file kept as glossary only (no replacement)."
+}

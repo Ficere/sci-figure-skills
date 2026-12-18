@@ -1,0 +1,380 @@
+{
+ "case_id": "SYN-G01-01",
+ "status": "ok",
+ "summary": {
+  "figures": [
+   "series_a",
+   "series_b"
+  ],
+  "outputs": [
+   "series_a.svg",
+   "series_a.png",
+   "series_b.svg",
+   "series_b.png"
+  ],
+  "style": {
+   "palette": [
+    "#1f77b4",
+    "#2ca02c",
+    "#333333",
+    "#7f7f7f",
+    "#f2f6fa",
+    "#ff7f0e",
+    "#ffffff"
+   ],
+   "font": "DejaVu Sans",
+   "sizes": [
+    11.0,
+    14.0,
+    20.0
+   ],
+   "size_snap": true,
+   "stroke_widths": [
+    1.6
+   ]
+  },
+  "terms_mode": "replace",
+  "assets": [
+   {
+    "object": "sample_tube",
+    "asset": "assets/sample_tube.svg",
+    "satisfied": true,
+    "count": 2
+   },
+   {
+    "object": "incubator",
+    "asset": "assets/incubator.svg",
+    "satisfied": true,
+    "count": 1
+   },
+   {
+    "object": "plate_reader",
+    "asset": "assets/plate_reader.svg",
+    "satisfied": true,
+    "count": 2
+   }
+  ],
+  "previews": {
+   "series_a": "builtin-pillow",
+   "series_b": "builtin-pillow"
+  },
+  "validation": "PASS"
+ },
+ "figures": [
+  "series_a.svg",
+  "series_a.png",
+  "series_b.svg",
+  "series_b.png"
+ ],
+ "style_config": "style_config.json",
+ "asset_mapping": "asset_mapping.json",
+ "change_log": "figure_manifest.json",
+ "deliverables": {
+  "series_a.svg": "统一风格后的可编辑 SVG（series_a.svg）",
+  "series_a.png": "series_a.svg 的 PNG 预览",
+  "series_b.svg": "统一风格后的可编辑 SVG（series_b.svg）",
+  "series_b.png": "series_b.svg 的 PNG 预览",
+  "style_config.json": "可复用样式配置（调色板/字体/字号/线宽/术语/复用规则）",
+  "asset_mapping.json": "素材对应关系（对象→素材文件→使用位置/数量）与复用约定",
+  "terminology.json": "术语表与应用的规范替换",
+  "figure_manifest.json": "每张图的 before/after（canvas、颜色、字体、标签、assets、sha）",
+  "change_log.json": "逐图修改记录与未解决项",
+  "audit_report.md": "校验与覆盖报告",
+  "validation.json": "机器可读校验结果"
+ },
+ "files": [
+  "asset_mapping.json",
+  "audit_report.md",
+  "change_log.json",
+  "figure_manifest.json",
+  "result.json",
+  "series_a.png",
+  "series_a.svg",
+  "series_b.png",
+  "series_b.svg",
+  "style_config.json",
+  "terminology.json",
+  "validation.json"
+ ],
+ "output_contract": {
+  "case_id": "原样保留",
+  "figures": "统一风格后的系列图稿文件（SVG+PNG 预览）",
+  "style_config": "可复用样式配置",
+  "asset_mapping": "可复用的素材对应关系",
+  "change_log": "修改记录与未解决项"
+ },
+ "contract_field_map": {
+  "case_id": "result.json#case_id",
+  "figures": "figure files list",
+  "style_config": "style_config.json",
+  "asset_mapping": "asset_mapping.json",
+  "change_log": "figure_manifest.json"
+ },
+ "figure_manifest": [
+  {
+   "figure": "series_a",
+   "input": "series_a.svg",
+   "output_svg": "series_a.svg",
+   "output_png": "series_a.png",
+   "canvas_before": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "canvas_after": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "palette_before": [
+    "#ffffff",
+    "#1f3864",
+    "#4472c4",
+    "#2f5597",
+    "#ed7d31",
+    "#b85c18",
+    "#7f7f7f",
+    "#d9e2f3",
+    "#8ea9db",
+    "#333333",
+    "#a5a5a5",
+    "#e2efda",
+    "#a9d08e"
+   ],
+   "palette_after": [
+    "#1f77b4",
+    "#2ca02c",
+    "#333333",
+    "#7f7f7f",
+    "#a5a5a5",
+    "#f2f6fa",
+    "#ff7f0e",
+    "#ffffff"
+   ],
+   "fonts_before": {
+    "Arial": 4,
+    "Times New Roman": 1
+   },
+   "fonts_after": {
+    "DejaVu Sans": 5
+   },
+   "font_sizes_before": {
+    "15.0": 3,
+    "22.0": 1,
+    "12.0": 1
+   },
+   "font_sizes_after": {
+    "20": 1,
+    "14": 3,
+    "11": 1
+   },
+   "stroke_widths_before": {
+    "1": 3,
+    "2.2": 2
+   },
+   "stroke_widths_after": {
+    "1.6": 8
+   },
+   "labels_before": [
+    "实验流程 A：样本前处理（合成示例）",
+    "离心管",
+    "读板机",
+    "离心管",
+    "图注：合成示例"
+   ],
+   "labels_after": [
+    "实验流程 A：样本前处理（合成示例）",
+    "样本管",
+    "读板机",
+    "样本管",
+    "图注：合成示例"
+   ],
+   "primitives_before": 6,
+   "primitives_after": 18,
+   "preview": {
+    "ok": true,
+    "backend": "builtin-pillow",
+    "size": [
+     1280,
+     720
+    ],
+    "nonwhite_ratio": 0.2407,
+    "warnings": []
+   },
+   "sha256_svg": "2d9f9e57080315c70b1f49f006c17c0c315c25094981416567a21f1e8b2553cf",
+   "sha256_png": "9fff99241d7f36eec9f57105cdabbd105b9685cc6fdeb006b757faf27cfb7f6a"
+  },
+  {
+   "figure": "series_b",
+   "input": "series_b.svg",
+   "output_svg": "series_b.svg",
+   "output_png": "series_b.png",
+   "canvas_before": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "canvas_after": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "palette_before": [
+    "#ffffff",
+    "#333333",
+    "#70ad47",
+    "#507e32",
+    "#fff2cc",
+    "#ffd966",
+    "#7f7f7f",
+    "#3b7ddd",
+    "#1f4e79"
+   ],
+   "palette_after": [
+    "#1f77b4",
+    "#2ca02c",
+    "#333333",
+    "#7f7f7f",
+    "#ff7f0e",
+    "#ffffff"
+   ],
+   "fonts_before": {
+    "Helvetica": 4
+   },
+   "fonts_after": {
+    "DejaVu Sans": 4
+   },
+   "font_sizes_before": {
+    "13.0": 2,
+    "18.0": 1,
+    "12.0": 1
+   },
+   "font_sizes_after": {
+    "20": 1,
+    "14": 2,
+    "11": 1
+   },
+   "stroke_widths_before": {
+    "1.5": 2,
+    "1": 1
+   },
+   "stroke_widths_after": {
+    "1.6": 6
+   },
+   "labels_before": [
+    "实验流程 B：培养与检测（合成示例）",
+    "恒温箱",
+    "图注：合成示例（合成数据，仅用于自检）",
+    "酶标仪"
+   ],
+   "labels_after": [
+    "实验流程 B：培养与检测（合成示例）",
+    "培养箱",
+    "图注：合成示例（合成数据，仅用于自检）",
+    "读板机"
+   ],
+   "primitives_before": 4,
+   "primitives_after": 13,
+   "preview": {
+    "ok": true,
+    "backend": "builtin-pillow",
+    "size": [
+     1280,
+     720
+    ],
+    "nonwhite_ratio": 0.1506,
+    "warnings": []
+   },
+   "sha256_svg": "4e814d90c90e303f3e2a8672566cf00da0d14ac7ba24e7b4b6b55c46dfc30e4f",
+   "sha256_png": "53aa0b735c40fcd6e6bcc87f59103278dcac12c905e8181df9410a13464abc94"
+  }
+ ],
+ "sources": {
+  "input_figures": [
+   {
+    "path": "series_a.svg",
+    "sha256": "77580df9daf836fed9ebb4104090c34cd02da25e2ea79cc01c86f57e0cfbaa29"
+   },
+   {
+    "path": "series_b.svg",
+    "sha256": "b4dec33db0eb60fd56ec6da641540c375523edee56f007dcfb0974f9121fb87d"
+   }
+  ],
+  "input_assets": [
+   {
+    "path": "assets/incubator.svg",
+    "sha256": "62d0219adacdb0fc15897ca3bf935ab11e593b72e24b095272e4b17b85182986"
+   },
+   {
+    "path": "assets/plate_reader.svg",
+    "sha256": "35236bf9565ad0259bd08a0bbdf35c17db0f61063b90b008ae2d0ff62448dab9"
+   },
+   {
+    "path": "assets/sample_tube.svg",
+    "sha256": "751286cc24576783959af899f2f6013748c3ba6fbadfb7904f7fd6f7adc2cc61"
+   }
+  ],
+  "style_file": "style.json",
+  "style_sha256": "afbb8a3f86d2ea44921dfeb60981eb942cf80bb629bc6d1b92ef522e91ccabd0",
+  "assets_map": "assets_map.json",
+  "terms": "terms.csv"
+ },
+ "uncertainty": {
+  "warnings": [
+   "W_PRIMITIVE_DELTA",
+   "W_PRIMITIVE_DELTA"
+  ],
+  "limitations": [
+   "Text label content is preserved except terms.csv canonical replacements; assets replace in-place placeholders or are appended in a labelled strip only when no placeholder exists.",
+   "Builtin Pillow preview is an approximation; SVG is the editable deliverable.",
+   "Style mapping: non-neutral colours map to the nearest palette colour; neutral greys/darks far from the palette are kept for legibility."
+  ],
+  "unresolved": []
+ },
+ "validation": {
+  "status": "PASS",
+  "violations": [],
+  "warnings": [
+   {
+    "code": "W_PRIMITIVE_DELTA",
+    "where": "series_a",
+    "message": "primitives 6 -> 18 (placeholder/asset replacement)"
+   },
+   {
+    "code": "W_PRIMITIVE_DELTA",
+    "where": "series_b",
+    "message": "primitives 4 -> 13 (placeholder/asset replacement)"
+   }
+  ]
+ },
+ "self_check": {
+  "commands": [
+   "python3 scripts/probe_env.py --work /app/work",
+   "python3 scripts/read_case.py --input /input --work /app/work",
+   "python3 scripts/svg_inventory.py --work /app/work",
+   "python3 scripts/style_profile.py --work /app/work",
+   "python3 scripts/apply_style.py --work /app/work",
+   "python3 scripts/finalize.py --work /app/work --output /app/output"
+  ],
+  "validated_outputs_sha256": {
+   "series_a": "2d9f9e57080315c70b1f49f006c17c0c315c25094981416567a21f1e8b2553cf",
+   "series_b": "4e814d90c90e303f3e2a8672566cf00da0d14ac7ba24e7b4b6b55c46dfc30e4f"
+  }
+ }
+}

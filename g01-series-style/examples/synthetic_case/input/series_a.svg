@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect id="background" x="0" y="0" width="640" height="360" fill="#FFFFFF"/>
+  <text x="24" y="40" font-family="Times New Roman" font-size="22" font-weight="bold" fill="#1F3864">实验流程 A：样本前处理（合成示例）</text>
+  <g id="stage-1">
+    <rect x="24" y="70" width="180" height="110" rx="10" fill="#4472C4" stroke="#2F5597" stroke-width="2.2"/>
+    <text x="114" y="132" text-anchor="middle" font-family="Arial" font-size="15" fill="#FFFFFF">离心管</text>
+  </g>
+  <g id="stage-2">
+    <rect x="240" y="70" width="180" height="110" rx="10" fill="#ED7D31" stroke="#B85C18" stroke-width="1"/>
+    <text x="330" y="132" text-anchor="middle" font-family="Arial" font-size="15" fill="#FFFFFF">读板机</text>
+  </g>
+  <line x1="204" y1="125" x2="240" y2="125" stroke="#7F7F7F" stroke-width="2.2"/>
+  <g id="obj-sample-tube" transform="translate(40,220)" data-object="sample_tube">
+    <rect x="0" y="0" width="72" height="72" rx="8" fill="#D9E2F3" stroke="#8EA9DB" stroke-width="1"/>
+  </g>
+  <text x="40" y="315" font-family="Arial" font-size="15" fill="#333333">离心管</text>
+  <text x="40" y="340" font-family="Arial" font-size="12" fill="#A5A5A5">图注：合成示例</text>
+  <g id="obj-plate-reader" transform="translate(250,220)">
+    <rect x="0" y="0" width="72" height="72" rx="8" fill="#E2EFDA" stroke="#A9D08E" stroke-width="1"/>
+  </g>
+</svg>

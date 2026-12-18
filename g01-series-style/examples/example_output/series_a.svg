@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect id="background" x="0" y="0" width="640" height="360" fill="#ffffff" />
+  <text x="24" y="40" font-family="DejaVu Sans" font-size="20" font-weight="bold" fill="#333333">实验流程 A：样本前处理（合成示例）</text>
+  <g id="stage-1">
+    <rect x="24" y="70" width="180" height="110" rx="10" fill="#1f77b4" stroke="#1f77b4" stroke-width="1.6" />
+    <text x="114" y="132" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#ffffff">样本管</text>
+  </g>
+  <g id="stage-2">
+    <rect x="240" y="70" width="180" height="110" rx="10" fill="#ff7f0e" stroke="#ff7f0e" stroke-width="1.6" />
+    <text x="330" y="132" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#ffffff">读板机</text>
+  </g>
+  <line x1="204" y1="125" x2="240" y2="125" stroke="#7f7f7f" stroke-width="1.6" />
+  <g id="obj-sample-tube" transform="translate(40,220)" data-object="sample_tube">
+    <g data-asset="assets/sample_tube.svg" data-object="sample_tube" transform="translate(0.0000 0.0000) scale(1.125000)">
+      <rect x="22" y="8" width="20" height="12" rx="3" fill="#1f77b4" />
+      <path d="M24 20 L24 48 A8 8 0 0 0 40 48 L40 20 Z" fill="#f2f6fa" stroke="#1f77b4" stroke-width="1.6" />
+      <line x1="26" y1="36" x2="38" y2="36" stroke="#1f77b4" stroke-width="1.6" />
+      <circle cx="32" cy="44" r="3" fill="#2ca02c" />
+    </g>
+    <g data-asset="assets/sample_tube.svg" data-object="sample_tube" transform="translate(30.50 0) translate(0.0000 0.0000) scale(1.125000)">
+      <rect x="22" y="8" width="20" height="12" rx="3" fill="#1f77b4" />
+      <path d="M24 20 L24 48 A8 8 0 0 0 40 48 L40 20 Z" fill="#f2f6fa" stroke="#1f77b4" stroke-width="1.6" />
+      <line x1="26" y1="36" x2="38" y2="36" stroke="#1f77b4" stroke-width="1.6" />
+      <circle cx="32" cy="44" r="3" fill="#2ca02c" />
+    </g>
+  </g>
+  <text x="40" y="315" font-family="DejaVu Sans" font-size="14" fill="#333333">样本管</text>
+  <text x="40" y="340" font-family="DejaVu Sans" font-size="11" fill="#a5a5a5">图注：合成示例</text>
+  <g id="obj-plate-reader" transform="translate(250,220)">
+    <g data-asset="assets/plate_reader.svg" data-object="plate_reader" transform="translate(0.0000 0.0000) scale(1.125000)">
+      <rect x="6" y="18" width="52" height="30" rx="4" fill="#2ca02c" stroke="#2ca02c" stroke-width="1.6" />
+      <circle cx="16" cy="30" r="3" fill="#ffffff" />
+      <circle cx="26" cy="30" r="3" fill="#ffffff" />
+      <circle cx="36" cy="30" r="3" fill="#ffffff" />
+      <rect x="42" y="26" width="12" height="8" rx="1" fill="#ffffff" />
+      <rect x="14" y="48" width="36" height="4" rx="2" fill="#7f7f7f" />
+    </g>
+  </g>
+</svg>

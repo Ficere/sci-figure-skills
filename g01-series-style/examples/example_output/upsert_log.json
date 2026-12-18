@@ -1,0 +1,132 @@
+{
+ "case_id": "SYN-G01-01",
+ "upserts": [
+  {
+   "figure": "series_c",
+   "input": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-c6011c12/outputs/examples/synthetic_case/extra/series_c.svg",
+   "replaced": false,
+   "output_svg": "series_c.svg",
+   "output_png": "series_c.png",
+   "sha256_svg": "fe38be785faeebfd1d5b561f81e0400f3d9ec1dff881b59ee49736208ac5dada",
+   "sha256_png": "caf0c5d09a07e8a0a31844aa1ceb4a4bab6fc59caa34ada5eef1606fd9ce134f",
+   "old_sha256_svg": "",
+   "canvas": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "colors": [
+    "#1f77b4",
+    "#2ca02c",
+    "#333333",
+    "#7f7f7f",
+    "#ff7f0e",
+    "#ffffff"
+   ],
+   "fonts": {
+    "DejaVu Sans": 3
+   },
+   "sizes": {
+    "20": 1,
+    "14": 1,
+    "11": 1
+   },
+   "strokes": {
+    "1.6": 3
+   },
+   "labels": 3,
+   "assets": [
+    {
+     "asset": "assets/plate_reader.svg",
+     "object": "plate_reader"
+    }
+   ],
+   "style_check": "PASS",
+   "preview": {
+    "ok": true,
+    "backend": "builtin-pillow",
+    "size": [
+     1280,
+     720
+    ],
+    "nonwhite_ratio": 0.1562,
+    "warnings": []
+   },
+   "changes": {
+    "color_map": {
+     "#1f3864": {
+      "to": "#333333",
+      "count": 1
+     },
+     "#5b9bd5": {
+      "to": "#1f77b4",
+      "count": 1
+     },
+     "#41719c": {
+      "to": "#1f77b4",
+      "count": 1
+     },
+     "#ffc000": {
+      "to": "#ff7f0e",
+      "count": 1
+     },
+     "#bf9000": {
+      "to": "#ff7f0e",
+      "count": 1
+     },
+     "#e2efda": {
+      "to": "#f2f6fa",
+      "count": 1
+     },
+     "#a9d08e": {
+      "to": "#7f7f7f",
+      "count": 1
+     },
+     "#1e6b1e": {
+      "to": "#2ca02c",
+      "count": 1
+     }
+    },
+    "font_map": {
+     "Verdana": "DejaVu Sans",
+     "Calibri": "DejaVu Sans"
+    },
+    "font_size_map": {
+     "21": "20",
+     "16": "14",
+     "12": "11"
+    },
+    "stroke_width_map": {
+     "2": "1.6",
+     "1": "1.6"
+    },
+    "term_replacements": {},
+    "assets": [
+     {
+      "object": "plate_reader",
+      "asset": "assets/plate_reader.svg",
+      "action": "replaced_group_children",
+      "by": "id~obj-plate-reader",
+      "scale": 1.125
+     }
+    ],
+    "labels_before": [],
+    "labels_after": [
+     "实验流程 C：结果分析（新增图，合成示例）",
+     "数据分析",
+     "图注：新增图的风格应由既有 style_config 继续沿用"
+    ]
+   },
+   "reused": {
+    "style_config": "work/_selfcheck/run/work/style_config.json",
+    "palette_source": "style.json",
+    "font": "DejaVu Sans"
+   },
+   "at_utc": "2026-12-18T21:16:50Z"
+  }
+ ]
+}

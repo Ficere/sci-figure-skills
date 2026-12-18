@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>incubator icon (synthetic example asset)</title>
+  <rect x="8" y="10" width="48" height="44" rx="4" fill="#FF7F0E" stroke="#B85C00" stroke-width="1.6"/>
+  <rect x="16" y="18" width="24" height="28" rx="2" fill="#FFFFFF" stroke="#B85C00" stroke-width="1.2"/>
+  <circle cx="48" cy="24" r="3" fill="#2CA02C"/>
+  <line x1="44" y1="34" x2="52" y2="34" stroke="#FFFFFF" stroke-width="1.6"/>
+</svg>

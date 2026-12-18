@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>sample tube icon (synthetic example asset)</title>
+  <rect x="22" y="8" width="20" height="12" rx="3" fill="#1F77B4"/>
+  <path d="M24 20 L24 48 A8 8 0 0 0 40 48 L40 20 Z" fill="#9ECAE1" stroke="#1F77B4" stroke-width="1.6"/>
+  <line x1="26" y1="36" x2="38" y2="36" stroke="#1F77B4" stroke-width="1.6"/>
+  <circle cx="32" cy="44" r="3" fill="#2CA02C"/>
+</svg>

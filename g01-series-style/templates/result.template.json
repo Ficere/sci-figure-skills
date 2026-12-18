@@ -1,0 +1,38 @@
+{
+  "case_id": "<原样保留>",
+  "status": "ok | ok_with_notes | partial",
+  "figures": ["series_a.svg", "series_a.png", "series_b.svg", "series_b.png"],
+  "style_config": "style_config.json",
+  "asset_mapping": "asset_mapping.json",
+  "change_log": "change_log.json",
+  "summary": {
+    "figures": ["series_a", "series_b"],
+    "outputs": ["series_a.svg", "series_a.png", "series_b.svg", "series_b.png"],
+    "style": {"palette": ["#1f77b4", "..."], "font": "DejaVu Sans", "sizes": [11, 14, 20],
+              "size_snap": true, "stroke_widths": [1.6]},
+    "terms_mode": "replace | glossary | none",
+    "assets": [{"object": "sample_tube", "asset": "assets/sample_tube.svg", "satisfied": true, "count": 2}],
+    "previews": {"series_a": "builtin-pillow", "series_b": "builtin-pillow"},
+    "validation": "PASS"
+  },
+  "deliverables": {
+    "series_a.svg": "统一风格后的可编辑 SVG",
+    "series_a.png": "PNG 预览",
+    "style_config.json": "可复用样式配置",
+    "asset_mapping.json": "素材对应关系",
+    "terminology.json": "术语表与应用",
+    "figure_manifest.json": "每图 before/after",
+    "change_log.json": "修改记录",
+    "audit_report.md": "校验与覆盖报告",
+    "validation.json": "机器可读校验",
+    "result.json": "结果元数据"
+  },
+  "files": ["..."],
+  "output_contract": {"case_id": "...", "figures": "统一风格后的系列图稿文件", "style_config": "...", "asset_mapping": "...", "change_log": "..."},
+  "contract_field_map": {"figures": "figure files list", "style_config": "style_config.json"},
+  "figure_manifest": [{"figure": "series_a", "input": "series_a.svg", "output_svg": "series_a.svg", "output_png": "series_a.png", "canvas_before": {"width": 640, "height": 360}, "canvas_after": {"width": 640, "height": 360}, "sha256_svg": "...", "sha256_png": "..."}],
+  "sources": {"input_figures": [], "input_assets": [], "style_file": "style.json", "style_sha256": "", "assets_map": "assets_map.json", "terms": "terms.csv"},
+  "uncertainty": {"warnings": [], "limitations": [], "unresolved": []},
+  "validation": {"status": "PASS", "violations": [], "warnings": []},
+  "self_check": {"commands": ["python3 scripts/probe_env.py --work /app/work", "..."], "validated_outputs_sha256": {}}
+}

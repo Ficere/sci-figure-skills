@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect id="background" x="0" y="0" width="640" height="360" fill="#FFFFFF"/>
+  <text x="24" y="40" font-family="Verdana" font-size="21" font-weight="bold" fill="#1F3864">实验流程 C：结果分析（新增图，合成示例）</text>
+  <rect x="24" y="70" width="180" height="110" rx="10" fill="#5B9BD5" stroke="#41719C" stroke-width="2"/>
+  <text x="114" y="132" text-anchor="middle" font-family="Calibri" font-size="16" fill="#FFFFFF">数据分析</text>
+  <circle cx="330" cy="125" r="26" fill="#FFC000" stroke="#BF9000" stroke-width="2"/>
+  <g id="obj-plate-reader" transform="translate(260,220)">
+    <rect x="0" y="0" width="72" height="72" rx="8" fill="#E2EFDA" stroke="#A9D08E" stroke-width="1"/>
+  </g>
+  <text x="40" y="330" font-family="Calibri" font-size="12" fill="#7F7F7F">图注：新增图的风格应由既有 style_config 继续沿用</text>
+</svg>

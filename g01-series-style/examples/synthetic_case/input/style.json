@@ -1,0 +1,20 @@
+{
+  "name": "Synthetic Lab Series Style v1",
+  "palette": {
+    "primary": "#1F77B4",
+    "secondary": "#FF7F0E",
+    "accent": "#2CA02C",
+    "neutral_dark": "#333333",
+    "neutral_mid": "#7F7F7F",
+    "background": "#FFFFFF",
+    "panel": "#F2F6FA"
+  },
+  "fonts": {
+    "family": "DejaVu Sans",
+    "size_scale": {"title": 20, "label": 14, "caption": 11}
+  },
+  "stroke": {"width": 1.6},
+  "background": "#FFFFFF",
+  "objects": {"icon_style": "flat-outline"},
+  "notes": "synthetic style fixture for self-check only"
+}

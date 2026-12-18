@@ -1,0 +1,268 @@
+{
+ "case_id": "SYN-G01-01",
+ "style_file": "style.json",
+ "palette": [
+  {
+   "role": "primary",
+   "hex": "#1f77b4",
+   "source_path": "palette"
+  },
+  {
+   "role": "secondary",
+   "hex": "#ff7f0e",
+   "source_path": "palette"
+  },
+  {
+   "role": "accent",
+   "hex": "#2ca02c",
+   "source_path": "palette"
+  },
+  {
+   "role": "neutral_dark",
+   "hex": "#333333",
+   "source_path": "palette"
+  },
+  {
+   "role": "neutral_mid",
+   "hex": "#7f7f7f",
+   "source_path": "palette"
+  },
+  {
+   "role": "background",
+   "hex": "#ffffff",
+   "source_path": "palette"
+  },
+  {
+   "role": "panel",
+   "hex": "#f2f6fa",
+   "source_path": "palette"
+  }
+ ],
+ "palette_hex": [
+  "#1f77b4",
+  "#ff7f0e",
+  "#2ca02c",
+  "#333333",
+  "#7f7f7f",
+  "#ffffff",
+  "#f2f6fa"
+ ],
+ "palette_source": "style.json",
+ "color_direct_map": {},
+ "fonts": {
+  "families": [
+   "DejaVu Sans"
+  ],
+  "sizes": [
+   11.0,
+   14.0,
+   20.0
+  ],
+  "size_snap": true,
+  "source": "style.json",
+  "weight": null,
+  "family_aliases": {}
+ },
+ "stroke_widths": [
+  1.6
+ ],
+ "stroke_source": "style.json",
+ "background": "#ffffff",
+ "style_notes": [
+  "background=#FFFFFF at palette.background",
+  "background=#FFFFFF at background"
+ ],
+ "observed": {
+  "colors": {
+   "#ffffff": {
+    "count": 5,
+    "figures": [
+     "series_a.svg",
+     "series_b.svg"
+    ]
+   },
+   "#1f3864": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#4472c4": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#2f5597": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#ed7d31": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#b85c18": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#7f7f7f": {
+    "count": 2,
+    "figures": [
+     "series_a.svg",
+     "series_b.svg"
+    ]
+   },
+   "#d9e2f3": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#8ea9db": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#333333": {
+    "count": 3,
+    "figures": [
+     "series_a.svg",
+     "series_b.svg"
+    ]
+   },
+   "#a5a5a5": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#e2efda": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#a9d08e": {
+    "count": 1,
+    "figures": [
+     "series_a.svg"
+    ]
+   },
+   "#70ad47": {
+    "count": 1,
+    "figures": [
+     "series_b.svg"
+    ]
+   },
+   "#507e32": {
+    "count": 1,
+    "figures": [
+     "series_b.svg"
+    ]
+   },
+   "#fff2cc": {
+    "count": 1,
+    "figures": [
+     "series_b.svg"
+    ]
+   },
+   "#ffd966": {
+    "count": 1,
+    "figures": [
+     "series_b.svg"
+    ]
+   },
+   "#3b7ddd": {
+    "count": 1,
+    "figures": [
+     "series_b.svg"
+    ]
+   },
+   "#1f4e79": {
+    "count": 1,
+    "figures": [
+     "series_b.svg"
+    ]
+   }
+  },
+  "font_families": {
+   "Arial": 4,
+   "Times New Roman": 1,
+   "Helvetica": 4
+  },
+  "font_sizes": {
+   "15.0": 3,
+   "22.0": 1,
+   "12.0": 2,
+   "13.0": 2,
+   "18.0": 1
+  },
+  "stroke_widths": {
+   "1": 4,
+   "2.2": 2,
+   "1.5": 2
+  }
+ },
+ "rules": {
+  "color": "exact -> direct map -> nearest palette (RGB); none/url() untouched",
+  "font_family": "every text element set to the first canonical family",
+  "font_size": "snap to canonical sizes only when style.json defines sizes",
+  "stroke_width": "snap to canonical stroke widths; stroke/paint semantics untouched",
+  "text_content": "never changed except terms.csv canonical replacements",
+  "geometry": "element positions/sizes/listeners preserved; only presentation attrs change",
+  "assets": "see asset_mapping.json; placeholders replaced in place, missing ones reported"
+ },
+ "unresolved": [],
+ "raw_style": {
+  "name": "Synthetic Lab Series Style v1",
+  "palette": {
+   "primary": "#1F77B4",
+   "secondary": "#FF7F0E",
+   "accent": "#2CA02C",
+   "neutral_dark": "#333333",
+   "neutral_mid": "#7F7F7F",
+   "background": "#FFFFFF",
+   "panel": "#F2F6FA"
+  },
+  "fonts": {
+   "family": "DejaVu Sans",
+   "size_scale": {
+    "title": 20,
+    "label": 14,
+    "caption": 11
+   }
+  },
+  "stroke": {
+   "width": 1.6
+  },
+  "background": "#FFFFFF",
+  "objects": {
+   "icon_style": "flat-outline"
+  },
+  "notes": "synthetic style fixture for self-check only"
+ },
+ "reuse": {
+  "how_to_add_a_figure": "python3 scripts/upsert_figure.py --work /app/work --figure NEW.svg --out /app/output  (uses this style_config.json + terms + assets_map)",
+  "rules": {
+   "color": "exact -> direct map -> nearest palette (RGB); none/url() untouched",
+   "font_family": "every text element set to the first canonical family",
+   "font_size": "snap to canonical sizes only when style.json defines sizes",
+   "stroke_width": "snap to canonical stroke widths; stroke/paint semantics untouched",
+   "text_content": "never changed except terms.csv canonical replacements",
+   "geometry": "element positions/sizes/listeners preserved; only presentation attrs change",
+   "assets": "see asset_mapping.json; placeholders replaced in place, missing ones reported"
+  },
+  "applied_to": [
+   "series_a",
+   "series_b"
+  ],
+  "generated_at_utc": "2026-12-18T21:16:49Z"
+ }
+}

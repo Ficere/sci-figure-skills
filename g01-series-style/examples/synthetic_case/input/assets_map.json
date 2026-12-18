@@ -1,0 +1,8 @@
+{
+  "version": "synthetic-1",
+  "objects": {
+    "sample_tube": {"asset": "sample_tube.svg", "label": "样本管", "target_figure": "series_a", "count": 2},
+    "incubator": {"asset": "incubator.svg", "label": "培养箱", "target_figure": "series_b"},
+    "plate_reader": {"asset": "plate_reader.svg", "label": "读板机"}
+  }
+}

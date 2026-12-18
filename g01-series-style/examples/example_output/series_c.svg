@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect id="background" x="0" y="0" width="640" height="360" fill="#ffffff" />
+  <text x="24" y="40" font-family="DejaVu Sans" font-size="20" font-weight="bold" fill="#333333">实验流程 C：结果分析（新增图，合成示例）</text>
+  <rect x="24" y="70" width="180" height="110" rx="10" fill="#1f77b4" stroke="#1f77b4" stroke-width="1.6" />
+  <text x="114" y="132" text-anchor="middle" font-family="DejaVu Sans" font-size="14" fill="#ffffff">数据分析</text>
+  <circle cx="330" cy="125" r="26" fill="#ff7f0e" stroke="#ff7f0e" stroke-width="1.6" />
+  <g id="obj-plate-reader" transform="translate(260,220)">
+    <g data-asset="assets/plate_reader.svg" data-object="plate_reader" transform="translate(0.0000 0.0000) scale(1.125000)">
+      <rect x="6" y="18" width="52" height="30" rx="4" fill="#2ca02c" stroke="#2ca02c" stroke-width="1.6" />
+      <circle cx="16" cy="30" r="3" fill="#ffffff" />
+      <circle cx="26" cy="30" r="3" fill="#ffffff" />
+      <circle cx="36" cy="30" r="3" fill="#ffffff" />
+      <rect x="42" y="26" width="12" height="8" rx="1" fill="#ffffff" />
+      <rect x="14" y="48" width="36" height="4" rx="2" fill="#7f7f7f" />
+    </g>
+  </g>
+  <text x="40" y="330" font-family="DejaVu Sans" font-size="11" fill="#7f7f7f">图注：新增图的风格应由既有 style_config 继续沿用</text>
+</svg>

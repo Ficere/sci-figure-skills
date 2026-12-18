@@ -1,0 +1,303 @@
+{
+ "case_id": "SYN-G01-01",
+ "generated_at_utc": "2026-12-18T21:16:49Z",
+ "actions": [
+  "read_case.py: discovered figures/assets/style/assets_map/terms from /input",
+  "svg_inventory.py: parsed every SVG (canvas, colors, fonts, sizes, strokes, labels, ids)",
+  "style_profile.py: built canonical palette/fonts/sizes/stroke widths from style.json + inventory",
+  "apply_style.py: normalised presentation attributes, applied terms, replaced/inserted mapped assets",
+  "finalize.py: validated palette/font/size/stroke/labels/assets, rendered PNG previews, assembled outputs"
+ ],
+ "style_source": "style.json",
+ "per_figure": {
+  "series_a": {
+   "figure": "series_a",
+   "input": "series_a.svg",
+   "color_map": {
+    "#1f3864": {
+     "to": "#333333",
+     "count": 1
+    },
+    "#4472c4": {
+     "to": "#1f77b4",
+     "count": 1
+    },
+    "#2f5597": {
+     "to": "#1f77b4",
+     "count": 1
+    },
+    "#ed7d31": {
+     "to": "#ff7f0e",
+     "count": 1
+    },
+    "#b85c18": {
+     "to": "#ff7f0e",
+     "count": 1
+    },
+    "#d9e2f3": {
+     "to": "#f2f6fa",
+     "count": 1
+    },
+    "#8ea9db": {
+     "to": "#7f7f7f",
+     "count": 1
+    },
+    "#e2efda": {
+     "to": "#f2f6fa",
+     "count": 1
+    },
+    "#a9d08e": {
+     "to": "#7f7f7f",
+     "count": 1
+    },
+    "#9ecae1": {
+     "to": "#f2f6fa",
+     "count": 2
+    },
+    "#1e6b1e": {
+     "to": "#2ca02c",
+     "count": 1
+    }
+   },
+   "color_kept_neutral": {
+    "#a5a5a5": 1
+   },
+   "font_map": {
+    "Times New Roman": "DejaVu Sans",
+    "Arial": "DejaVu Sans"
+   },
+   "font_size_map": {
+    "22": "20",
+    "15": "14",
+    "12": "11"
+   },
+   "stroke_width_map": {
+    "2.2": "1.6",
+    "1": "1.6"
+   },
+   "term_replacements": {
+    "离心管": 2
+   },
+   "assets": [
+    {
+     "object": "sample_tube",
+     "asset": "assets/sample_tube.svg",
+     "action": "replaced_group_children",
+     "by": "data-object=sample_tube",
+     "scale": 1.125
+    },
+    {
+     "object": "plate_reader",
+     "asset": "assets/plate_reader.svg",
+     "action": "replaced_group_children",
+     "by": "id~obj-plate-reader",
+     "scale": 1.125
+    },
+    {
+     "object": "sample_tube",
+     "asset": "assets/sample_tube.svg",
+     "action": "duplicated_for_count",
+     "count_required": 2
+    }
+   ],
+   "background_forced": 0,
+   "notes": [],
+   "canvas_after": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "font_family_canonical": "DejaVu Sans",
+   "terms_mode": "replace",
+   "output_svg": "work/_selfcheck/run/work/normalized/series_a.svg"
+  },
+  "series_b": {
+   "figure": "series_b",
+   "input": "series_b.svg",
+   "color_map": {
+    "#1f3864": {
+     "to": "#333333",
+     "count": 1
+    },
+    "#4472c4": {
+     "to": "#1f77b4",
+     "count": 1
+    },
+    "#2f5597": {
+     "to": "#1f77b4",
+     "count": 1
+    },
+    "#ed7d31": {
+     "to": "#ff7f0e",
+     "count": 1
+    },
+    "#b85c18": {
+     "to": "#ff7f0e",
+     "count": 1
+    },
+    "#d9e2f3": {
+     "to": "#f2f6fa",
+     "count": 1
+    },
+    "#8ea9db": {
+     "to": "#7f7f7f",
+     "count": 1
+    },
+    "#e2efda": {
+     "to": "#f2f6fa",
+     "count": 1
+    },
+    "#a9d08e": {
+     "to": "#7f7f7f",
+     "count": 1
+    },
+    "#9ecae1": {
+     "to": "#f2f6fa",
+     "count": 2
+    },
+    "#1e6b1e": {
+     "to": "#2ca02c",
+     "count": 2
+    },
+    "#70ad47": {
+     "to": "#2ca02c",
+     "count": 1
+    },
+    "#507e32": {
+     "to": "#2ca02c",
+     "count": 1
+    },
+    "#fff2cc": {
+     "to": "#f2f6fa",
+     "count": 1
+    },
+    "#ffd966": {
+     "to": "#ff7f0e",
+     "count": 1
+    },
+    "#3b7ddd": {
+     "to": "#1f77b4",
+     "count": 1
+    },
+    "#1f4e79": {
+     "to": "#1f77b4",
+     "count": 1
+    },
+    "#b85c00": {
+     "to": "#ff7f0e",
+     "count": 2
+    }
+   },
+   "color_kept_neutral": {
+    "#a5a5a5": 1
+   },
+   "font_map": {
+    "Helvetica": "DejaVu Sans"
+   },
+   "font_size_map": {
+    "18": "20",
+    "13": "14",
+    "12": "11"
+   },
+   "stroke_width_map": {
+    "1.5": "1.6",
+    "1": "1.6"
+   },
+   "term_replacements": {
+    "恒温箱": 1,
+    "酶标仪": 1
+   },
+   "assets": [
+    {
+     "object": "incubator",
+     "asset": "assets/incubator.svg",
+     "action": "replaced_group_children",
+     "by": "data-object=incubator",
+     "scale": 1.125
+    },
+    {
+     "object": "plate_reader",
+     "asset": "assets/plate_reader.svg",
+     "action": "inserted_icon_above_label",
+     "by": "text=读板机",
+     "scale": 0.5625
+    }
+   ],
+   "background_forced": 0,
+   "notes": [],
+   "canvas_after": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 640.0,
+    "height": 360.0,
+    "source": "viewBox",
+    "width_attr": "640",
+    "height_attr": "360"
+   },
+   "font_family_canonical": "DejaVu Sans",
+   "terms_mode": "replace",
+   "output_svg": "work/_selfcheck/run/work/normalized/series_b.svg"
+  }
+ },
+ "terms": {
+  "file": "terms.csv",
+  "mode": "replace",
+  "pairs": [
+   {
+    "variant": "离心管",
+    "canonical": "样本管"
+   },
+   {
+    "variant": "恒温箱",
+    "canonical": "培养箱"
+   },
+   {
+    "variant": "酶标仪",
+    "canonical": "读板机"
+   }
+  ],
+  "columns": [
+   "variant",
+   "canonical",
+   "note"
+  ],
+  "sheet_rows": 4
+ },
+ "asset_placements": [
+  {
+   "object": "sample_tube",
+   "asset": "assets/sample_tube.svg",
+   "count": 2
+  },
+  {
+   "object": "plate_reader",
+   "asset": "assets/plate_reader.svg",
+   "count": 2
+  },
+  {
+   "object": "incubator",
+   "asset": "assets/incubator.svg",
+   "count": 1
+  }
+ ],
+ "unresolved": [
+  {
+   "code": "W_PRIMITIVE_DELTA",
+   "where": "series_a",
+   "message": "primitives 6 -> 18 (placeholder/asset replacement)"
+  },
+  {
+   "code": "W_PRIMITIVE_DELTA",
+   "where": "series_b",
+   "message": "primitives 4 -> 13 (placeholder/asset replacement)"
+  }
+ ],
+ "notes": [
+  "Only presentation attributes and placeholder-asset substitutions changed; element geometry, positions and text labels (other than terms.csv canonical forms) were not rewritten.",
+  "Scientific content was not regenerated or invented: every label/number comes from the input SVG."
+ ]
+}
