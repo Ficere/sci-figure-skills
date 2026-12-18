@@ -1,6 +1,6 @@
 {
  "case_id": "SYN-G01-01",
- "generated_at_utc": "2026-12-18T21:16:49Z",
+ "generated_at_utc": "2026-12-18T21:23:21Z",
  "actions": [
   "read_case.py: discovered figures/assets/style/assets_map/terms from /input",
   "svg_inventory.py: parsed every SVG (canvas, colors, fonts, sizes, strokes, labels, ids)",

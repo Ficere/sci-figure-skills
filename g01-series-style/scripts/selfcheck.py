@@ -301,18 +301,21 @@ def main() -> int:
     if ex_out.exists():
         shutil.rmtree(ex_out)
     ex_out.mkdir(parents=True)
-    for f in ["series_a.svg", "series_b.svg", "series_a.png", "series_b.png",
-              "style_config.json", "asset_mapping.json", "terminology.json",
-              "figure_manifest.json", "change_log.json", "audit_report.md",
-              "validation.json", "result.json", "series_c.svg", "series_c.png",
-              "upsert_log.json"]:
+    # text-only package: PNG previews are produced at run time and are NOT shipped in the
+    # Skill package (the submission contract forbids binary files); the runtime outputs of this
+    # self-check are in work/_selfcheck/run/output.
+    for f in ["series_a.svg", "series_b.svg", "style_config.json", "asset_mapping.json",
+              "terminology.json", "figure_manifest.json", "change_log.json", "audit_report.md",
+              "validation.json", "result.json", "series_c.svg", "upsert_log.json"]:
         if (out / f).is_file():
             shutil.copyfile(out / f, ex_out / f)
     (ex_out / "README.md").write_text(
         "# Example output (SYNTHETIC — self-check fixture, NOT a hidden/formal case result)\n\n"
         "Produced by `python3 scripts/selfcheck.py --work <work>` from `examples/synthetic_case/` "
-        "(invented series figures, style, assets and terms). `series_c.*` is the upsert-reuse "
-        "demonstration. It shows the interface and full flow only; not a prepared answer.\n",
+        "(invented series figures, style, assets and terms). `series_c.svg` is the upsert-reuse "
+        "demonstration. PNG previews (`series_a.png`, `series_b.png`, `series_c.png`) are rendered "
+        "at run time and are intentionally NOT shipped here because the Skill package is text-only. "
+        "It shows the interface and full flow only; not a prepared answer.\n",
         encoding="utf-8")
 
     passed = sum(1 for _, ok, _ in RESULTS if ok)
