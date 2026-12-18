@@ -197,7 +197,7 @@ def main():
                 shutil.rmtree(exp)
             core.ensure_dir(exp)
             for f in ("diagram.svg", "diagram.png", "diagram.pdf", "changes.md",
-                      "result.json"):
+                      "result.json", "content_map.json", "compliance_checks.json"):
                 shutil.copyfile(out / f, exp / f)
             shutil.copyfile(wdir / "canonical.json", exp / "canonical.json")
             shutil.copyfile(wdir / "validation_report.json", exp / "validation_report.json")

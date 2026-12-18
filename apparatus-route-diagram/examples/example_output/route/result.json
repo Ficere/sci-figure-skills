@@ -133,7 +133,7 @@
     },
     "diagram.pdf": {
       "bytes": 291190,
-      "sha256": "8c4e330a51ee574c977019ec35d3cc01be4c7000c2c1b23fafbf7d4adfd87f13"
+      "sha256": "0e1224a8e31c89a90f52419e09d7de56379c6fb07a66414b26b6726527400638"
     },
     "diagram.png": {
       "bytes": 230031,
@@ -145,7 +145,7 @@
     },
     "result.json": {
       "bytes": 11094,
-      "sha256": "74a6e2c1053ec03ddac6ccd42cc9f714aa597b26d5d9987f6f4a142f723545e4"
+      "sha256": "5eb376d174061f1ff46e880cd6d8dfc92e9b92e339167b1e1ec9d847686fdd84"
     }
   },
   "limitations": "",

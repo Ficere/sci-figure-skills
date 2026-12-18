@@ -1,0 +1,70 @@
+{
+  "svg": {
+    "exists": true,
+    "is_svg": true,
+    "bytes": 27882,
+    "node_groups": 10,
+    "edge_groups": 11,
+    "layers": [
+      "layer-annotations",
+      "layer-edges",
+      "layer-legend",
+      "layer-nodes",
+      "layer-zones"
+    ],
+    "node_count_ok": true,
+    "edge_count_ok": true,
+    "has_metadata": true,
+    "viewbox": "0 0 1800 2436"
+  },
+  "png": {
+    "exists": true,
+    "is_png": true,
+    "not_blank": true,
+    "bytes": 230031,
+    "size": [
+      1800,
+      2436
+    ],
+    "distinct_colors_64x64": 1010,
+    "luma_std": 15.25,
+    "orientation": "portrait",
+    "orientation_ok": true
+  },
+  "pdf": {
+    "exists": true,
+    "is_pdf": true,
+    "bytes": 291190,
+    "pages": 1
+  },
+  "compliance": {
+    "svg_parses": true,
+    "svg_layers": [
+      "layer-annotations",
+      "layer-edges",
+      "layer-legend",
+      "layer-nodes",
+      "layer-zones"
+    ],
+    "svg_node_groups_match": true,
+    "svg_edge_groups_match": true,
+    "svg_has_metadata": true,
+    "png_valid": true,
+    "png_non_blank": true,
+    "png_orientation_ok": true,
+    "png_size": [
+      1800,
+      2436
+    ],
+    "pdf_valid": true,
+    "pdf_vector": false,
+    "validation_ok": true,
+    "citations_checked": 21,
+    "citations_missing": 0,
+    "citations_unresolved": 0,
+    "legend_count": 5,
+    "legend_auto_filled": [],
+    "encoding_count": [],
+    "uncertainty_count": 0
+  }
+}

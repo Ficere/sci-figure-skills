@@ -1,0 +1,94 @@
+{
+  "svg": {
+    "exists": true,
+    "is_svg": true,
+    "bytes": 22311,
+    "node_groups": 7,
+    "edge_groups": 6,
+    "layers": [
+      "layer-annotations",
+      "layer-edges",
+      "layer-legend",
+      "layer-nodes",
+      "layer-zones"
+    ],
+    "node_count_ok": true,
+    "edge_count_ok": true,
+    "has_metadata": true,
+    "viewbox": "0 0 2292 1512"
+  },
+  "png": {
+    "exists": true,
+    "is_png": true,
+    "not_blank": true,
+    "bytes": 222445,
+    "size": [
+      2292,
+      1512
+    ],
+    "distinct_colors_64x64": 963,
+    "luma_std": 19.8,
+    "orientation": "landscape",
+    "orientation_ok": true
+  },
+  "pdf": {
+    "exists": true,
+    "is_pdf": true,
+    "bytes": 246595,
+    "pages": 1
+  },
+  "compliance": {
+    "svg_parses": true,
+    "svg_layers": [
+      "layer-annotations",
+      "layer-edges",
+      "layer-legend",
+      "layer-nodes",
+      "layer-zones"
+    ],
+    "svg_node_groups_match": true,
+    "svg_edge_groups_match": true,
+    "svg_has_metadata": true,
+    "png_valid": true,
+    "png_non_blank": true,
+    "png_orientation_ok": true,
+    "png_size": [
+      2292,
+      1512
+    ],
+    "pdf_valid": true,
+    "pdf_vector": false,
+    "validation_ok": true,
+    "citations_checked": 13,
+    "citations_missing": 0,
+    "citations_unresolved": 0,
+    "legend_count": 5,
+    "legend_auto_filled": [
+      "encoding:node_size"
+    ],
+    "encoding_count": [
+      {
+        "channel": "node_size",
+        "label": "通量评分（合成）",
+        "unit": "",
+        "meaning": "节点越大评分越高",
+        "mapping": [
+          {
+            "key": "P1",
+            "value": 0.9
+          },
+          {
+            "key": "M1",
+            "value": 0.4
+          },
+          {
+            "key": "R1",
+            "value": 0.7
+          }
+        ],
+        "source": "apparatus.md#L20"
+      }
+    ],
+    "uncertainty_count": 0
+  }
+}

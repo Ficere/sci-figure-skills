@@ -1,0 +1,227 @@
+{
+  "path": "content_map.json",
+  "diagram_type": "apparatus",
+  "title": "实验装置与物料流向（合成示例）",
+  "legend": [
+    {
+      "key": "device",
+      "label": "装置/部件",
+      "kind": "node"
+    },
+    {
+      "key": "material",
+      "label": "物料/容器",
+      "kind": "node"
+    },
+    {
+      "key": "flow",
+      "label": "物料流（实线箭头）",
+      "kind": "edge"
+    },
+    {
+      "key": "waste",
+      "label": "废液/排出（虚线箭头）",
+      "kind": "edge"
+    }
+  ],
+  "legend_auto_filled": [
+    "encoding:node_size"
+  ],
+  "data_encoding": [
+    {
+      "channel": "node_size",
+      "label": "通量评分（合成）",
+      "unit": "",
+      "meaning": "节点越大评分越高",
+      "mapping": [
+        {
+          "key": "P1",
+          "value": 0.9
+        },
+        {
+          "key": "M1",
+          "value": 0.4
+        },
+        {
+          "key": "R1",
+          "value": 0.7
+        }
+      ],
+      "source": "apparatus.md#L20"
+    }
+  ],
+  "zones": [
+    {
+      "id": "z1",
+      "label": "进样与输送",
+      "order": 1
+    },
+    {
+      "id": "z2",
+      "label": "混合与反应",
+      "order": 2
+    },
+    {
+      "id": "z3",
+      "label": "检测与收集",
+      "order": 3
+    }
+  ],
+  "entities": [
+    {
+      "id": "V1",
+      "label": "进样瓶 V1",
+      "sublabel": "规格 2 mL",
+      "kind": "material",
+      "zone": "z1",
+      "ports": {
+        "out": "样品出口"
+      },
+      "source": "apparatus.md#L4",
+      "evidence": "进样瓶 V1（规格 2 mL）"
+    },
+    {
+      "id": "P1",
+      "label": "注射泵 P1",
+      "sublabel": "流量 5–500 µL/min",
+      "kind": "device",
+      "zone": "z1",
+      "ports": {
+        "in": "样品入口",
+        "out": "泵出口"
+      },
+      "source": "apparatus.md#L5",
+      "evidence": "注射泵 P1（流量 5–500 µL/min）"
+    },
+    {
+      "id": "M1",
+      "label": "混合器 M1",
+      "sublabel": "死体积 20 µL",
+      "kind": "device",
+      "zone": "z2",
+      "ports": {
+        "in": "入口",
+        "out": "出口"
+      },
+      "source": "apparatus.md#L6",
+      "evidence": "混合器 M1（死体积 20 µL）"
+    },
+    {
+      "id": "R1",
+      "label": "反应柱 R1",
+      "sublabel": "内径 4.6 mm，长度 150 mm",
+      "kind": "device",
+      "zone": "z2",
+      "ports": {
+        "in": "入口",
+        "out": "出口"
+      },
+      "source": "apparatus.md#L7",
+      "evidence": "反应柱 R1（内径 4.6 mm，长度 150 mm）"
+    },
+    {
+      "id": "D1",
+      "label": "紫外检测器 D1",
+      "sublabel": "波长 280 nm",
+      "kind": "device",
+      "zone": "z3",
+      "ports": {
+        "in": "入口",
+        "out": "出口"
+      },
+      "source": "apparatus.md#L8",
+      "evidence": "紫外检测器 D1（波长 280 nm）"
+    },
+    {
+      "id": "C1",
+      "label": "馏分收集器 C1",
+      "sublabel": "16 通道",
+      "kind": "device",
+      "zone": "z3",
+      "ports": {
+        "in": "入口",
+        "out": "废液出口"
+      },
+      "source": "apparatus.md#L9",
+      "evidence": "馏分收集器 C1（16 通道）"
+    },
+    {
+      "id": "W1",
+      "label": "废液瓶 W1",
+      "sublabel": "废液",
+      "kind": "material",
+      "zone": "z3",
+      "ports": {
+        "in": "废液入口"
+      },
+      "source": "apparatus.md#L17",
+      "evidence": "废液经馏分收集器 C1 出口排入废液瓶 W1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "V1",
+      "target": "P1",
+      "kind": "flow",
+      "label": "样品",
+      "evidence": "进样瓶 V1 中的样品通过管路连接到注射泵 P1 的入口",
+      "source_ref": "apparatus.md#L12"
+    },
+    {
+      "id": "e2",
+      "source": "P1",
+      "target": "M1",
+      "kind": "flow",
+      "label": "PEEK 管路",
+      "evidence": "注射泵 P1 出口经 PEEK 管路接入混合器 M1 入口",
+      "source_ref": "apparatus.md#L13"
+    },
+    {
+      "id": "e3",
+      "source": "M1",
+      "target": "R1",
+      "kind": "flow",
+      "label": "37 °C",
+      "evidence": "混合器 M1 出口连接到反应柱 R1 入口，柱温保持 37 °C",
+      "source_ref": "apparatus.md#L14"
+    },
+    {
+      "id": "e4",
+      "source": "R1",
+      "target": "D1",
+      "kind": "flow",
+      "label": "柱流出液",
+      "evidence": "反应柱 R1 出口接入紫外检测器 D1",
+      "source_ref": "apparatus.md#L15"
+    },
+    {
+      "id": "e5",
+      "source": "D1",
+      "target": "C1",
+      "kind": "flow",
+      "label": "检测后流出液",
+      "evidence": "紫外检测器 D1 出口流入馏分收集器 C1",
+      "source_ref": "apparatus.md#L16"
+    },
+    {
+      "id": "e6",
+      "source": "C1",
+      "target": "W1",
+      "kind": "waste",
+      "label": "废液",
+      "evidence": "废液经馏分收集器 C1 出口排入废液瓶 W1",
+      "source_ref": "apparatus.md#L17"
+    }
+  ],
+  "provenance": [
+    {
+      "what": "entity/edge extraction",
+      "how": "extract_materials.py candidates + manual confirmation against apparatus.md"
+    },
+    {
+      "what": "data encoding",
+      "how": "通量评分 from apparatus.md#L20 (synthetic)"
+    }
+  ]
+}

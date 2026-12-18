@@ -36,6 +36,8 @@ exceptions 以及 content_map.json、compliance_checks.json 两个文件），�
 | `diagram.pdf` | PDF（本机无矢量转换器时为 300dpi 光栅；有则矢量） |
 | `changes.md` | 来源与修改记录（实体/边表、图例、编码、版面、校验、不确定性） |
 | `result.json` | 结构化结果 + 门禁检查 + 文件 sha256 |
+| `content_map.json` | 节点/边 → 来源+摘录+类型+分区 的机器可读映射 |
+| `compliance_checks.json` | 格式/合规检查汇总 |
 | `canonical.json` / `validation_report.json` | 本次运行用的内容模型与校验报告 |
 
 ## example_output/route/
