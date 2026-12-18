@@ -1,0 +1,8 @@
+{
+  "case_id": "SYN-MECHANISM",
+  "kind": "public-synthetic-interface-only",
+  "task": "根据 paper.md 绘制 EGFR–MAPK 信号通路机制图",
+  "runtime_files": "paper.md",
+  "output_contract": ["case_id", "status", "editable_source", "export_artifact",
+                      "content_map", "compliance_checks", "exceptions"]
+}

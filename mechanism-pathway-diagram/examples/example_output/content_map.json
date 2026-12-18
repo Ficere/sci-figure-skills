@@ -1,0 +1,392 @@
+{
+  "path": "content_map.json",
+  "diagram_type": "mechanism",
+  "title": "EGFR–MAPK 信号通路（合成示例）",
+  "compartments": [
+    {
+      "id": "extracellular",
+      "label": "胞外空间 Extracellular space",
+      "kind": "extracellular",
+      "order": 1
+    },
+    {
+      "id": "membrane",
+      "label": "细胞膜 Plasma membrane",
+      "kind": "membrane",
+      "order": 2
+    },
+    {
+      "id": "cytoplasm",
+      "label": "细胞质 Cytoplasm",
+      "kind": "cytoplasm",
+      "order": 3
+    },
+    {
+      "id": "nucleus",
+      "label": "细胞核 Nucleus",
+      "kind": "nucleus",
+      "order": 4
+    }
+  ],
+  "legend": [
+    {
+      "key": "ligand",
+      "label": "配体",
+      "kind": "entity"
+    },
+    {
+      "key": "receptor",
+      "label": "受体（加粗边框）",
+      "kind": "entity"
+    },
+    {
+      "key": "protein",
+      "label": "蛋白",
+      "kind": "entity"
+    },
+    {
+      "key": "gene",
+      "label": "基因（斜体）",
+      "kind": "entity"
+    },
+    {
+      "key": "binding",
+      "label": "结合（双向）",
+      "kind": "edge"
+    },
+    {
+      "key": "activation",
+      "label": "激活",
+      "kind": "edge"
+    },
+    {
+      "key": "inhibition",
+      "label": "抑制（T 形端）",
+      "kind": "edge"
+    },
+    {
+      "key": "phosphorylation",
+      "label": "磷酸化（P 标记）",
+      "kind": "edge"
+    },
+    {
+      "key": "recruitment",
+      "label": "募集",
+      "kind": "edge"
+    },
+    {
+      "key": "transport",
+      "label": "转运/易位",
+      "kind": "edge"
+    },
+    {
+      "key": "expression",
+      "label": "表达（虚线）",
+      "kind": "edge"
+    },
+    {
+      "key": "feedback",
+      "label": "反馈（虚线）",
+      "kind": "edge"
+    }
+  ],
+  "legend_auto_filled": [
+    "evidence:strong",
+    "evidence:moderate",
+    "evidence:inferred",
+    "encoding:node_color"
+  ],
+  "data_encoding": [
+    {
+      "channel": "node_color",
+      "label": "log2FC（合成）",
+      "unit": "",
+      "meaning": "颜色越深表达越高",
+      "mapping": [
+        {
+          "key": "EGFR",
+          "value": 2.1
+        },
+        {
+          "key": "MYC",
+          "value": 1.8
+        },
+        {
+          "key": "DUSP6",
+          "value": -1.2
+        }
+      ],
+      "source": "paper.md#L22"
+    }
+  ],
+  "entities": [
+    {
+      "id": "EGF",
+      "label": "EGF",
+      "sublabel": "配体（合成）",
+      "entity_type": "ligand",
+      "id_source": "UniProt:P01133",
+      "compartment": "extracellular",
+      "source": "paper.md#L4",
+      "evidence": "在胞外空间，配体 EGF 与细胞膜上的受体 EGFR 结合"
+    },
+    {
+      "id": "EGFR",
+      "label": "human EGFR",
+      "sublabel": "受体酪氨酸激酶 (RTK)",
+      "entity_type": "receptor",
+      "species": "human",
+      "id_source": "UniProt:P00533",
+      "compartment": "membrane",
+      "membrane_spanning": true,
+      "source": "paper.md#L4-L5",
+      "evidence": "在胞外空间，配体 EGF 与细胞膜上的受体 EGFR 结合 ... EGFR 是跨膜受体，具有受体酪氨酸激酶活性"
+    },
+    {
+      "id": "GRB2",
+      "label": "GRB2",
+      "sublabel": "衔接蛋白",
+      "entity_type": "protein",
+      "id_source": "UniProt:P62993",
+      "compartment": "cytoplasm",
+      "source": "paper.md#L8",
+      "evidence": "在细胞质中，活化的 EGFR 募集衔接蛋白 GRB2"
+    },
+    {
+      "id": "SOS",
+      "label": "SOS",
+      "sublabel": "鸟苷酸交换因子",
+      "entity_type": "protein",
+      "id_source": "UniProt:Q07889",
+      "compartment": "cytoplasm",
+      "source": "paper.md#L9",
+      "evidence": "GRB2 与鸟苷酸交换因子 SOS 结合"
+    },
+    {
+      "id": "KRAS",
+      "label": "KRAS",
+      "sublabel": "小 G 蛋白",
+      "entity_type": "protein",
+      "id_source": "UniProt:P01116",
+      "compartment": "cytoplasm",
+      "source": "paper.md#L10",
+      "evidence": "SOS 激活小 G 蛋白 KRAS"
+    },
+    {
+      "id": "RAF",
+      "label": "RAF",
+      "sublabel": "丝氨酸/苏氨酸激酶",
+      "entity_type": "protein",
+      "id_source": "UniProt:P04049",
+      "compartment": "cytoplasm",
+      "source": "paper.md#L11",
+      "evidence": "KRAS 募集并激活 RAF 激酶"
+    },
+    {
+      "id": "MEK",
+      "label": "MEK",
+      "sublabel": "双特异性激酶",
+      "entity_type": "protein",
+      "id_source": "UniProt:Q02750",
+      "compartment": "cytoplasm",
+      "source": "paper.md#L12",
+      "evidence": "RAF 磷酸化 MEK"
+    },
+    {
+      "id": "ERK",
+      "label": "ERK",
+      "sublabel": "MAP 激酶（胞质）",
+      "entity_type": "protein",
+      "id_source": "UniProt:P28482",
+      "compartment": "cytoplasm",
+      "source": "paper.md#L13",
+      "evidence": "MEK 磷酸化 ERK"
+    },
+    {
+      "id": "pERK",
+      "label": "p-ERK",
+      "sublabel": "磷酸化 ERK（核内）",
+      "entity_type": "protein",
+      "id_source": "UniProt:P28482",
+      "compartment": "nucleus",
+      "source": "paper.md#L16",
+      "evidence": "磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1"
+    },
+    {
+      "id": "ELK1",
+      "label": "ELK1",
+      "sublabel": "转录因子",
+      "entity_type": "protein",
+      "id_source": "UniProt:P19419",
+      "compartment": "nucleus",
+      "source": "paper.md#L16",
+      "evidence": "磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1"
+    },
+    {
+      "id": "MYC",
+      "label": "MYC",
+      "sublabel": "原癌基因（斜体）",
+      "entity_type": "gene",
+      "id_source": "NCBI:4609",
+      "compartment": "nucleus",
+      "source": "paper.md#L17",
+      "evidence": "ELK1 促进基因 MYC 的表达"
+    },
+    {
+      "id": "DUSP6",
+      "label": "DUSP6",
+      "sublabel": "双特异性磷酸酶",
+      "entity_type": "protein",
+      "id_source": "UniProt:Q16828",
+      "compartment": "cytoplasm",
+      "source": "paper.md#L18",
+      "evidence": "ERK 促进磷酸酶 DUSP6 的表达，DUSP6 抑制 ERK（负反馈）"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "i1",
+      "source": "EGF",
+      "target": "EGFR",
+      "kind": "binding",
+      "label": "配体结合",
+      "evidence_level": "strong",
+      "evidence": "在胞外空间，配体 EGF 与细胞膜上的受体 EGFR 结合",
+      "source_ref": "paper.md#L4"
+    },
+    {
+      "id": "i2",
+      "source": "EGFR",
+      "target": "GRB2",
+      "kind": "recruitment",
+      "label": "募集",
+      "evidence_level": "strong",
+      "evidence": "在细胞质中，活化的 EGFR 募集衔接蛋白 GRB2",
+      "source_ref": "paper.md#L8"
+    },
+    {
+      "id": "i3",
+      "source": "GRB2",
+      "target": "SOS",
+      "kind": "binding",
+      "label": "结合",
+      "evidence_level": "strong",
+      "evidence": "GRB2 与鸟苷酸交换因子 SOS 结合",
+      "source_ref": "paper.md#L9"
+    },
+    {
+      "id": "i4",
+      "source": "SOS",
+      "target": "KRAS",
+      "kind": "activation",
+      "label": "激活",
+      "evidence_level": "strong",
+      "evidence": "SOS 激活小 G 蛋白 KRAS",
+      "source_ref": "paper.md#L10"
+    },
+    {
+      "id": "i5",
+      "source": "KRAS",
+      "target": "RAF",
+      "kind": "activation",
+      "label": "募集并激活",
+      "evidence_level": "strong",
+      "evidence": "KRAS 募集并激活 RAF 激酶",
+      "source_ref": "paper.md#L11"
+    },
+    {
+      "id": "i6",
+      "source": "RAF",
+      "target": "MEK",
+      "kind": "phosphorylation",
+      "label": "磷酸化",
+      "evidence_level": "strong",
+      "evidence": "RAF 磷酸化 MEK",
+      "source_ref": "paper.md#L12"
+    },
+    {
+      "id": "i7",
+      "source": "MEK",
+      "target": "ERK",
+      "kind": "phosphorylation",
+      "label": "磷酸化",
+      "evidence_level": "strong",
+      "evidence": "MEK 磷酸化 ERK",
+      "source_ref": "paper.md#L13"
+    },
+    {
+      "id": "i8",
+      "source": "ERK",
+      "target": "pERK",
+      "kind": "transport",
+      "label": "入核转位",
+      "evidence_level": "moderate",
+      "evidence": "磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1",
+      "source_ref": "paper.md#L16"
+    },
+    {
+      "id": "i9",
+      "source": "pERK",
+      "target": "ELK1",
+      "kind": "phosphorylation",
+      "label": "磷酸化",
+      "evidence_level": "strong",
+      "evidence": "磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1",
+      "source_ref": "paper.md#L16"
+    },
+    {
+      "id": "i10",
+      "source": "ELK1",
+      "target": "MYC",
+      "kind": "expression",
+      "label": "促进表达",
+      "evidence_level": "strong",
+      "evidence": "ELK1 促进基因 MYC 的表达",
+      "source_ref": "paper.md#L17"
+    },
+    {
+      "id": "i11",
+      "source": "ERK",
+      "target": "DUSP6",
+      "kind": "expression",
+      "label": "促进表达",
+      "evidence_level": "strong",
+      "evidence": "ERK 促进磷酸酶 DUSP6 的表达，DUSP6 抑制 ERK（负反馈）",
+      "source_ref": "paper.md#L18"
+    },
+    {
+      "id": "i12",
+      "source": "DUSP6",
+      "target": "ERK",
+      "kind": "inhibition",
+      "label": "负反馈抑制",
+      "evidence_level": "moderate",
+      "evidence": "ERK 促进磷酸酶 DUSP6 的表达，DUSP6 抑制 ERK（负反馈）",
+      "source_ref": "paper.md#L18"
+    },
+    {
+      "id": "i13",
+      "source": "MYC",
+      "target": "EGFR",
+      "kind": "feedback",
+      "label": "反馈上调 EGFR 表达",
+      "evidence_level": "inferred",
+      "evidence": "MYC 可能反馈上调 EGFR 的表达（推断）",
+      "source_ref": "paper.md#L19"
+    }
+  ],
+  "provenance": [
+    {
+      "what": "entity/compartment/interaction extraction",
+      "how": "extract_mechanism.py candidates + manual confirmation against paper.md"
+    },
+    {
+      "what": "gene/protein naming",
+      "how": "MYC 为基因（斜体），EGFR 为 human 受体，p-ERK 与胞质 ERK 区分"
+    },
+    {
+      "what": "data encoding",
+      "how": "log2FC from paper.md#L22 (synthetic)"
+    }
+  ]
+}

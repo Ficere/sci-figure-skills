@@ -61,6 +61,12 @@
 
 **实际做过的验证**（全部本地、合成自备样例，不涉及平台隐藏案例）：
 
+0. **契约形态覆盖**：除文件路径契约外，`selfcheck.py` 还跑了「结果字段列表」契约
+   （`case_id/status/editable_source/export_artifact/content_map/compliance_checks/
+   exceptions`）——`read_case.py` 识别为 result fields，`finalize.py` 生成
+   `diagram.svg/png/pdf` + `content_map.json` + `compliance_checks.json` 并在
+   `result.json` 回填全部字段与映射内容（实体/边/来源、检查项、exceptions）。
+
 1. 一键 `scripts/selfcheck.py` 跑通两条链路并全部 PASS：
    - 装置图（landscape，7 节点/6 边/3 分区，含物料椭圆、设备接口、废液虚线、节点大小
      编码）：`read_case → extract → validate → render → finalize`，SVG/PNG/PDF 齐全，

@@ -38,6 +38,26 @@
 但如果 `required` 且指向一个不存在的路径，`finalize` 会 FAIL 并打印该字段——此时手动把
 对应产物复制成该文件名后重跑 `finalize`（或把 `--spec`/`changes_spec.json` 写清）。
 
+### 另一种形态：结果字段列表 / 字段→说明
+
+本族运行时也可能只给**结果字段名**（没有文件路径），例如
+
+```json
+{"case_id": "SYN-FIGURE", "kind": "public-synthetic-interface-only",
+ "output_contract": ["case_id", "status", "editable_source", "export_artifact",
+                     "content_map", "compliance_checks", "exceptions"],
+ "runtime_files": "Actual source plus artifacts/figure-workorder.json and data when relevant"}
+```
+
+或字段→要求的字典（如 `{"deliverable": "可编辑的目标文稿", "preserved_facts": "…"}`）。
+`core.parse_contract` 的判定：字符串像文件名（有已知扩展名、无空格/中文）→ 文件交付；
+否则 → 结果字段。`finalize.py` 对结果字段取值：`editable_source`→`diagram.svg`、
+`export_artifact`→`diagram.png`、`content_map`→实体/边/来源对象、`compliance_checks`→
+检查对象、`exceptions`→不确定性+限制列表；未知字段写 `null` 并列入
+`unmapped_result_fields`。若存在 `*workorder*.json`，`read_case.py` 会读取并记录
+（`workorder_path`/`workorder`），其 `output_contract`/`required_outputs` 在 case 未给出
+契约时作为兜底。
+
 ## result.json
 
 ```json

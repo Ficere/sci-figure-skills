@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1730" height="1135" viewBox="0 0 1730 1135" font-family="Noto Sans CJK SC, Source Han Sans SC, DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="0" width="1730" height="1135" fill="#FFFFFF"/>
+<metadata id="diagram-provenance">{&quot;generator&quot;: &quot;mechanism-pathway-diagram/1.0 (render_mechanism.py)&quot;, &quot;case_id&quot;: &quot;SYN-MECHANISM&quot;, &quot;title&quot;: &quot;EGFR–MAPK 信号通路（合成示例）&quot;, &quot;orientation&quot;: &quot;portrait&quot;, &quot;compartments&quot;: [{&quot;id&quot;: &quot;extracellular&quot;, &quot;label&quot;: &quot;胞外空间 Extracellular space&quot;, &quot;kind&quot;: &quot;extracellular&quot;}, {&quot;id&quot;: &quot;membrane&quot;, &quot;label&quot;: &quot;细胞膜 Plasma membrane&quot;, &quot;kind&quot;: &quot;membrane&quot;}, {&quot;id&quot;: &quot;cytoplasm&quot;, &quot;label&quot;: &quot;细胞质 Cytoplasm&quot;, &quot;kind&quot;: &quot;cytoplasm&quot;}, {&quot;id&quot;: &quot;nucleus&quot;, &quot;label&quot;: &quot;细胞核 Nucleus&quot;, &quot;kind&quot;: &quot;nucleus&quot;}], &quot;entities&quot;: [{&quot;id&quot;: &quot;EGF&quot;, &quot;label&quot;: &quot;EGF&quot;, &quot;entity_type&quot;: &quot;ligand&quot;, &quot;compartment&quot;: &quot;extracellular&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L4&quot;, &quot;evidence&quot;: &quot;在胞外空间，配体 EGF 与细胞膜上的受体 EGFR 结合&quot;}, {&quot;id&quot;: &quot;EGFR&quot;, &quot;label&quot;: &quot;human EGFR&quot;, &quot;entity_type&quot;: &quot;receptor&quot;, &quot;compartment&quot;: &quot;membrane&quot;, &quot;species&quot;: &quot;human&quot;, &quot;membrane_spanning&quot;: true, &quot;source&quot;: &quot;paper.md#L4-L5&quot;, &quot;evidence&quot;: &quot;在胞外空间，配体 EGF 与细胞膜上的受体 EGFR 结合 ... EGFR 是跨膜受体，具有受体酪氨酸激酶活性&quot;}, {&quot;id&quot;: &quot;GRB2&quot;, &quot;label&quot;: &quot;GRB2&quot;, &quot;entity_type&quot;: &quot;protein&quot;, &quot;compartment&quot;: &quot;cytoplasm&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L8&quot;, &quot;evidence&quot;: &quot;在细胞质中，活化的 EGFR 募集衔接蛋白 GRB2&quot;}, {&quot;id&quot;: &quot;SOS&quot;, &quot;label&quot;: &quot;SOS&quot;, &quot;entity_type&quot;: &quot;protein&quot;, &quot;compartment&quot;: &quot;cytoplasm&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L9&quot;, &quot;evidence&quot;: &quot;GRB2 与鸟苷酸交换因子 SOS 结合&quot;}, {&quot;id&quot;: &quot;KRAS&quot;, &quot;label&quot;: &quot;KRAS&quot;, &quot;entity_type&quot;: &quot;protein&quot;, &quot;compartment&quot;: &quot;cytoplasm&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L10&quot;, &quot;evidence&quot;: &quot;SOS 激活小 G 蛋白 KRAS&quot;}, {&quot;id&quot;: &quot;RAF&quot;, &quot;label&quot;: &quot;RAF&quot;, &quot;entity_type&quot;: &quot;protein&quot;, &quot;compartment&quot;: &quot;cytoplasm&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L11&quot;, &quot;evidence&quot;: &quot;KRAS 募集并激活 RAF 激酶&quot;}, {&quot;id&quot;: &quot;MEK&quot;, &quot;label&quot;: &quot;MEK&quot;, &quot;entity_type&quot;: &quot;protein&quot;, &quot;compartment&quot;: &quot;cytoplasm&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L12&quot;, &quot;evidence&quot;: &quot;RAF 磷酸化 MEK&quot;}, {&quot;id&quot;: &quot;ERK&quot;, &quot;label&quot;: &quot;ERK&quot;, &quot;entity_type&quot;: &quot;protein&quot;, &quot;compartment&quot;: &quot;cytoplasm&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L13&quot;, &quot;evidence&quot;: &quot;MEK 磷酸化 ERK&quot;}, {&quot;id&quot;: &quot;pERK&quot;, &quot;label&quot;: &quot;p-ERK&quot;, &quot;entity_type&quot;: &quot;protein&quot;, &quot;compartment&quot;: &quot;nucleus&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L16&quot;, &quot;evidence&quot;: &quot;磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1&quot;}, {&quot;id&quot;: &quot;ELK1&quot;, &quot;label&quot;: &quot;ELK1&quot;, &quot;entity_type&quot;: &quot;protein&quot;, &quot;compartment&quot;: &quot;nucleus&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L16&quot;, &quot;evidence&quot;: &quot;磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1&quot;}, {&quot;id&quot;: &quot;MYC&quot;, &quot;label&quot;: &quot;MYC&quot;, &quot;entity_type&quot;: &quot;gene&quot;, &quot;compartment&quot;: &quot;nucleus&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L17&quot;, &quot;evidence&quot;: &quot;ELK1 促进基因 MYC 的表达&quot;}, {&quot;id&quot;: &quot;DUSP6&quot;, &quot;label&quot;: &quot;DUSP6&quot;, &quot;entity_type&quot;: &quot;protein&quot;, &quot;compartment&quot;: &quot;cytoplasm&quot;, &quot;species&quot;: &quot;&quot;, &quot;membrane_spanning&quot;: false, &quot;source&quot;: &quot;paper.md#L18&quot;, &quot;evidence&quot;: &quot;ERK 促进磷酸酶 DUSP6 的表达，DUSP6 抑制 ERK（负反馈）&quot;}], &quot;interactions&quot;: [{&quot;id&quot;: &quot;i1&quot;, &quot;source&quot;: &quot;EGF&quot;, &quot;target&quot;: &quot;EGFR&quot;, &quot;kind&quot;: &quot;binding&quot;, &quot;style&quot;: &quot;both&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;配体结合&quot;, &quot;source_ref&quot;: &quot;paper.md#L4&quot;, &quot;evidence&quot;: &quot;在胞外空间，配体 EGF 与细胞膜上的受体 EGFR 结合&quot;}, {&quot;id&quot;: &quot;i2&quot;, &quot;source&quot;: &quot;EGFR&quot;, &quot;target&quot;: &quot;GRB2&quot;, &quot;kind&quot;: &quot;recruitment&quot;, &quot;style&quot;: &quot;arrow&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;募集&quot;, &quot;source_ref&quot;: &quot;paper.md#L8&quot;, &quot;evidence&quot;: &quot;在细胞质中，活化的 EGFR 募集衔接蛋白 GRB2&quot;}, {&quot;id&quot;: &quot;i3&quot;, &quot;source&quot;: &quot;GRB2&quot;, &quot;target&quot;: &quot;SOS&quot;, &quot;kind&quot;: &quot;binding&quot;, &quot;style&quot;: &quot;both&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;结合&quot;, &quot;source_ref&quot;: &quot;paper.md#L9&quot;, &quot;evidence&quot;: &quot;GRB2 与鸟苷酸交换因子 SOS 结合&quot;}, {&quot;id&quot;: &quot;i4&quot;, &quot;source&quot;: &quot;SOS&quot;, &quot;target&quot;: &quot;KRAS&quot;, &quot;kind&quot;: &quot;activation&quot;, &quot;style&quot;: &quot;arrow&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;激活&quot;, &quot;source_ref&quot;: &quot;paper.md#L10&quot;, &quot;evidence&quot;: &quot;SOS 激活小 G 蛋白 KRAS&quot;}, {&quot;id&quot;: &quot;i5&quot;, &quot;source&quot;: &quot;KRAS&quot;, &quot;target&quot;: &quot;RAF&quot;, &quot;kind&quot;: &quot;activation&quot;, &quot;style&quot;: &quot;arrow&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;募集并激活&quot;, &quot;source_ref&quot;: &quot;paper.md#L11&quot;, &quot;evidence&quot;: &quot;KRAS 募集并激活 RAF 激酶&quot;}, {&quot;id&quot;: &quot;i6&quot;, &quot;source&quot;: &quot;RAF&quot;, &quot;target&quot;: &quot;MEK&quot;, &quot;kind&quot;: &quot;phosphorylation&quot;, &quot;style&quot;: &quot;arrow&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;磷酸化&quot;, &quot;source_ref&quot;: &quot;paper.md#L12&quot;, &quot;evidence&quot;: &quot;RAF 磷酸化 MEK&quot;}, {&quot;id&quot;: &quot;i7&quot;, &quot;source&quot;: &quot;MEK&quot;, &quot;target&quot;: &quot;ERK&quot;, &quot;kind&quot;: &quot;phosphorylation&quot;, &quot;style&quot;: &quot;arrow&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;磷酸化&quot;, &quot;source_ref&quot;: &quot;paper.md#L13&quot;, &quot;evidence&quot;: &quot;MEK 磷酸化 ERK&quot;}, {&quot;id&quot;: &quot;i8&quot;, &quot;source&quot;: &quot;ERK&quot;, &quot;target&quot;: &quot;pERK&quot;, &quot;kind&quot;: &quot;transport&quot;, &quot;style&quot;: &quot;arrow&quot;, &quot;evidence_level&quot;: &quot;moderate&quot;, &quot;label&quot;: &quot;入核转位&quot;, &quot;source_ref&quot;: &quot;paper.md#L16&quot;, &quot;evidence&quot;: &quot;磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1&quot;}, {&quot;id&quot;: &quot;i9&quot;, &quot;source&quot;: &quot;pERK&quot;, &quot;target&quot;: &quot;ELK1&quot;, &quot;kind&quot;: &quot;phosphorylation&quot;, &quot;style&quot;: &quot;arrow&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;磷酸化&quot;, &quot;source_ref&quot;: &quot;paper.md#L16&quot;, &quot;evidence&quot;: &quot;磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1&quot;}, {&quot;id&quot;: &quot;i10&quot;, &quot;source&quot;: &quot;ELK1&quot;, &quot;target&quot;: &quot;MYC&quot;, &quot;kind&quot;: &quot;expression&quot;, &quot;style&quot;: &quot;dashed&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;促进表达&quot;, &quot;source_ref&quot;: &quot;paper.md#L17&quot;, &quot;evidence&quot;: &quot;ELK1 促进基因 MYC 的表达&quot;}, {&quot;id&quot;: &quot;i11&quot;, &quot;source&quot;: &quot;ERK&quot;, &quot;target&quot;: &quot;DUSP6&quot;, &quot;kind&quot;: &quot;expression&quot;, &quot;style&quot;: &quot;dashed&quot;, &quot;evidence_level&quot;: &quot;strong&quot;, &quot;label&quot;: &quot;促进表达&quot;, &quot;source_ref&quot;: &quot;paper.md#L18&quot;, &quot;evidence&quot;: &quot;ERK 促进磷酸酶 DUSP6 的表达，DUSP6 抑制 ERK（负反馈）&quot;}, {&quot;id&quot;: &quot;i12&quot;, &quot;source&quot;: &quot;DUSP6&quot;, &quot;target&quot;: &quot;ERK&quot;, &quot;kind&quot;: &quot;inhibition&quot;, &quot;style&quot;: &quot;inhibit&quot;, &quot;evidence_level&quot;: &quot;moderate&quot;, &quot;label&quot;: &quot;负反馈抑制&quot;, &quot;source_ref&quot;: &quot;paper.md#L18&quot;, &quot;evidence&quot;: &quot;ERK 促进磷酸酶 DUSP6 的表达，DUSP6 抑制 ERK（负反馈）&quot;}, {&quot;id&quot;: &quot;i13&quot;, &quot;source&quot;: &quot;MYC&quot;, &quot;target&quot;: &quot;EGFR&quot;, &quot;kind&quot;: &quot;feedback&quot;, &quot;style&quot;: &quot;dotted&quot;, &quot;evidence_level&quot;: &quot;inferred&quot;, &quot;label&quot;: &quot;反馈上调 EGFR 表达&quot;, &quot;source_ref&quot;: &quot;paper.md#L19&quot;, &quot;evidence&quot;: &quot;MYC 可能反馈上调 EGFR 的表达（推断）&quot;}], &quot;provenance&quot;: [{&quot;what&quot;: &quot;entity/compartment/interaction extraction&quot;, &quot;how&quot;: &quot;extract_mechanism.py candidates + manual confirmation against paper.md&quot;}, {&quot;what&quot;: &quot;gene/protein naming&quot;, &quot;how&quot;: &quot;MYC 为基因（斜体），EGFR 为 human 受体，p-ERK 与胞质 ERK 区分&quot;}, {&quot;what&quot;: &quot;data encoding&quot;, &quot;how&quot;: &quot;log2FC from paper.md#L22 (synthetic)&quot;}]}</metadata>
+<rect x="0.00" y="0.00" width="1730.00" height="1135.00" rx="0.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="64.00" y="30.00" fill="#12233A" font-size="30.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="64.00" dy="0.00">EGFR–MAPK 信号通路（合成示例）</tspan>
+</text>
+<text x="64.00" y="70.00" fill="#526173" font-size="17.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="64.00" dy="0.00">source: paper.md · synthetic self-check, not a formal case</tspan>
+</text>
+<g id="layer-compartments" data-role="compartments">
+<g id="compartment-extracellular" data-kind="extracellular" data-order="1">
+<rect x="40.00" y="126.00" width="1612.00" height="148.33" rx="12.00" fill="#F8FAFC" stroke="#D5DDE8" stroke-width="1.30"/>
+<text x="54.00" y="142.00" fill="#3B4A5E" font-size="15.5" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="54.00" dy="0.00">胞外空间 Extracellular space</tspan>
+</text>
+</g>
+<g id="compartment-membrane" data-kind="membrane" data-order="2">
+<rect x="40.00" y="308.33" width="1612.00" height="165.88" rx="12.00" fill="#FFF7E6" stroke="#E0C98A" stroke-width="1.20"/>
+<polyline points="52.00,315.33 1640.00,315.33" fill="none" stroke="#D9B45C" stroke-width="1.20" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polyline points="52.00,467.21 1640.00,467.21" fill="none" stroke="#D9B45C" stroke-width="1.20" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<text x="54.00" y="324.33" fill="#3B4A5E" font-size="15.5" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="54.00" dy="0.00">细胞膜 Plasma membrane</tspan>
+</text>
+</g>
+<g id="compartment-cytoplasm" data-kind="cytoplasm" data-order="3">
+<rect x="40.00" y="508.21" width="1612.00" height="148.33" rx="12.00" fill="#F1F8F1" stroke="#D5DDE8" stroke-width="1.30"/>
+<text x="54.00" y="524.21" fill="#3B4A5E" font-size="15.5" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="54.00" dy="0.00">细胞质 Cytoplasm</tspan>
+</text>
+</g>
+<g id="compartment-nucleus" data-kind="nucleus" data-order="4">
+<rect x="40.00" y="690.54" width="1612.00" height="148.33" rx="12.00" fill="#F3F1FB" stroke="#D5DDE8" stroke-width="1.30"/>
+<text x="54.00" y="706.54" fill="#3B4A5E" font-size="15.5" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="54.00" dy="0.00">细胞核 Nucleus</tspan>
+</text>
+</g>
+</g>
+<g id="layer-interactions" data-role="interactions">
+<g id="interaction-i1" data-source="EGF" data-target="EGFR" data-kind="binding" data-style="both" data-evidence-level="strong" data-source-ref="paper.md#L4">
+<polyline points="846.00,260.33 846.00,291.33 846.00,341.53" fill="none" stroke="#0F766E" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="846.00,352.33 841.38,340.33 850.62,340.33" fill="#0F766E" stroke="none" stroke-width="1.00"/>
+<polygon points="846.00,260.33 850.62,272.33 841.38,272.33" fill="#0F766E" stroke="none" stroke-width="1.00"/>
+<rect x="854.00" y="311.45" width="56.00" height="20.75" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="882.00" y="321.83" fill="#0F766E" font-size="12.8" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="882.00" dy="0.00">配体结合</tspan>
+</text>
+</g>
+<g id="interaction-i2" data-source="EGFR" data-target="GRB2" data-kind="recruitment" data-style="arrow" data-evidence-level="strong" data-source-ref="paper.md#L8">
+<polyline points="846.00,460.21 846.00,491.21 150.00,491.21 150.00,541.41" fill="none" stroke="#0E7490" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150.00,552.21 145.38,540.21 154.62,540.21" fill="#0E7490" stroke="none" stroke-width="1.00"/>
+<rect x="480.00" y="467.21" width="36.00" height="22.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="498.00" y="478.21" fill="#0E7490" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="498.00" dy="0.00">募集</tspan>
+</text>
+</g>
+<g id="interaction-i3" data-source="GRB2" data-target="SOS" data-kind="binding" data-style="both" data-evidence-level="strong" data-source-ref="paper.md#L9">
+<polyline points="236.00,597.38 285.20,597.38" fill="none" stroke="#0F766E" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="296.00,597.38 284.00,601.99 284.00,592.76" fill="#0F766E" stroke="none" stroke-width="1.00"/>
+<polygon points="236.00,597.38 248.00,592.76 248.00,601.99" fill="#0F766E" stroke="none" stroke-width="1.00"/>
+<rect x="248.00" y="573.38" width="36.00" height="22.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="266.00" y="584.38" fill="#0F766E" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="266.00" dy="0.00">结合</tspan>
+</text>
+</g>
+<g id="interaction-i4" data-source="SOS" data-target="KRAS" data-kind="activation" data-style="arrow" data-evidence-level="strong" data-source-ref="paper.md#L10">
+<polyline points="468.00,597.38 517.20,597.38" fill="none" stroke="#1F7A3D" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="528.00,597.38 516.00,601.99 516.00,592.76" fill="#1F7A3D" stroke="none" stroke-width="1.00"/>
+<rect x="480.00" y="573.38" width="36.00" height="22.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="498.00" y="584.38" fill="#1F7A3D" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="498.00" dy="0.00">激活</tspan>
+</text>
+</g>
+<g id="interaction-i5" data-source="KRAS" data-target="RAF" data-kind="activation" data-style="arrow" data-evidence-level="strong" data-source-ref="paper.md#L11">
+<polyline points="700.00,597.38 749.20,597.38" fill="none" stroke="#1F7A3D" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="760.00,597.38 748.00,601.99 748.00,592.76" fill="#1F7A3D" stroke="none" stroke-width="1.00"/>
+<rect x="701.00" y="577.38" width="58.00" height="18.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="730.00" y="586.38" fill="#1F7A3D" font-size="10.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="730.00" dy="0.00">募集并激活</tspan>
+</text>
+</g>
+<g id="interaction-i6" data-source="RAF" data-target="MEK" data-kind="phosphorylation" data-style="arrow" data-evidence-level="strong" data-source-ref="paper.md#L12">
+<polyline points="932.00,597.38 981.20,597.38" fill="none" stroke="#1D4ED8" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="992.00,597.38 980.00,601.99 980.00,592.76" fill="#1D4ED8" stroke="none" stroke-width="1.00"/>
+<ellipse cx="972.00" cy="597.38" rx="9.50" ry="9.50" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.80"/>
+<text x="972.00" y="597.88" fill="#1D4ED8" font-size="10.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="972.00" dy="0.00">P</tspan>
+</text>
+<rect x="937.00" y="573.38" width="50.00" height="22.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="962.00" y="584.38" fill="#1D4ED8" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="962.00" dy="0.00">磷酸化</tspan>
+</text>
+</g>
+<g id="interaction-i7" data-source="MEK" data-target="ERK" data-kind="phosphorylation" data-style="arrow" data-evidence-level="strong" data-source-ref="paper.md#L13">
+<polyline points="1164.00,597.38 1213.20,597.38" fill="none" stroke="#1D4ED8" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1224.00,597.38 1212.00,601.99 1212.00,592.76" fill="#1D4ED8" stroke="none" stroke-width="1.00"/>
+<ellipse cx="1204.00" cy="597.38" rx="9.50" ry="9.50" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.80"/>
+<text x="1204.00" y="597.88" fill="#1D4ED8" font-size="10.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1204.00" dy="0.00">P</tspan>
+</text>
+<rect x="1169.00" y="573.38" width="50.00" height="22.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="1194.00" y="584.38" fill="#1D4ED8" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1194.00" dy="0.00">磷酸化</tspan>
+</text>
+</g>
+<g id="interaction-i8" data-source="ERK" data-target="pERK" data-kind="transport" data-style="arrow" data-evidence-level="moderate" data-source-ref="paper.md#L16">
+<polyline points="1310.00,642.54 1310.00,673.54 614.00,673.54 614.00,723.74" fill="none" stroke="#B45309" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="614.00,734.54 609.38,722.54 618.62,722.54" fill="#B45309" stroke="none" stroke-width="1.00"/>
+<rect x="930.00" y="649.54" width="64.00" height="22.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="962.00" y="660.54" fill="#B45309" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="962.00" dy="0.00">入核转位</tspan>
+</text>
+</g>
+<g id="interaction-i9" data-source="pERK" data-target="ELK1" data-kind="phosphorylation" data-style="arrow" data-evidence-level="strong" data-source-ref="paper.md#L16">
+<polyline points="700.00,779.70 749.20,779.70" fill="none" stroke="#1D4ED8" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="760.00,779.70 748.00,784.32 748.00,775.09" fill="#1D4ED8" stroke="none" stroke-width="1.00"/>
+<ellipse cx="740.00" cy="779.70" rx="9.50" ry="9.50" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.80"/>
+<text x="740.00" y="780.20" fill="#1D4ED8" font-size="10.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="740.00" dy="0.00">P</tspan>
+</text>
+<rect x="705.00" y="755.70" width="50.00" height="22.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="730.00" y="766.70" fill="#1D4ED8" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="730.00" dy="0.00">磷酸化</tspan>
+</text>
+</g>
+<g id="interaction-i10" data-source="ELK1" data-target="MYC" data-kind="expression" data-style="dashed" data-evidence-level="strong" data-source-ref="paper.md#L17">
+<polyline points="932.00,779.70 981.20,779.70" fill="none" stroke="#6D28D9" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polygon points="992.00,779.70 980.00,784.32 980.00,775.09" fill="#6D28D9" stroke="none" stroke-width="1.00"/>
+<rect x="934.00" y="757.20" width="56.00" height="20.50" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="962.00" y="767.45" fill="#6D28D9" font-size="12.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="962.00" dy="0.00">促进表达</tspan>
+</text>
+</g>
+<g id="interaction-i11" data-source="ERK" data-target="DUSP6" data-kind="expression" data-style="dashed" data-evidence-level="strong" data-source-ref="paper.md#L18">
+<polyline points="1396.00,597.38 1445.20,597.38" fill="none" stroke="#6D28D9" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polygon points="1456.00,597.38 1444.00,601.99 1444.00,592.76" fill="#6D28D9" stroke="none" stroke-width="1.00"/>
+<rect x="1398.00" y="574.88" width="56.00" height="20.50" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="1426.00" y="585.12" fill="#6D28D9" font-size="12.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1426.00" dy="0.00">促进表达</tspan>
+</text>
+</g>
+<g id="interaction-i12" data-source="DUSP6" data-target="ERK" data-kind="inhibition" data-style="inhibit" data-evidence-level="moderate" data-source-ref="paper.md#L18">
+<polyline points="1456.00,597.38 1397.00,597.38" fill="none" stroke="#B91C1C" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1397.00,588.38 1397.00,606.38" fill="none" stroke="#B91C1C" stroke-width="3.12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1397.00" y="577.38" width="58.00" height="18.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="1426.00" y="586.38" fill="#B91C1C" font-size="10.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1426.00" dy="0.00">负反馈抑制</tspan>
+</text>
+</g>
+<g id="interaction-i13" data-source="MYC" data-target="EGFR" data-kind="feedback" data-style="dotted" data-evidence-level="inferred" data-source-ref="paper.md#L19">
+<polyline points="1078.00,734.54 1078.00,680.54 1646.00,680.54 1646.00,484.21 846.00,484.21 846.00,471.01" fill="none" stroke="#9333EA" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 6"/>
+<polygon points="846.00,460.21 850.62,472.21 841.38,472.21" fill="#9333EA" stroke="none" stroke-width="1.00"/>
+<rect x="1176.50" y="460.21" width="139.00" height="22.00" rx="4.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="1246.00" y="471.21" fill="#9333EA" font-size="14.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1246.00" dy="0.00">反馈上调 EGFR 表达</tspan>
+</text>
+</g>
+</g>
+<g id="layer-entities" data-role="entities">
+<g id="entity-EGF" data-entity-type="ligand" data-compartment="extracellular" data-source="paper.md#L4" data-evidence="在胞外空间，配体 EGF 与细胞膜上的受体 EGFR 结合" data-species="" data-membrane-spanning="false">
+<rect x="760.00" y="170.00" width="172.00" height="90.33" rx="10.00" fill="#EEF6FF" stroke="#3B82C4" stroke-width="2.20"/>
+<rect x="760.00" y="170.00" width="172.00" height="6.00" rx="3.00" fill="#3B82C4" stroke="none" stroke-width="0.00"/>
+<text x="846.00" y="191.40" fill="#10202F" font-size="20.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">EGF</tspan>
+</text>
+<text x="846.00" y="216.21" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">配体（合成）</tspan>
+</text>
+<text x="846.00" y="237.84" fill="#3B82C4" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">ID: UniProt:P01133</tspan>
+</text>
+</g>
+<g id="entity-EGFR" data-entity-type="receptor" data-compartment="membrane" data-source="paper.md#L4-L5" data-evidence="在胞外空间，配体 EGF 与细胞膜上的受体 EGFR 结合 ... EGFR 是跨膜受体，具有受体酪氨酸激酶活性" data-species="human" data-membrane-spanning="true">
+<rect x="759.00" y="352.33" width="174.00" height="107.88" rx="10.00" fill="#77A1CE" stroke="#1D5FA8" stroke-width="3.00"/>
+<polyline points="802.50,347.33 802.50,355.33" fill="none" stroke="#1D5FA8" stroke-width="3.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="802.50,457.21 802.50,465.21" fill="none" stroke="#1D5FA8" stroke-width="3.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="889.50,347.33 889.50,355.33" fill="none" stroke="#1D5FA8" stroke-width="3.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="889.50,457.21 889.50,465.21" fill="none" stroke="#1D5FA8" stroke-width="3.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="846.00" y="373.73" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">human EGFR</tspan>
+</text>
+<text x="846.00" y="398.54" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">受体酪氨酸激酶 (RTK)</tspan>
+</text>
+<text x="846.00" y="420.17" fill="#1D5FA8" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">ID: UniProt:P00533</tspan>
+</text>
+<text x="846.00" y="437.72" fill="#1D5FA8" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">跨膜 TM</tspan>
+</text>
+</g>
+<g id="entity-GRB2" data-entity-type="protein" data-compartment="cytoplasm" data-source="paper.md#L8" data-evidence="在细胞质中，活化的 EGFR 募集衔接蛋白 GRB2" data-species="" data-membrane-spanning="false">
+<rect x="64.00" y="552.21" width="172.00" height="90.33" rx="10.00" fill="#EFF7EE" stroke="#4C8A45" stroke-width="2.20"/>
+<text x="150.00" y="573.61" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="150.00" dy="0.00">GRB2</tspan>
+</text>
+<text x="150.00" y="598.42" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="150.00" dy="0.00">衔接蛋白</tspan>
+</text>
+<text x="150.00" y="620.05" fill="#4C8A45" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="150.00" dy="0.00">ID: UniProt:P62993</tspan>
+</text>
+</g>
+<g id="entity-SOS" data-entity-type="protein" data-compartment="cytoplasm" data-source="paper.md#L9" data-evidence="GRB2 与鸟苷酸交换因子 SOS 结合" data-species="" data-membrane-spanning="false">
+<rect x="296.00" y="552.21" width="172.00" height="90.33" rx="10.00" fill="#EFF7EE" stroke="#4C8A45" stroke-width="2.20"/>
+<text x="382.00" y="573.61" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="382.00" dy="0.00">SOS</tspan>
+</text>
+<text x="382.00" y="598.42" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="382.00" dy="0.00">鸟苷酸交换因子</tspan>
+</text>
+<text x="382.00" y="620.05" fill="#4C8A45" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="382.00" dy="0.00">ID: UniProt:Q07889</tspan>
+</text>
+</g>
+<g id="entity-KRAS" data-entity-type="protein" data-compartment="cytoplasm" data-source="paper.md#L10" data-evidence="SOS 激活小 G 蛋白 KRAS" data-species="" data-membrane-spanning="false">
+<rect x="528.00" y="552.21" width="172.00" height="90.33" rx="10.00" fill="#EFF7EE" stroke="#4C8A45" stroke-width="2.20"/>
+<text x="614.00" y="573.61" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="614.00" dy="0.00">KRAS</tspan>
+</text>
+<text x="614.00" y="598.42" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="614.00" dy="0.00">小 G 蛋白</tspan>
+</text>
+<text x="614.00" y="620.05" fill="#4C8A45" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="614.00" dy="0.00">ID: UniProt:P01116</tspan>
+</text>
+</g>
+<g id="entity-RAF" data-entity-type="protein" data-compartment="cytoplasm" data-source="paper.md#L11" data-evidence="KRAS 募集并激活 RAF 激酶" data-species="" data-membrane-spanning="false">
+<rect x="760.00" y="552.21" width="172.00" height="90.33" rx="10.00" fill="#EFF7EE" stroke="#4C8A45" stroke-width="2.20"/>
+<text x="846.00" y="573.61" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">RAF</tspan>
+</text>
+<text x="846.00" y="598.42" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">丝氨酸/苏氨酸激酶</tspan>
+</text>
+<text x="846.00" y="620.05" fill="#4C8A45" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">ID: UniProt:P04049</tspan>
+</text>
+</g>
+<g id="entity-MEK" data-entity-type="protein" data-compartment="cytoplasm" data-source="paper.md#L12" data-evidence="RAF 磷酸化 MEK" data-species="" data-membrane-spanning="false">
+<rect x="992.00" y="552.21" width="172.00" height="90.33" rx="10.00" fill="#EFF7EE" stroke="#4C8A45" stroke-width="2.20"/>
+<text x="1078.00" y="573.61" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1078.00" dy="0.00">MEK</tspan>
+</text>
+<text x="1078.00" y="598.42" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1078.00" dy="0.00">双特异性激酶</tspan>
+</text>
+<text x="1078.00" y="620.05" fill="#4C8A45" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1078.00" dy="0.00">ID: UniProt:Q02750</tspan>
+</text>
+</g>
+<g id="entity-ERK" data-entity-type="protein" data-compartment="cytoplasm" data-source="paper.md#L13" data-evidence="MEK 磷酸化 ERK" data-species="" data-membrane-spanning="false">
+<rect x="1224.00" y="552.21" width="172.00" height="90.33" rx="10.00" fill="#EFF7EE" stroke="#4C8A45" stroke-width="2.20"/>
+<text x="1310.00" y="573.61" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1310.00" dy="0.00">ERK</tspan>
+</text>
+<text x="1310.00" y="598.42" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1310.00" dy="0.00">MAP 激酶（胞质）</tspan>
+</text>
+<text x="1310.00" y="620.05" fill="#4C8A45" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1310.00" dy="0.00">ID: UniProt:P28482</tspan>
+</text>
+</g>
+<g id="entity-pERK" data-entity-type="protein" data-compartment="nucleus" data-source="paper.md#L16" data-evidence="磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1" data-species="" data-membrane-spanning="false">
+<rect x="528.00" y="734.54" width="172.00" height="90.33" rx="10.00" fill="#EFF7EE" stroke="#4C8A45" stroke-width="2.20"/>
+<text x="614.00" y="755.94" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="614.00" dy="0.00">p-ERK</tspan>
+</text>
+<text x="614.00" y="780.75" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="614.00" dy="0.00">磷酸化 ERK（核内）</tspan>
+</text>
+<text x="614.00" y="802.38" fill="#4C8A45" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="614.00" dy="0.00">ID: UniProt:P28482</tspan>
+</text>
+</g>
+<g id="entity-ELK1" data-entity-type="protein" data-compartment="nucleus" data-source="paper.md#L16" data-evidence="磷酸化的 ERK 易位进入细胞核，并磷酸化转录因子 ELK1" data-species="" data-membrane-spanning="false">
+<rect x="760.00" y="734.54" width="172.00" height="90.33" rx="10.00" fill="#EFF7EE" stroke="#4C8A45" stroke-width="2.20"/>
+<text x="846.00" y="755.94" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">ELK1</tspan>
+</text>
+<text x="846.00" y="780.75" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">转录因子</tspan>
+</text>
+<text x="846.00" y="802.38" fill="#4C8A45" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="846.00" dy="0.00">ID: UniProt:P19419</tspan>
+</text>
+</g>
+<g id="entity-MYC" data-entity-type="gene" data-compartment="nucleus" data-source="paper.md#L17" data-evidence="ELK1 促进基因 MYC 的表达" data-species="" data-membrane-spanning="false">
+<rect x="992.00" y="734.54" width="172.00" height="90.33" rx="10.00" fill="#B692F5" stroke="#7C3AED" stroke-width="2.20"/>
+<text x="1078.00" y="755.94" fill="#10202F" font-size="20.0" font-weight="normal" text-anchor="middle" dominant-baseline="central" font-style="italic">
+<tspan x="1078.00" dy="0.00">MYC</tspan>
+</text>
+<text x="1078.00" y="780.75" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1078.00" dy="0.00">原癌基因（斜体）</tspan>
+</text>
+<text x="1078.00" y="802.38" fill="#7C3AED" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1078.00" dy="0.00">ID: NCBI:4609</tspan>
+</text>
+</g>
+<g id="entity-DUSP6" data-entity-type="protein" data-compartment="cytoplasm" data-source="paper.md#L18" data-evidence="ERK 促进磷酸酶 DUSP6 的表达，DUSP6 抑制 ERK（负反馈）" data-species="" data-membrane-spanning="false">
+<rect x="1456.00" y="552.21" width="172.00" height="90.33" rx="10.00" fill="#DFECDD" stroke="#4C8A45" stroke-width="2.20"/>
+<text x="1542.00" y="573.61" fill="#10202F" font-size="20.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1542.00" dy="0.00">DUSP6</tspan>
+</text>
+<text x="1542.00" y="598.42" fill="#44546A" font-size="14.5" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1542.00" dy="0.00">双特异性磷酸酶</tspan>
+</text>
+<text x="1542.00" y="620.05" fill="#4C8A45" font-size="13.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1542.00" dy="0.00">ID: UniProt:Q16828</tspan>
+</text>
+</g>
+</g>
+<g id="layer-legend" data-role="legend">
+<text x="64.00" y="886.87" fill="#12233A" font-size="17.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="64.00" dy="0.00">图例 Legend</tspan>
+</text>
+<rect x="64.00" y="920.87" width="38.00" height="20.00" rx="6.00" fill="#EEF6FF" stroke="#3B82C4" stroke-width="1.80"/>
+<text x="116.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="116.00" dy="0.00">配体</tspan>
+</text>
+<rect x="174.00" y="920.87" width="38.00" height="20.00" rx="6.00" fill="#E6F1FD" stroke="#1D5FA8" stroke-width="1.80"/>
+<text x="226.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="226.00" dy="0.00">受体（加粗边框）</tspan>
+</text>
+<rect x="374.00" y="920.87" width="38.00" height="20.00" rx="6.00" fill="#EFF7EE" stroke="#4C8A45" stroke-width="1.80"/>
+<text x="426.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="426.00" dy="0.00">蛋白</tspan>
+</text>
+<rect x="484.00" y="920.87" width="38.00" height="20.00" rx="6.00" fill="#F3EEFD" stroke="#7C3AED" stroke-width="1.80"/>
+<text x="503.00" y="930.87" fill="#7C3AED" font-size="12.0" font-weight="normal" text-anchor="middle" dominant-baseline="central" font-style="italic">
+<tspan x="503.00" dy="0.00">A</tspan>
+</text>
+<text x="536.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="536.00" dy="0.00">基因（斜体）</tspan>
+</text>
+<polyline points="654.00,930.87 685.00,930.87" fill="none" stroke="#0F766E" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="694.00,930.87 684.00,934.72 684.00,927.02" fill="#0F766E" stroke="none" stroke-width="1.00"/>
+<polygon points="654.00,930.87 664.00,927.02 664.00,934.72" fill="#0F766E" stroke="none" stroke-width="1.00"/>
+<text x="706.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="706.00" dy="0.00">结合（双向）</tspan>
+</text>
+<polyline points="824.00,930.87 855.00,930.87" fill="none" stroke="#1F7A3D" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="864.00,930.87 854.00,934.72 854.00,927.02" fill="#1F7A3D" stroke="none" stroke-width="1.00"/>
+<text x="876.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="876.00" dy="0.00">激活</tspan>
+</text>
+<polyline points="934.00,930.87 973.00,930.87" fill="none" stroke="#B91C1C" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="973.00,938.37 973.00,923.37" fill="none" stroke="#B91C1C" stroke-width="3.00" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="986.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="986.00" dy="0.00">抑制（T 形端）</tspan>
+</text>
+<polyline points="1117.00,930.87 1148.00,930.87" fill="none" stroke="#1D4ED8" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1157.00,930.87 1147.00,934.72 1147.00,927.02" fill="#1D4ED8" stroke="none" stroke-width="1.00"/>
+<text x="1169.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="1169.00" dy="0.00">磷酸化（P 标记）</tspan>
+</text>
+<polyline points="1316.00,930.87 1347.00,930.87" fill="none" stroke="#0E7490" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1356.00,930.87 1346.00,934.72 1346.00,927.02" fill="#0E7490" stroke="none" stroke-width="1.00"/>
+<text x="1368.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="1368.00" dy="0.00">募集</tspan>
+</text>
+<polyline points="1426.00,930.87 1457.00,930.87" fill="none" stroke="#B45309" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1466.00,930.87 1456.00,934.72 1456.00,927.02" fill="#B45309" stroke="none" stroke-width="1.00"/>
+<text x="1478.00" y="930.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="1478.00" dy="0.00">转运/易位</tspan>
+</text>
+<polyline points="64.00,964.87 95.00,964.87" fill="none" stroke="#6D28D9" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polygon points="104.00,964.87 94.00,968.72 94.00,961.02" fill="#6D28D9" stroke="none" stroke-width="1.00"/>
+<text x="116.00" y="964.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="116.00" dy="0.00">表达（虚线）</tspan>
+</text>
+<polyline points="234.00,964.87 265.00,964.87" fill="none" stroke="#9333EA" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polygon points="274.00,964.87 264.00,968.72 264.00,961.02" fill="#9333EA" stroke="none" stroke-width="1.00"/>
+<text x="286.00" y="964.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="286.00" dy="0.00">反馈（虚线）</tspan>
+</text>
+<polyline points="404.00,964.87 435.00,964.87" fill="none" stroke="#6B7280" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="444.00,964.87 434.00,968.72 434.00,961.02" fill="#6B7280" stroke="none" stroke-width="1.00"/>
+<text x="456.00" y="964.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="456.00" dy="0.00">证据等级: strong</tspan>
+</text>
+<polyline points="593.00,964.87 624.00,964.87" fill="none" stroke="#6B7280" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="633.00,964.87 623.00,968.72 623.00,961.02" fill="#6B7280" stroke="none" stroke-width="1.00"/>
+<text x="645.00" y="964.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="645.00" dy="0.00">证据等级: moderate</tspan>
+</text>
+<polyline points="803.00,964.87 834.00,964.87" fill="none" stroke="#6B7280" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 6"/>
+<polygon points="843.00,964.87 833.00,968.72 833.00,961.02" fill="#6B7280" stroke="none" stroke-width="1.00"/>
+<text x="855.00" y="964.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="855.00" dy="0.00">证据等级: inferred</tspan>
+</text>
+<rect x="1008.00" y="956.87" width="22.00" height="16.00" rx="4.00" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.40"/>
+<text x="1019.00" y="964.87" fill="#64748B" font-size="10.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1019.00" dy="0.00">▲</tspan>
+</text>
+<text x="1052.00" y="964.87" fill="#1F2A37" font-size="15.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="1052.00" dy="0.00">log2FC（合成）: [-1.2–2.1]（颜色越深表达越高）</tspan>
+</text>
+</g>
+<g id="layer-annotations" data-role="notes">
+<text x="64.00" y="996.87" fill="#6B7280" font-size="13.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="64.00" dy="0.00">· 合成示例：仅用于自检，不代表真实机制结论。</tspan>
+</text>
+<text x="64.00" y="1014.87" fill="#6B7280" font-size="13.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="64.00" dy="0.00">· 待确认: MYC 对 EGFR 的反馈上调在原文献中为推断（paper.md#L19）。</tspan>
+</text>
+<text x="64.00" y="1036.87" fill="#8A94A6" font-size="12.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="64.00" dy="0.00">来源 Source: paper.md#L4, paper.md#L4-L5, paper.md#L8, paper.md#L9, paper.md#L10, paper.md#L11, paper.md#L12, paper.md#L13, paper.md#L16, paper.md#L17, paper.md#L18, paper.md#L19</tspan>
+</text>
+</g>
+</svg>

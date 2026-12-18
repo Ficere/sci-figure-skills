@@ -67,15 +67,18 @@ def main():
     task_md = input_dir / "task.md"
     task_text = task_md.read_text(encoding="utf-8", errors="replace") if task_md.exists() else ""
 
-    contract = core.normalize_contract(case)
-    core.write_json(work / "contract.json", contract)
+    case["_input_dir"] = str(input_dir)
+    file_contract, result_fields = core.parse_contract(case)
+    workorder = core.find_workorder(str(input_dir))
+    core.write_json(work / "contract.json", {"files": file_contract,
+                                             "result_fields": result_fields})
 
     files = core.discover_input_files(input_dir)
     materials = extract_materials(input_dir, work)
 
     # surface task-level requirements mentioned in task.md
     req = {
-        "output_contract_mentioned": bool(contract),
+        "output_contract_mentioned": bool(file_contract or result_fields),
         "editable_source_mentioned": bool(re.search(r"(SVG|可编辑|editable|源文件|source file|draw\.io)",
                                                     task_text, re.I)),
         "pdf_mentioned": bool(re.search(r"\bPDF\b", task_text)),
@@ -92,7 +95,10 @@ def main():
         "task_present": task_md.exists(),
         "task_chars": len(task_text),
         "task_head": task_text[:1500],
-        "output_contract": contract,
+        "output_contract_files": file_contract,
+        "output_contract_result_fields": result_fields,
+        "workorder_path": (workorder or {}).get("_workorder_path"),
+        "workorder": workorder,
         "output_root": case.get("output_root") or "/app/output",
         "work_root": case.get("work_root") or "/app/work",
         "materials": materials,
@@ -111,7 +117,12 @@ def main():
     for m in materials:
         print("  material %-40s %-8s %8d bytes  lines=%s  extractor=%s"
               % (m["path"], m["kind"], m["bytes"], m.get("lines", "-"), m["extractor"]))
-    print("contract   :", json.dumps(contract, ensure_ascii=False)[:1500])
+    print("contract   :", json.dumps({"files": file_contract,
+                                          "result_fields": list(result_fields)},
+                                         ensure_ascii=False)[:1500])
+    if workorder:
+        print("workorder  :", (workorder.get("_workorder_path") or "?"),
+              "| keys:", ", ".join(list(workorder.keys())[:12]))
     print("signals    :", json.dumps(req, ensure_ascii=False))
     print("wrote", work / "case_digest.json")
     print("wrote", work / "materials_text.jsonl")

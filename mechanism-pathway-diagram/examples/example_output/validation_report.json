@@ -1,0 +1,44 @@
+{
+  "canonical": "work/selfcheck/main/work/canonical.json",
+  "errors": [],
+  "warnings": [],
+  "citations": {
+    "checked": 25,
+    "missing": [],
+    "unresolved": []
+  },
+  "entity_count": 12,
+  "interaction_count": 13,
+  "compartment_count": 4,
+  "legend_count": 12,
+  "encoding_count": 1,
+  "entity_types": [
+    "gene",
+    "ligand",
+    "protein",
+    "receptor"
+  ],
+  "interaction_kinds": [
+    "activation",
+    "binding",
+    "expression",
+    "feedback",
+    "inhibition",
+    "phosphorylation",
+    "recruitment",
+    "transport"
+  ],
+  "compartment_kinds": [
+    "cytoplasm",
+    "extracellular",
+    "membrane",
+    "nucleus"
+  ],
+  "evidence_levels": [
+    "inferred",
+    "moderate",
+    "strong"
+  ],
+  "orientation": "portrait",
+  "ok": true
+}

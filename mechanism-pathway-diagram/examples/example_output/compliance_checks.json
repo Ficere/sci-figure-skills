@@ -1,0 +1,88 @@
+{
+  "svg": {
+    "exists": true,
+    "is_svg": true,
+    "bytes": 45225,
+    "node_groups": 12,
+    "edge_groups": 13,
+    "layers": [
+      "layer-annotations",
+      "layer-compartments",
+      "layer-entities",
+      "layer-interactions",
+      "layer-legend"
+    ],
+    "node_count_ok": true,
+    "edge_count_ok": true,
+    "has_metadata": true,
+    "viewbox": "0 0 1730 1135"
+  },
+  "png": {
+    "exists": true,
+    "is_png": true,
+    "not_blank": true,
+    "bytes": 132690,
+    "size": [
+      1730,
+      1135
+    ],
+    "distinct_colors_64x64": 893,
+    "luma_std": 16.49,
+    "orientation": "landscape",
+    "orientation_ok": false
+  },
+  "pdf": {
+    "exists": true,
+    "is_pdf": true,
+    "bytes": 158445,
+    "pages": 1
+  },
+  "compliance": {
+    "svg_parses": true,
+    "svg_layers": [
+      "layer-annotations",
+      "layer-compartments",
+      "layer-entities",
+      "layer-interactions",
+      "layer-legend"
+    ],
+    "svg_entity_groups_match": true,
+    "svg_interaction_groups_match": true,
+    "svg_has_metadata": true,
+    "png_valid": true,
+    "png_non_blank": true,
+    "png_aspect": "landscape",
+    "stacking": "portrait",
+    "png_size": [
+      1730,
+      1135
+    ],
+    "pdf_valid": true,
+    "pdf_vector": false,
+    "validation_ok": true,
+    "citations_checked": 25,
+    "citations_missing": 0,
+    "citations_unresolved": 0,
+    "compartment_count": 4,
+    "legend_count": 16,
+    "legend_auto_filled": [
+      "evidence:strong",
+      "evidence:moderate",
+      "evidence:inferred",
+      "encoding:node_color"
+    ],
+    "encoding_count": 1,
+    "uncertainty_count": 1,
+    "membrane_spanning_entities": [
+      "EGFR"
+    ],
+    "gene_entities_italic": [
+      "MYC"
+    ],
+    "evidence_levels": [
+      "inferred",
+      "moderate",
+      "strong"
+    ]
+  }
+}

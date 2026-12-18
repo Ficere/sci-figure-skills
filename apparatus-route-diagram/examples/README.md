@@ -21,8 +21,11 @@
 python3 scripts/selfcheck.py --work /tmp/apparatus_route_selfcheck --export-examples
 ```
 
-自检会为每个样例生成 `input/`、`work/`、`output/`，再跑 7 个反例门禁（摘录不符、
-缺来源、空图例、悬空边、未知编码键、倒流边未标 feedback、环无 feedback）。
+自检会为每个样例生成 `input/`、`work/`、`output/`，并额外跑一个「结果字段列表契约」
+样例（`output_contract: [case_id, status, editable_source, export_artifact,
+content_map, compliance_checks, exceptions]`，验证 content_map/compliance_checks/
+exceptions 以及 content_map.json、compliance_checks.json 两个文件），再跑 7 个反例
+门禁（摘录不符、缺来源、空图例、悬空边、未知编码键、倒流边未标 feedback、环无 feedback）。
 
 ## example_output/apparatus/
 

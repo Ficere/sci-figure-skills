@@ -47,6 +47,36 @@
       "is_pdf": true,
       "bytes": 291190,
       "pages": 1
+    },
+    "compliance": {
+      "svg_parses": true,
+      "svg_layers": [
+        "layer-annotations",
+        "layer-edges",
+        "layer-legend",
+        "layer-nodes",
+        "layer-zones"
+      ],
+      "svg_node_groups_match": true,
+      "svg_edge_groups_match": true,
+      "svg_has_metadata": true,
+      "png_valid": true,
+      "png_non_blank": true,
+      "png_orientation_ok": true,
+      "png_size": [
+        1800,
+        2436
+      ],
+      "pdf_valid": true,
+      "pdf_vector": false,
+      "validation_ok": true,
+      "citations_checked": 21,
+      "citations_missing": 0,
+      "citations_unresolved": 0,
+      "legend_count": 5,
+      "legend_auto_filled": [],
+      "encoding_count": [],
+      "uncertainty_count": 0
     }
   },
   "validation_ok": true,
@@ -66,6 +96,7 @@
     "route.md#L22"
   ],
   "uncertainties": [],
+  "exceptions": [],
   "diagram": {
     "type": "route",
     "orientation": "portrait",
@@ -73,20 +104,36 @@
       900,
       1218
     ],
+    "png_px": [
+      1800,
+      2436
+    ],
     "node_count": 10,
     "edge_count": 11,
     "zone_count": 4,
     "legend_count": 5,
-    "pdf_vector": false
+    "pdf_vector": false,
+    "fonts": {
+      "main": "/Library/Fonts/Arial Unicode.ttf",
+      "bold": "/Library/Fonts/Arial Unicode.ttf"
+    }
   },
   "files": {
     "changes.md": {
       "bytes": 4636,
       "sha256": "236c56cc1e0a4c98b253a020e45510ea34a0804c5cb29b3eefa9cff7458d8899"
     },
+    "compliance_checks.json": {
+      "bytes": 1406,
+      "sha256": "8afc7fdbf2dc7e326e8f5b66e3c54617ea8f6488efef8650eefe55a14f018fa5"
+    },
+    "content_map.json": {
+      "bytes": 5944,
+      "sha256": "861b67a7f8f8aa0498c7e5ec563fbd688e537ea92af5cb8dceeb92f76f8c50b8"
+    },
     "diagram.pdf": {
       "bytes": 291190,
-      "sha256": "2318bc62ce4174602fac4d6067284533e57672012cb73b6fac3b825b94ca204a"
+      "sha256": "8c4e330a51ee574c977019ec35d3cc01be4c7000c2c1b23fafbf7d4adfd87f13"
     },
     "diagram.png": {
       "bytes": 230031,
@@ -97,8 +144,8 @@
       "sha256": "6d3f9f253bc5b7b4cfc053bac810ee35ea70bb3e9b77e8003b4e3bf29d7575cf"
     },
     "result.json": {
-      "bytes": 2527,
-      "sha256": "999f54401ac6e71efba891703b65e262b667ba4be4db43598a0f9b169b410e3f"
+      "bytes": 11094,
+      "sha256": "74a6e2c1053ec03ddac6ccd42cc9f714aa597b26d5d9987f6f4a142f723545e4"
     }
   },
   "limitations": "",
@@ -106,5 +153,292 @@
   "export_png": "diagram.png",
   "export_pdf": "diagram.pdf",
   "record": "changes.md",
-  "result": "result.json"
+  "result": "result.json",
+  "export_artifact": "diagram.png",
+  "export_artifacts": [
+    "diagram.png",
+    "diagram.pdf"
+  ],
+  "content_map": {
+    "path": "content_map.json",
+    "diagram_type": "route",
+    "title": "技术路线（合成示例）",
+    "legend": [
+      {
+        "key": "step",
+        "label": "步骤/任务",
+        "kind": "node"
+      },
+      {
+        "key": "output",
+        "label": "输出/产物",
+        "kind": "node"
+      },
+      {
+        "key": "decision",
+        "label": "判定/决策",
+        "kind": "node"
+      },
+      {
+        "key": "flow",
+        "label": "推进/输入输出",
+        "kind": "edge"
+      },
+      {
+        "key": "feedback",
+        "label": "反馈/回流（虚线）",
+        "kind": "edge"
+      }
+    ],
+    "legend_auto_filled": [],
+    "data_encoding": [],
+    "zones": [
+      {
+        "id": "z1",
+        "label": "阶段 1：样品制备",
+        "order": 1
+      },
+      {
+        "id": "z2",
+        "label": "阶段 2：装置搭建与调试",
+        "order": 2
+      },
+      {
+        "id": "z3",
+        "label": "阶段 3：反应与检测",
+        "order": 3
+      },
+      {
+        "id": "z4",
+        "label": "阶段 4：数据分析与归档",
+        "order": 4
+      }
+    ],
+    "entities": [
+      {
+        "id": "s1",
+        "label": "采集样品并标定浓度",
+        "kind": "step",
+        "zone": "z1",
+        "source": "route.md#L4",
+        "evidence": "任务：采集样品并标定浓度"
+      },
+      {
+        "id": "o1",
+        "label": "样品批次表",
+        "kind": "output",
+        "zone": "z1",
+        "source": "route.md#L5",
+        "evidence": "输出：样品批次表"
+      },
+      {
+        "id": "s2",
+        "label": "连接管路并完成气密性测试",
+        "kind": "step",
+        "zone": "z2",
+        "source": "route.md#L8",
+        "evidence": "任务：连接管路并完成气密性测试"
+      },
+      {
+        "id": "o2",
+        "label": "装配记录",
+        "kind": "output",
+        "zone": "z2",
+        "source": "route.md#L9",
+        "evidence": "输出：装配记录"
+      },
+      {
+        "id": "qc2",
+        "label": "气密性判定",
+        "sublabel": "合格 → 进入阶段 3",
+        "kind": "decision",
+        "zone": "z2",
+        "source": "route.md#L24",
+        "evidence": "若气密性测试合格，则进入阶段 3"
+      },
+      {
+        "id": "s3",
+        "label": "运行反应并采集 UV 信号",
+        "kind": "step",
+        "zone": "z3",
+        "source": "route.md#L12",
+        "evidence": "任务：运行反应并采集 UV 信号"
+      },
+      {
+        "id": "o3",
+        "label": "原始色谱数据",
+        "kind": "output",
+        "zone": "z3",
+        "source": "route.md#L13",
+        "evidence": "输出：原始色谱数据"
+      },
+      {
+        "id": "qc3",
+        "label": "回收率判定",
+        "sublabel": "<90% → 返回阶段 2",
+        "kind": "decision",
+        "zone": "z3",
+        "source": "route.md#L23",
+        "evidence": "若回收率低于 90%，则返回阶段 2 重新调试"
+      },
+      {
+        "id": "s4",
+        "label": "积分峰面积并归档结果",
+        "kind": "step",
+        "zone": "z4",
+        "source": "route.md#L16",
+        "evidence": "任务：积分峰面积并归档结果"
+      },
+      {
+        "id": "o4",
+        "label": "结果表",
+        "kind": "output",
+        "zone": "z4",
+        "source": "route.md#L17",
+        "evidence": "输出：结果表"
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "source": "s1",
+        "target": "s2",
+        "kind": "flow",
+        "label": "样品批次表",
+        "evidence": "阶段 1 输出样品批次表，作为阶段 2 的输入",
+        "source_ref": "route.md#L20"
+      },
+      {
+        "id": "e2",
+        "source": "s2",
+        "target": "s3",
+        "kind": "flow",
+        "label": "装配记录",
+        "evidence": "阶段 2 输出装配记录，作为阶段 3 的输入",
+        "source_ref": "route.md#L21"
+      },
+      {
+        "id": "e3",
+        "source": "s3",
+        "target": "s4",
+        "kind": "flow",
+        "label": "原始色谱数据",
+        "evidence": "阶段 3 输出原始色谱数据，作为阶段 4 的输入",
+        "source_ref": "route.md#L22"
+      },
+      {
+        "id": "e4",
+        "source": "s1",
+        "target": "o1",
+        "kind": "flow",
+        "label": "输出",
+        "evidence": "输出：样品批次表",
+        "source_ref": "route.md#L5"
+      },
+      {
+        "id": "e5",
+        "source": "s2",
+        "target": "o2",
+        "kind": "flow",
+        "label": "输出",
+        "evidence": "输出：装配记录",
+        "source_ref": "route.md#L9"
+      },
+      {
+        "id": "e6",
+        "source": "s3",
+        "target": "o3",
+        "kind": "flow",
+        "label": "输出",
+        "evidence": "输出：原始色谱数据",
+        "source_ref": "route.md#L13"
+      },
+      {
+        "id": "e7",
+        "source": "s4",
+        "target": "o4",
+        "kind": "flow",
+        "label": "输出",
+        "evidence": "输出：结果表",
+        "source_ref": "route.md#L17"
+      },
+      {
+        "id": "e8",
+        "source": "s2",
+        "target": "qc2",
+        "kind": "flow",
+        "label": "判定",
+        "evidence": "若气密性测试合格，则进入阶段 3",
+        "source_ref": "route.md#L24"
+      },
+      {
+        "id": "e9",
+        "source": "qc2",
+        "target": "s3",
+        "kind": "flow",
+        "label": "合格",
+        "evidence": "若气密性测试合格，则进入阶段 3",
+        "source_ref": "route.md#L24"
+      },
+      {
+        "id": "e10",
+        "source": "s3",
+        "target": "qc3",
+        "kind": "flow",
+        "label": "判定",
+        "evidence": "若回收率低于 90%，则返回阶段 2 重新调试",
+        "source_ref": "route.md#L23"
+      },
+      {
+        "id": "e11",
+        "source": "qc3",
+        "target": "s2",
+        "kind": "feedback",
+        "label": "返回重新调试",
+        "evidence": "若回收率低于 90%，则返回阶段 2 重新调试",
+        "source_ref": "route.md#L23"
+      }
+    ],
+    "provenance": [
+      {
+        "what": "stage/task extraction",
+        "how": "extract_materials.py candidates + manual confirmation against route.md"
+      },
+      {
+        "what": "feedback loop",
+        "how": "route.md#L23 marked as feedback to keep the return path explicit"
+      }
+    ]
+  },
+  "compliance_checks": {
+    "svg_parses": true,
+    "svg_layers": [
+      "layer-annotations",
+      "layer-edges",
+      "layer-legend",
+      "layer-nodes",
+      "layer-zones"
+    ],
+    "svg_node_groups_match": true,
+    "svg_edge_groups_match": true,
+    "svg_has_metadata": true,
+    "png_valid": true,
+    "png_non_blank": true,
+    "png_orientation_ok": true,
+    "png_size": [
+      1800,
+      2436
+    ],
+    "pdf_valid": true,
+    "pdf_vector": false,
+    "validation_ok": true,
+    "citations_checked": 21,
+    "citations_missing": 0,
+    "citations_unresolved": 0,
+    "legend_count": 5,
+    "legend_auto_filled": [],
+    "encoding_count": [],
+    "uncertainty_count": 0
+  },
+  "unmapped_result_fields": []
 }

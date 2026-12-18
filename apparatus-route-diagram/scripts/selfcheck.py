@@ -104,6 +104,60 @@ def check_case(src_case, name, work, canonical_src, expected_orientation, checks
     return base, inp, wdir, out, res
 
 
+def check_result_contract(work, checks):
+    """A contract may be a list of result.json field names (figure family shape)."""
+    name = "contract_list"
+    base = Path(work) / name
+    inp, wdir, out = base / "input", base / "work", base / "output"
+    if base.exists():
+        shutil.rmtree(base)
+    for d in (inp, wdir, out):
+        core.ensure_dir(d)
+    synth = PKG / "examples" / "synthetic_case"
+    shutil.copyfile(synth / "apparatus.md", inp / "apparatus.md")
+    shutil.copyfile(synth / "task.md", inp / "task.md")
+    case = {"case_id": "synthetic-contract-list-01",
+            "output_contract": ["case_id", "status", "editable_source", "export_artifact",
+                                "content_map", "compliance_checks", "exceptions"]}
+    core.write_json(inp / "case.json", case)
+    canon = core.read_json(synth / "canonical_apparatus.json")
+    canon["case_id"] = "synthetic-contract-list-01"
+    core.write_json(wdir / "canonical.json", canon)
+    run("read_case.py", "--input", inp, "--work", wdir)
+    rc, log = run("validate_canonical.py", "--canonical", wdir / "canonical.json",
+                  "--input", inp, "--work", wdir)
+    checks.append(("contract_list:validate", rc == 0))
+    rc, log = run("render_diagram.py", "--canonical", wdir / "canonical.json",
+                  "--out-svg", out / "diagram.svg", "--out-png", out / "diagram.png",
+                  "--out-pdf", out / "diagram.pdf", "--report", wdir / "layout_report.json")
+    checks.append(("contract_list:render", rc == 0))
+    rc, log = run("finalize.py", "--input", inp, "--work", wdir, "--output", out)
+    if rc != 0:
+        (base / "finalize.log").write_text(log, encoding="utf-8")
+        print("--- finalize failed for", name, "---")
+        print(log[-1500:])
+    checks.append(("contract_list:finalize", rc == 0))
+    res = core.read_json(out / "result.json", {}) or {}
+    need = ["case_id", "status", "editable_source", "export_artifact", "content_map",
+            "compliance_checks", "exceptions"]
+    checks.append(("contract_list:result_fields", all(k in res for k in need)
+                   and res.get("case_id") == "synthetic-contract-list-01"
+                   and res.get("status") == "completed"
+                   and res.get("editable_source") == "diagram.svg"
+                   and res.get("export_artifact") == "diagram.png"))
+    cm = res.get("content_map") or {}
+    checks.append(("contract_list:content_map", len(cm.get("entities") or []) == 7
+                   and len(cm.get("edges") or []) == 6
+                   and all(e.get("source") for e in cm.get("entities") or [])))
+    cc = res.get("compliance_checks") or {}
+    checks.append(("contract_list:compliance", cc.get("svg_parses") is True
+                   and cc.get("png_valid") is True and cc.get("pdf_valid") is True
+                   and cc.get("validation_ok") is True))
+    checks.append(("contract_list:files", (out / "content_map.json").exists()
+                   and (out / "compliance_checks.json").exists()
+                   and (out / "diagram.svg").exists() and (out / "diagram.png").exists()))
+
+
 def mutate_and_expect_fail(base_name, name, work, canonical_src, mutator, label, checks):
     base, inp, wdir, out = prepare("case_apparatus.json" if canonical_src == "canonical_apparatus.json"
                                    else "case_route.json", name, work, canonical_src)
@@ -147,6 +201,8 @@ def main():
                 shutil.copyfile(out / f, exp / f)
             shutil.copyfile(wdir / "canonical.json", exp / "canonical.json")
             shutil.copyfile(wdir / "validation_report.json", exp / "validation_report.json")
+
+    check_result_contract(work, checks)
 
     # ------------------------------------------------------------- negative gates
     def bad_quote(c):

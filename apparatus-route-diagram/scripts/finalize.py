@@ -269,6 +269,32 @@ def check_pdf(path):
     return res
 
 
+def build_content_map(canonical, layout):
+    nodes = []
+    for n in canonical.get("nodes") or []:
+        nodes.append({k: n[k] for k in ("id", "label", "sublabel", "kind", "zone", "shape",
+                                        "ports", "value", "unit", "source", "evidence")
+                      if k in n and n[k] not in (None, "", [], {})})
+    edges = []
+    for e in canonical.get("edges") or []:
+        row = {k: e[k] for k in ("id", "source", "target", "kind", "style", "label",
+                                 "line_width", "color", "evidence") if k in e and e[k] not in (None, "")}
+        row["source_ref"] = e.get("source_ref") or e.get("source", "")
+        edges.append(row)
+    return {
+        "path": "content_map.json",
+        "diagram_type": canonical.get("diagram_type"),
+        "title": canonical.get("title"),
+        "legend": canonical.get("legend") or [],
+        "legend_auto_filled": layout.get("legend_auto_filled") or [],
+        "data_encoding": canonical.get("data_encoding") or [],
+        "zones": canonical.get("zones") or [],
+        "entities": nodes,
+        "edges": edges,
+        "provenance": canonical.get("provenance") or [],
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", default="/input")
@@ -288,31 +314,35 @@ def main():
     layout = core.read_json(work / "layout_report.json", {}) or {}
     validation = core.read_json(work / "validation_report.json", {}) or {}
     spec = core.read_json(args.spec or (work / "changes_spec.json"), {}) or {}
-
     if case.get("case_id") is None:
         case["case_id"] = canonical.get("case_id")
+    case["_input_dir"] = str(input_dir)
 
-    contract = core.normalize_contract(case)
-    if not contract:
-        # sensible defaults when the case declares no contract
-        contract = {
+    file_contract, result_fields = core.parse_contract(case)
+    if not file_contract and not result_fields:
+        file_contract = {
             "editable_source": {"value": "diagram.svg", "required": True},
-            "export": {"value": "diagram.png", "required": True},
-            "pdf": {"value": "diagram.pdf", "required": True},
+            "export_png": {"value": "diagram.png", "required": True},
+            "export_pdf": {"value": "diagram.pdf", "required": True},
             "record": {"value": "changes.md", "required": True},
         }
-    core.write_json(work / "contract.json", contract)
+    if not file_contract:
+        file_contract = {
+            "editable_source": {"value": "diagram.svg", "required": True},
+            "export_artifact": {"value": "diagram.png", "required": True},
+            "export_pdf": {"value": "diagram.pdf", "required": True},
+        }
+    core.write_json(work / "contract.json",
+                    {"files": file_contract, "result_fields": result_fields})
 
-    # canonical artifact names
     default_map = {
         "svg": outdir / "diagram.svg",
         "png": outdir / "diagram.png",
         "pdf": outdir / "diagram.pdf",
         "md": outdir / "changes.md",
     }
-    # write alias files requested by the contract
     required = {}
-    for field, spec_item in contract.items():
+    for field, spec_item in file_contract.items():
         val = spec_item.get("value")
         if not val:
             continue
@@ -326,7 +356,7 @@ def main():
         required[field] = {"value": val, "abs": str(target),
                            "kind": kind, "required": bool(spec_item.get("required", True))}
 
-    # ---- changes.md (always at default name; aliases were copied AFTER rendering)
+    # ---- changes.md (default name; md aliases copied after rendering)
     changes_md = outdir / "changes.md"
     changes_md.write_text(render_changes(case, canonical, layout, validation, spec),
                           encoding="utf-8")
@@ -342,13 +372,11 @@ def main():
     checks["pdf"] = check_pdf(default_map["pdf"])
 
     errors = []
-    result_fields = set()
     for field, r in required.items():
         if not r["required"]:
             continue
         base_name = Path(r["value"]).name.lower()
         if base_name == "result.json" or field in ("result", "result_json"):
-            result_fields.add(field)
             continue
         p = Path(r["abs"])
         if not p.exists() or p.stat().st_size == 0:
@@ -387,7 +415,6 @@ def main():
     elif not pdf.get("is_pdf"):
         errors.append("diagram.pdf has no %PDF header")
 
-    # counts + validation gate (when the model exists)
     if canonical:
         if layout.get("node_count") != len(canonical.get("nodes") or []):
             errors.append("layout_report node_count %s != canonical %d"
@@ -401,7 +428,34 @@ def main():
     else:
         errors.append("canonical.json missing")
 
-    # ---- source list + uncertainty
+    # ---- content map + compliance checks files
+    content_map = build_content_map(canonical, layout)
+    core.write_json(outdir / "content_map.json", content_map)
+
+    citations = validation.get("citations") or {}
+    checks["compliance"] = {
+        "svg_parses": bool(checks["svg"].get("is_svg")),
+        "svg_layers": checks["svg"].get("layers") or [],
+        "svg_node_groups_match": checks["svg"].get("node_count_ok"),
+        "svg_edge_groups_match": checks["svg"].get("edge_count_ok"),
+        "svg_has_metadata": checks["svg"].get("has_metadata"),
+        "png_valid": bool(checks["png"].get("is_png")),
+        "png_non_blank": bool(checks["png"].get("not_blank")),
+        "png_orientation_ok": checks["png"].get("orientation_ok"),
+        "png_size": checks["png"].get("size"),
+        "pdf_valid": bool(checks["pdf"].get("is_pdf")),
+        "pdf_vector": bool(layout.get("pdf_vector")),
+        "validation_ok": validation.get("ok"),
+        "citations_checked": citations.get("checked"),
+        "citations_missing": len(citations.get("missing") or []),
+        "citations_unresolved": len(citations.get("unresolved") or []),
+        "legend_count": layout.get("legend_count"),
+        "legend_auto_filled": layout.get("legend_auto_filled") or [],
+        "encoding_count": canonical.get("data_encoding") or [],
+        "uncertainty_count": len(canonical.get("uncertainties") or []),
+    }
+    core.write_json(outdir / "compliance_checks.json", checks)
+
     sources = []
     for n in canonical.get("nodes") or []:
         if n.get("source") and n["source"] not in sources:
@@ -411,52 +465,95 @@ def main():
         if r and r not in sources:
             sources.append(r)
 
-    # ---- result.json
+    status = "completed" if not errors else "partial"
+    exceptions = [str(u) for u in (canonical.get("uncertainties") or [])]
+    if spec.get("limitations"):
+        exceptions.append(str(spec["limitations"]))
+    exceptions.extend("gate: " + e for e in errors)
+
     result = {
         "case_id": case.get("case_id"),
-        "status": "completed" if not errors else ("partial" if outdir.exists() else "failed"),
+        "status": status,
         "output_root": str(outdir),
         "absolute_paths": {f: r["abs"] for f, r in required.items()},
         "checks": checks,
         "validation_ok": validation.get("ok"),
         "sources": sources,
         "uncertainties": canonical.get("uncertainties") or [],
+        "exceptions": exceptions,
         "diagram": {
             "type": canonical.get("diagram_type"),
             "orientation": orientation,
             "canvas_px": layout.get("canvas_px"),
+            "png_px": layout.get("png_px"),
             "node_count": layout.get("node_count"),
             "edge_count": layout.get("edge_count"),
             "zone_count": layout.get("zone_count"),
             "legend_count": layout.get("legend_count"),
             "pdf_vector": layout.get("pdf_vector"),
+            "fonts": layout.get("fonts"),
         },
         "files": {},
         "limitations": spec.get("limitations") or "",
     }
     for f, r in required.items():
         result[f] = r["value"]
-    # file hashes of everything delivered
     for p in sorted(outdir.rglob("*")):
-        if p.is_file():
+        if p.is_file() and p.name != "result.json":
             result["files"][p.relative_to(outdir).as_posix()] = {
                 "bytes": p.stat().st_size, "sha256": core.sha256_file(p)}
+    result["files"]["result.json"] = {"bytes": 0, "sha256": "self"}
+
+    # populate contract-requested result fields
+    ctx = {
+        "case_id": case.get("case_id"),
+        "status": status,
+        "editable_source": (list(required.values())[0]["value"]
+                            if required else "diagram.svg"),
+        "export_artifact": "diagram.png",
+        "content_map": content_map,
+        "compliance_checks": checks["compliance"],
+        "exceptions": exceptions,
+        "sources": sources,
+        "files": {k: v for k, v in result["files"].items() if k != "result.json"},
+        "absolute_paths": result["absolute_paths"],
+        "content_map_path": "content_map.json",
+        "compliance_checks_path": "compliance_checks.json",
+        "direct": {},
+    }
+    for v in required.values():
+        if v["kind"] == "png":
+            ctx["export_artifact"] = v["value"]
+        if v["kind"] == "svg":
+            ctx["editable_source"] = v["value"]
+    unmapped = []
+    for name in result_fields:
+        val = core.result_field_value(name, ctx)
+        if val is None:
+            unmapped.append(name)
+            val = None
+        result[name] = val
+    result["editable_source"] = ctx["editable_source"]
+    result["export_artifact"] = ctx["export_artifact"]
+    result["export_artifacts"] = ["diagram.png", "diagram.pdf"]
+    result["content_map"] = content_map
+    result["compliance_checks"] = checks["compliance"]
+    result["exceptions"] = exceptions
+    result["unmapped_result_fields"] = unmapped
     core.write_json(outdir / "result.json", result)
     result["files"]["result.json"] = {"bytes": (outdir / "result.json").stat().st_size,
                                       "sha256": core.sha256_file(outdir / "result.json")}
-    # rewrite with its own hash included (self-referential entry excluded from hash calc)
     core.write_json(outdir / "result.json", result)
-
-    for field in result_fields:
-        p = Path(required[field]["abs"])
-        if not p.exists() or p.stat().st_size == 0:
-            errors.append("result.json was not written: %s" % p)
 
     print("== delivery gate ==")
     for field, r in required.items():
         p = Path(r["abs"])
         print("  %-14s %-18s exists=%s bytes=%s" % (
             field, r["value"], p.exists(), p.stat().st_size if p.exists() else 0))
+    if result_fields:
+        print("  result fields:", ", ".join(result_fields))
+        if unmapped:
+            print("  unmapped       :", ", ".join(unmapped))
     print("  svg :", {k: checks["svg"].get(k) for k in
                       ("is_svg", "node_groups", "edge_groups", "layers", "has_metadata")})
     print("  png :", {k: png.get(k) for k in
