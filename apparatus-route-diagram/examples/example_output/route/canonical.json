@@ -1,0 +1,52 @@
+{
+  "case_id": "synthetic-route-01",
+  "diagram_type": "route",
+  "title": "技术路线（合成示例）",
+  "subtitle": "source: route.md · synthetic self-check, not a formal case",
+  "layout": {"orientation": "portrait", "flow": "vertical"},
+  "zones": [
+    {"id": "z1", "label": "阶段 1：样品制备", "order": 1},
+    {"id": "z2", "label": "阶段 2：装置搭建与调试", "order": 2},
+    {"id": "z3", "label": "阶段 3：反应与检测", "order": 3},
+    {"id": "z4", "label": "阶段 4：数据分析与归档", "order": 4}
+  ],
+  "nodes": [
+    {"id": "s1", "label": "采集样品并标定浓度", "kind": "step", "zone": "z1", "source": "route.md#L4", "evidence": "任务：采集样品并标定浓度"},
+    {"id": "o1", "label": "样品批次表", "kind": "output", "zone": "z1", "source": "route.md#L5", "evidence": "输出：样品批次表"},
+    {"id": "s2", "label": "连接管路并完成气密性测试", "kind": "step", "zone": "z2", "source": "route.md#L8", "evidence": "任务：连接管路并完成气密性测试"},
+    {"id": "o2", "label": "装配记录", "kind": "output", "zone": "z2", "source": "route.md#L9", "evidence": "输出：装配记录"},
+    {"id": "qc2", "label": "气密性判定", "sublabel": "合格 → 进入阶段 3", "kind": "decision", "zone": "z2", "source": "route.md#L24", "evidence": "若气密性测试合格，则进入阶段 3"},
+    {"id": "s3", "label": "运行反应并采集 UV 信号", "kind": "step", "zone": "z3", "source": "route.md#L12", "evidence": "任务：运行反应并采集 UV 信号"},
+    {"id": "o3", "label": "原始色谱数据", "kind": "output", "zone": "z3", "source": "route.md#L13", "evidence": "输出：原始色谱数据"},
+    {"id": "qc3", "label": "回收率判定", "sublabel": "<90% → 返回阶段 2", "kind": "decision", "zone": "z3", "source": "route.md#L23", "evidence": "若回收率低于 90%，则返回阶段 2 重新调试"},
+    {"id": "s4", "label": "积分峰面积并归档结果", "kind": "step", "zone": "z4", "source": "route.md#L16", "evidence": "任务：积分峰面积并归档结果"},
+    {"id": "o4", "label": "结果表", "kind": "output", "zone": "z4", "source": "route.md#L17", "evidence": "输出：结果表"}
+  ],
+  "edges": [
+    {"id": "e1", "source": "s1", "target": "s2", "kind": "flow", "label": "样品批次表", "source_ref": "route.md#L20", "evidence": "阶段 1 输出样品批次表，作为阶段 2 的输入"},
+    {"id": "e2", "source": "s2", "target": "s3", "kind": "flow", "label": "装配记录", "source_ref": "route.md#L21", "evidence": "阶段 2 输出装配记录，作为阶段 3 的输入"},
+    {"id": "e3", "source": "s3", "target": "s4", "kind": "flow", "label": "原始色谱数据", "source_ref": "route.md#L22", "evidence": "阶段 3 输出原始色谱数据，作为阶段 4 的输入"},
+    {"id": "e4", "source": "s1", "target": "o1", "kind": "flow", "label": "输出", "source_ref": "route.md#L5", "evidence": "输出：样品批次表"},
+    {"id": "e5", "source": "s2", "target": "o2", "kind": "flow", "label": "输出", "source_ref": "route.md#L9", "evidence": "输出：装配记录"},
+    {"id": "e6", "source": "s3", "target": "o3", "kind": "flow", "label": "输出", "source_ref": "route.md#L13", "evidence": "输出：原始色谱数据"},
+    {"id": "e7", "source": "s4", "target": "o4", "kind": "flow", "label": "输出", "source_ref": "route.md#L17", "evidence": "输出：结果表"},
+    {"id": "e8", "source": "s2", "target": "qc2", "kind": "flow", "label": "判定", "source_ref": "route.md#L24", "evidence": "若气密性测试合格，则进入阶段 3"},
+    {"id": "e9", "source": "qc2", "target": "s3", "kind": "flow", "label": "合格", "source_ref": "route.md#L24", "evidence": "若气密性测试合格，则进入阶段 3"},
+    {"id": "e10", "source": "s3", "target": "qc3", "kind": "flow", "label": "判定", "source_ref": "route.md#L23", "evidence": "若回收率低于 90%，则返回阶段 2 重新调试"},
+    {"id": "e11", "source": "qc3", "target": "s2", "kind": "feedback", "label": "返回重新调试", "source_ref": "route.md#L23", "evidence": "若回收率低于 90%，则返回阶段 2 重新调试"}
+  ],
+  "legend": [
+    {"key": "step", "label": "步骤/任务", "kind": "node"},
+    {"key": "output", "label": "输出/产物", "kind": "node"},
+    {"key": "decision", "label": "判定/决策", "kind": "node"},
+    {"key": "flow", "label": "推进/输入输出", "kind": "edge"},
+    {"key": "feedback", "label": "反馈/回流（虚线）", "kind": "edge"}
+  ],
+  "data_encoding": [],
+  "annotations": [{"text": "合成示例：仅用于自检，不代表真实研究计划。", "source": "task.md"}],
+  "uncertainties": [],
+  "provenance": [
+    {"what": "stage/task extraction", "how": "extract_materials.py candidates + manual confirmation against route.md"},
+    {"what": "feedback loop", "how": "route.md#L23 marked as feedback to keep the return path explicit"}
+  ]
+}

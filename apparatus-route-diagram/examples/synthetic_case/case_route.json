@@ -1,0 +1,12 @@
+{
+  "case_id": "synthetic-route-01",
+  "task": "根据 route.md 生成技术路线图（阶段、任务、依赖与反馈回流）",
+  "materials": ["route.md"],
+  "output_contract": {
+    "editable_source": {"value": "diagram.svg", "required": true},
+    "export_png": {"value": "diagram.png", "required": true},
+    "export_pdf": {"value": "diagram.pdf", "required": true},
+    "record": {"value": "changes.md", "required": true},
+    "result": {"value": "result.json", "required": true}
+  }
+}

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2292" height="1512" viewBox="0 0 2292 1512" font-family="Noto Sans CJK SC, Source Han Sans SC, DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="0" width="2292" height="1512" fill="#FFFFFF"/>
+<metadata id="diagram-provenance">{&quot;generator&quot;: &quot;apparatus-route-diagram/1.0 (render_diagram.py)&quot;, &quot;case_id&quot;: &quot;synthetic-apparatus-01&quot;, &quot;diagram_type&quot;: &quot;apparatus&quot;, &quot;title&quot;: &quot;实验装置与物料流向（合成示例）&quot;, &quot;orientation&quot;: &quot;landscape&quot;, &quot;nodes&quot;: [{&quot;id&quot;: &quot;V1&quot;, &quot;label&quot;: &quot;进样瓶 V1&quot;, &quot;kind&quot;: &quot;material&quot;, &quot;source&quot;: &quot;apparatus.md#L4&quot;, &quot;evidence&quot;: &quot;进样瓶 V1（规格 2 mL）&quot;}, {&quot;id&quot;: &quot;P1&quot;, &quot;label&quot;: &quot;注射泵 P1&quot;, &quot;kind&quot;: &quot;device&quot;, &quot;source&quot;: &quot;apparatus.md#L5&quot;, &quot;evidence&quot;: &quot;注射泵 P1（流量 5–500 µL/min）&quot;}, {&quot;id&quot;: &quot;M1&quot;, &quot;label&quot;: &quot;混合器 M1&quot;, &quot;kind&quot;: &quot;device&quot;, &quot;source&quot;: &quot;apparatus.md#L6&quot;, &quot;evidence&quot;: &quot;混合器 M1（死体积 20 µL）&quot;}, {&quot;id&quot;: &quot;R1&quot;, &quot;label&quot;: &quot;反应柱 R1&quot;, &quot;kind&quot;: &quot;device&quot;, &quot;source&quot;: &quot;apparatus.md#L7&quot;, &quot;evidence&quot;: &quot;反应柱 R1（内径 4.6 mm，长度 150 mm）&quot;}, {&quot;id&quot;: &quot;D1&quot;, &quot;label&quot;: &quot;紫外检测器 D1&quot;, &quot;kind&quot;: &quot;device&quot;, &quot;source&quot;: &quot;apparatus.md#L8&quot;, &quot;evidence&quot;: &quot;紫外检测器 D1（波长 280 nm）&quot;}, {&quot;id&quot;: &quot;C1&quot;, &quot;label&quot;: &quot;馏分收集器 C1&quot;, &quot;kind&quot;: &quot;device&quot;, &quot;source&quot;: &quot;apparatus.md#L9&quot;, &quot;evidence&quot;: &quot;馏分收集器 C1（16 通道）&quot;}, {&quot;id&quot;: &quot;W1&quot;, &quot;label&quot;: &quot;废液瓶 W1&quot;, &quot;kind&quot;: &quot;material&quot;, &quot;source&quot;: &quot;apparatus.md#L17&quot;, &quot;evidence&quot;: &quot;废液经馏分收集器 C1 出口排入废液瓶 W1&quot;}], &quot;edges&quot;: [{&quot;id&quot;: &quot;e1&quot;, &quot;source&quot;: &quot;V1&quot;, &quot;target&quot;: &quot;P1&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;样品&quot;, &quot;source_ref&quot;: &quot;apparatus.md#L12&quot;, &quot;evidence&quot;: &quot;进样瓶 V1 中的样品通过管路连接到注射泵 P1 的入口&quot;}, {&quot;id&quot;: &quot;e2&quot;, &quot;source&quot;: &quot;P1&quot;, &quot;target&quot;: &quot;M1&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;PEEK 管路&quot;, &quot;source_ref&quot;: &quot;apparatus.md#L13&quot;, &quot;evidence&quot;: &quot;注射泵 P1 出口经 PEEK 管路接入混合器 M1 入口&quot;}, {&quot;id&quot;: &quot;e3&quot;, &quot;source&quot;: &quot;M1&quot;, &quot;target&quot;: &quot;R1&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;37 °C&quot;, &quot;source_ref&quot;: &quot;apparatus.md#L14&quot;, &quot;evidence&quot;: &quot;混合器 M1 出口连接到反应柱 R1 入口，柱温保持 37 °C&quot;}, {&quot;id&quot;: &quot;e4&quot;, &quot;source&quot;: &quot;R1&quot;, &quot;target&quot;: &quot;D1&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;柱流出液&quot;, &quot;source_ref&quot;: &quot;apparatus.md#L15&quot;, &quot;evidence&quot;: &quot;反应柱 R1 出口接入紫外检测器 D1&quot;}, {&quot;id&quot;: &quot;e5&quot;, &quot;source&quot;: &quot;D1&quot;, &quot;target&quot;: &quot;C1&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;检测后流出液&quot;, &quot;source_ref&quot;: &quot;apparatus.md#L16&quot;, &quot;evidence&quot;: &quot;紫外检测器 D1 出口流入馏分收集器 C1&quot;}, {&quot;id&quot;: &quot;e6&quot;, &quot;source&quot;: &quot;C1&quot;, &quot;target&quot;: &quot;W1&quot;, &quot;kind&quot;: &quot;waste&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;废液&quot;, &quot;source_ref&quot;: &quot;apparatus.md#L17&quot;, &quot;evidence&quot;: &quot;废液经馏分收集器 C1 出口排入废液瓶 W1&quot;}], &quot;provenance&quot;: [{&quot;what&quot;: &quot;entity/edge extraction&quot;, &quot;how&quot;: &quot;extract_materials.py candidates + manual confirmation against apparatus.md&quot;}, {&quot;what&quot;: &quot;data encoding&quot;, &quot;how&quot;: &quot;通量评分 from apparatus.md#L20 (synthetic)&quot;}]}</metadata>
+<rect x="0.00" y="0.00" width="2292.00" height="1512.00" rx="0.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="144.00" y="60.00" fill="#12233A" font-size="60.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">实验装置与物料流向（合成示例）</tspan>
+</text>
+<text x="144.00" y="140.00" fill="#526173" font-size="34.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">source: apparatus.md · synthetic self-check, not a formal case</tspan>
+</text>
+<g id="layer-zones" data-role="bands">
+<g id="zone-z1" data-order="1">
+<rect x="144.00" y="298.74" width="597.20" height="613.73" rx="28.00" fill="#F7F9FC" stroke="#D5DDE8" stroke-width="2.80"/>
+<text x="172.00" y="334.74" fill="#3B4A5E" font-size="32.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="172.00" dy="0.00">进样与输送</tspan>
+</text>
+</g>
+<g id="zone-z2" data-order="2">
+<rect x="933.20" y="310.92" width="582.86" height="589.36" rx="28.00" fill="#F4F8F4" stroke="#D5DDE8" stroke-width="2.80"/>
+<text x="961.20" y="346.92" fill="#3B4A5E" font-size="32.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="961.20" dy="0.00">混合与反应</tspan>
+</text>
+</g>
+<g id="zone-z3" data-order="3">
+<rect x="1708.06" y="208.00" width="440.00" height="795.20" rx="28.00" fill="#F7F9FC" stroke="#D5DDE8" stroke-width="2.80"/>
+<text x="1736.06" y="244.00" fill="#3B4A5E" font-size="32.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="1736.06" dy="0.00">检测与收集</tspan>
+</text>
+</g>
+</g>
+<g id="layer-edges" data-role="connections">
+<g id="edge-e1" data-source="V1" data-target="P1" data-kind="flow" data-style="arrow" data-source-ref="apparatus.md#L12">
+<polyline points="442.60,581.14 442.60,607.14 442.60,609.74" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="442.60,633.14 432.60,607.14 452.60,607.14" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="458.60" y="572.14" width="76.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="496.60" y="594.14" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="496.60" dy="0.00">样品</tspan>
+</text>
+</g>
+<g id="edge-e2" data-source="P1" data-target="M1" data-kind="flow" data-style="arrow" data-source-ref="apparatus.md#L13">
+<polyline points="713.20,758.80 837.20,758.80 837.20,498.12 1011.23,498.12" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1034.63,498.12 1008.63,508.12 1008.63,488.12" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="853.92" y="450.12" width="164.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="935.92" y="472.12" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="935.92" dy="0.00">PEEK 管路</tspan>
+</text>
+</g>
+<g id="edge-e3" data-source="M1" data-target="R1" data-kind="flow" data-style="arrow" data-source-ref="apparatus.md#L14">
+<polyline points="1224.63,593.32 1224.63,619.32 1224.63,621.92" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1224.63,645.32 1214.63,619.32 1234.63,619.32" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="1240.63" y="584.32" width="90.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="1285.63" y="606.32" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1285.63" dy="0.00">37 °C</tspan>
+</text>
+</g>
+<g id="edge-e4" data-source="R1" data-target="D1" data-kind="flow" data-style="arrow" data-source-ref="apparatus.md#L15">
+<polyline points="1488.06,758.80 1598.06,758.80 1598.06,395.20 1714.66,395.20" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1738.06,395.20 1712.06,405.20 1712.06,385.20" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="1600.06" y="347.20" width="136.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="1668.06" y="369.20" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1668.06" dy="0.00">柱流出液</tspan>
+</text>
+</g>
+<g id="edge-e5" data-source="D1" data-target="C1" data-kind="flow" data-style="arrow" data-source-ref="apparatus.md#L16">
+<polyline points="1928.06,490.40 1928.06,516.40 1928.06,519.00" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1928.06,542.40 1918.06,516.40 1938.06,516.40" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="1944.06" y="481.40" width="196.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="2042.06" y="503.40" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="2042.06" dy="0.00">检测后流出液</tspan>
+</text>
+</g>
+<g id="edge-e6" data-source="C1" data-target="W1" data-kind="waste" data-style="dashed" data-source-ref="apparatus.md#L17">
+<polyline points="1928.06,732.80 1928.06,758.80 1928.06,761.40" fill="none" stroke="#6B7280" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polygon points="1928.06,784.80 1918.06,758.80 1938.06,758.80" fill="#6B7280" stroke="none" stroke-width="2.00"/>
+<rect x="1944.06" y="723.80" width="76.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="1982.06" y="745.80" fill="#6B7280" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1982.06" dy="0.00">废液</tspan>
+</text>
+</g>
+</g>
+<g id="layer-nodes" data-role="scientific-entities">
+<g id="node-V1" data-kind="material" data-source="apparatus.md#L4" data-evidence="进样瓶 V1（规格 2 mL）" data-shape="oval">
+<ellipse cx="442.60" cy="485.94" rx="190.00" ry="95.20" fill="#FDEFE1" stroke="#B56B2A" stroke-width="4.40"/>
+<ellipse cx="252.60" cy="485.94" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#B56B2A" stroke-width="4.00"/>
+<ellipse cx="632.60" cy="485.94" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#B56B2A" stroke-width="4.00"/>
+<text x="442.60" y="436.78" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="442.60" dy="0.00">进样瓶 V1</tspan>
+</text>
+<text x="442.60" y="488.64" fill="#44546A" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="442.60" dy="0.00">规格 2 mL</tspan>
+</text>
+<text x="442.60" y="532.34" fill="#B56B2A" font-size="26.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="442.60" dy="0.00">出口: 样品出口</tspan>
+</text>
+</g>
+<g id="node-P1" data-kind="device" data-source="apparatus.md#L5" data-evidence="注射泵 P1（流量 5–500 µL/min）" data-shape="rounded">
+<rect x="172.00" y="633.14" width="541.20" height="251.33" rx="20.00" fill="#E8F1FA" stroke="#2F6FA8" stroke-width="4.40"/>
+<rect x="172.00" y="633.14" width="541.20" height="14.00" rx="6.00" fill="#2F6FA8" stroke="none" stroke-width="0.00"/>
+<ellipse cx="172.00" cy="758.80" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<ellipse cx="713.20" cy="758.80" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<text x="442.60" y="697.75" fill="#10202F" font-size="55.4" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="442.60" dy="0.00">注射泵 P1</tspan>
+</text>
+<text x="442.60" y="763.64" fill="#44546A" font-size="39.6" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="442.60" dy="0.00">流量 5–500 µL/min</tspan>
+</text>
+<text x="442.60" y="818.77" fill="#2F6FA8" font-size="34.3" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="442.60" dy="0.00">入口: 样品入口 · 出口: 泵出口</tspan>
+</text>
+</g>
+<g id="node-M1" data-kind="device" data-source="apparatus.md#L6" data-evidence="混合器 M1（死体积 20 µL）" data-shape="rounded">
+<rect x="1034.63" y="402.92" width="380.00" height="190.40" rx="20.00" fill="#E8F1FA" stroke="#2F6FA8" stroke-width="4.40"/>
+<rect x="1034.63" y="402.92" width="380.00" height="14.00" rx="6.00" fill="#2F6FA8" stroke="none" stroke-width="0.00"/>
+<ellipse cx="1034.63" cy="498.12" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<ellipse cx="1414.63" cy="498.12" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<text x="1224.63" y="448.96" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1224.63" dy="0.00">混合器 M1</tspan>
+</text>
+<text x="1224.63" y="500.82" fill="#44546A" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1224.63" dy="0.00">死体积 20 µL</tspan>
+</text>
+<text x="1224.63" y="544.52" fill="#2F6FA8" font-size="26.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1224.63" dy="0.00">入口: 入口 · 出口: 出口</tspan>
+</text>
+</g>
+<g id="node-R1" data-kind="device" data-source="apparatus.md#L7" data-evidence="反应柱 R1（内径 4.6 mm，长度 150 mm）" data-shape="rounded">
+<rect x="961.20" y="645.32" width="526.86" height="226.96" rx="20.00" fill="#E8F1FA" stroke="#2F6FA8" stroke-width="4.40"/>
+<rect x="961.20" y="645.32" width="526.86" height="14.00" rx="6.00" fill="#2F6FA8" stroke="none" stroke-width="0.00"/>
+<ellipse cx="961.20" cy="758.80" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<ellipse cx="1488.06" cy="758.80" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<text x="1224.63" y="702.51" fill="#10202F" font-size="50.1" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1224.63" dy="0.00">反应柱 R1</tspan>
+</text>
+<text x="1224.63" y="762.79" fill="#44546A" font-size="35.8" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1224.63" dy="0.00">内径 4.6 mm，长度 150 mm</tspan>
+</text>
+<text x="1224.63" y="813.34" fill="#2F6FA8" font-size="31.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1224.63" dy="0.00">入口: 入口 · 出口: 出口</tspan>
+</text>
+</g>
+<g id="node-D1" data-kind="device" data-source="apparatus.md#L8" data-evidence="紫外检测器 D1（波长 280 nm）" data-shape="rounded">
+<rect x="1738.06" y="300.00" width="380.00" height="190.40" rx="20.00" fill="#E8F1FA" stroke="#2F6FA8" stroke-width="4.40"/>
+<rect x="1738.06" y="300.00" width="380.00" height="14.00" rx="6.00" fill="#2F6FA8" stroke="none" stroke-width="0.00"/>
+<ellipse cx="1738.06" cy="395.20" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<ellipse cx="2118.06" cy="395.20" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<text x="1928.06" y="346.04" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1928.06" dy="0.00">紫外检测器 D1</tspan>
+</text>
+<text x="1928.06" y="397.90" fill="#44546A" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1928.06" dy="0.00">波长 280 nm</tspan>
+</text>
+<text x="1928.06" y="441.60" fill="#2F6FA8" font-size="26.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1928.06" dy="0.00">入口: 入口 · 出口: 出口</tspan>
+</text>
+</g>
+<g id="node-C1" data-kind="device" data-source="apparatus.md#L9" data-evidence="馏分收集器 C1（16 通道）" data-shape="rounded">
+<rect x="1736.06" y="542.40" width="384.00" height="190.40" rx="20.00" fill="#E8F1FA" stroke="#2F6FA8" stroke-width="4.40"/>
+<rect x="1736.06" y="542.40" width="384.00" height="14.00" rx="6.00" fill="#2F6FA8" stroke="none" stroke-width="0.00"/>
+<ellipse cx="1736.06" cy="637.60" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<ellipse cx="2120.06" cy="637.60" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#2F6FA8" stroke-width="4.00"/>
+<text x="1928.06" y="588.44" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1928.06" dy="0.00">馏分收集器 C1</tspan>
+</text>
+<text x="1928.06" y="640.30" fill="#44546A" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1928.06" dy="0.00">16 通道</tspan>
+</text>
+<text x="1928.06" y="684.00" fill="#2F6FA8" font-size="26.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1928.06" dy="0.00">入口: 入口 · 出口: 废液出口</tspan>
+</text>
+</g>
+<g id="node-W1" data-kind="material" data-source="apparatus.md#L17" data-evidence="废液经馏分收集器 C1 出口排入废液瓶 W1" data-shape="oval">
+<ellipse cx="1928.06" cy="880.00" rx="190.00" ry="95.20" fill="#FDEFE1" stroke="#B56B2A" stroke-width="4.40"/>
+<ellipse cx="1738.06" cy="880.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#B56B2A" stroke-width="4.00"/>
+<ellipse cx="2118.06" cy="880.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#B56B2A" stroke-width="4.00"/>
+<text x="1928.06" y="830.84" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1928.06" dy="0.00">废液瓶 W1</tspan>
+</text>
+<text x="1928.06" y="882.70" fill="#44546A" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1928.06" dy="0.00">废液</tspan>
+</text>
+<text x="1928.06" y="926.40" fill="#B56B2A" font-size="26.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1928.06" dy="0.00">入口: 废液入口</tspan>
+</text>
+</g>
+</g>
+<g id="layer-legend" data-role="legend">
+<text x="144.00" y="1039.20" fill="#12233A" font-size="34.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">图例 Legend</tspan>
+</text>
+<rect x="144.00" y="1107.20" width="76.00" height="40.00" rx="12.00" fill="#E8F1FA" stroke="#2F6FA8" stroke-width="3.60"/>
+<text x="248.00" y="1127.20" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="248.00" dy="0.00">装置/部件</tspan>
+</text>
+<rect x="432.00" y="1107.20" width="76.00" height="40.00" rx="12.00" fill="#FDEFE1" stroke="#B56B2A" stroke-width="3.60"/>
+<text x="536.00" y="1127.20" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="536.00" dy="0.00">物料/容器</tspan>
+</text>
+<polyline points="720.00,1127.20 782.00,1127.20" fill="none" stroke="#1F4E79" stroke-width="4.80" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="800.00,1127.20 780.00,1134.89 780.00,1119.51" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<text x="824.00" y="1127.20" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="824.00" dy="0.00">物料流（实线箭头）</tspan>
+</text>
+<polyline points="1150.00,1127.20 1212.00,1127.20" fill="none" stroke="#6B7280" stroke-width="4.80" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polygon points="1230.00,1127.20 1210.00,1134.89 1210.00,1119.51" fill="#6B7280" stroke="none" stroke-width="2.00"/>
+<text x="1254.00" y="1127.20" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="1254.00" dy="0.00">废液/排出（虚线箭头）</tspan>
+</text>
+<rect x="160.00" y="1179.20" width="44.00" height="32.00" rx="8.00" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.80"/>
+<text x="182.00" y="1195.20" fill="#64748B" font-size="20.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="182.00" dy="0.00">▲</tspan>
+</text>
+<text x="248.00" y="1195.20" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="248.00" dy="0.00">通量评分（合成）: [0.4–0.9]（节点越大评分越高）</tspan>
+</text>
+</g>
+<g id="layer-annotations" data-role="notes">
+<text x="144.00" y="1259.20" fill="#6B7280" font-size="26.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">· 合成示例：仅用于自检，不代表真实实验装置。</tspan>
+</text>
+<text x="144.00" y="1303.20" fill="#8A94A6" font-size="24.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">来源 Source: apparatus.md#L4, apparatus.md#L5, apparatus.md#L6, apparatus.md#L7, apparatus.md#L8, apparatus.md#L9, apparatus.md#L17, apparatus.md#L12, apparatus.md#</tspan>
+</text>
+<text x="144.00" y="1335.20" fill="#8A94A6" font-size="24.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">L13, apparatus.md#L14, apparatus.md#L15, apparatus.md#L16</tspan>
+</text>
+</g>
+</svg>

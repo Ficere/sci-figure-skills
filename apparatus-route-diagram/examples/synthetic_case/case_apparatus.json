@@ -1,0 +1,12 @@
+{
+  "case_id": "synthetic-apparatus-01",
+  "task": "根据 apparatus.md 生成实验装置图（装置结构 + 物料流向）",
+  "materials": ["apparatus.md"],
+  "output_contract": {
+    "editable_source": {"value": "diagram.svg", "required": true},
+    "export_png": {"value": "diagram.png", "required": true},
+    "export_pdf": {"value": "diagram.pdf", "required": true},
+    "record": {"value": "changes.md", "required": true},
+    "result": {"value": "result.json", "required": true}
+  }
+}

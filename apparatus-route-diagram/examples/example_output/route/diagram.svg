@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2436" viewBox="0 0 1800 2436" font-family="Noto Sans CJK SC, Source Han Sans SC, DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="0" width="1800" height="2436" fill="#FFFFFF"/>
+<metadata id="diagram-provenance">{&quot;generator&quot;: &quot;apparatus-route-diagram/1.0 (render_diagram.py)&quot;, &quot;case_id&quot;: &quot;synthetic-route-01&quot;, &quot;diagram_type&quot;: &quot;route&quot;, &quot;title&quot;: &quot;技术路线（合成示例）&quot;, &quot;orientation&quot;: &quot;portrait&quot;, &quot;nodes&quot;: [{&quot;id&quot;: &quot;s1&quot;, &quot;label&quot;: &quot;采集样品并标定浓度&quot;, &quot;kind&quot;: &quot;step&quot;, &quot;source&quot;: &quot;route.md#L4&quot;, &quot;evidence&quot;: &quot;任务：采集样品并标定浓度&quot;}, {&quot;id&quot;: &quot;o1&quot;, &quot;label&quot;: &quot;样品批次表&quot;, &quot;kind&quot;: &quot;output&quot;, &quot;source&quot;: &quot;route.md#L5&quot;, &quot;evidence&quot;: &quot;输出：样品批次表&quot;}, {&quot;id&quot;: &quot;s2&quot;, &quot;label&quot;: &quot;连接管路并完成气密性测试&quot;, &quot;kind&quot;: &quot;step&quot;, &quot;source&quot;: &quot;route.md#L8&quot;, &quot;evidence&quot;: &quot;任务：连接管路并完成气密性测试&quot;}, {&quot;id&quot;: &quot;o2&quot;, &quot;label&quot;: &quot;装配记录&quot;, &quot;kind&quot;: &quot;output&quot;, &quot;source&quot;: &quot;route.md#L9&quot;, &quot;evidence&quot;: &quot;输出：装配记录&quot;}, {&quot;id&quot;: &quot;qc2&quot;, &quot;label&quot;: &quot;气密性判定&quot;, &quot;kind&quot;: &quot;decision&quot;, &quot;source&quot;: &quot;route.md#L24&quot;, &quot;evidence&quot;: &quot;若气密性测试合格，则进入阶段 3&quot;}, {&quot;id&quot;: &quot;s3&quot;, &quot;label&quot;: &quot;运行反应并采集 UV 信号&quot;, &quot;kind&quot;: &quot;step&quot;, &quot;source&quot;: &quot;route.md#L12&quot;, &quot;evidence&quot;: &quot;任务：运行反应并采集 UV 信号&quot;}, {&quot;id&quot;: &quot;o3&quot;, &quot;label&quot;: &quot;原始色谱数据&quot;, &quot;kind&quot;: &quot;output&quot;, &quot;source&quot;: &quot;route.md#L13&quot;, &quot;evidence&quot;: &quot;输出：原始色谱数据&quot;}, {&quot;id&quot;: &quot;qc3&quot;, &quot;label&quot;: &quot;回收率判定&quot;, &quot;kind&quot;: &quot;decision&quot;, &quot;source&quot;: &quot;route.md#L23&quot;, &quot;evidence&quot;: &quot;若回收率低于 90%，则返回阶段 2 重新调试&quot;}, {&quot;id&quot;: &quot;s4&quot;, &quot;label&quot;: &quot;积分峰面积并归档结果&quot;, &quot;kind&quot;: &quot;step&quot;, &quot;source&quot;: &quot;route.md#L16&quot;, &quot;evidence&quot;: &quot;任务：积分峰面积并归档结果&quot;}, {&quot;id&quot;: &quot;o4&quot;, &quot;label&quot;: &quot;结果表&quot;, &quot;kind&quot;: &quot;output&quot;, &quot;source&quot;: &quot;route.md#L17&quot;, &quot;evidence&quot;: &quot;输出：结果表&quot;}], &quot;edges&quot;: [{&quot;id&quot;: &quot;e1&quot;, &quot;source&quot;: &quot;s1&quot;, &quot;target&quot;: &quot;s2&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;样品批次表&quot;, &quot;source_ref&quot;: &quot;route.md#L20&quot;, &quot;evidence&quot;: &quot;阶段 1 输出样品批次表，作为阶段 2 的输入&quot;}, {&quot;id&quot;: &quot;e2&quot;, &quot;source&quot;: &quot;s2&quot;, &quot;target&quot;: &quot;s3&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;装配记录&quot;, &quot;source_ref&quot;: &quot;route.md#L21&quot;, &quot;evidence&quot;: &quot;阶段 2 输出装配记录，作为阶段 3 的输入&quot;}, {&quot;id&quot;: &quot;e3&quot;, &quot;source&quot;: &quot;s3&quot;, &quot;target&quot;: &quot;s4&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;原始色谱数据&quot;, &quot;source_ref&quot;: &quot;route.md#L22&quot;, &quot;evidence&quot;: &quot;阶段 3 输出原始色谱数据，作为阶段 4 的输入&quot;}, {&quot;id&quot;: &quot;e4&quot;, &quot;source&quot;: &quot;s1&quot;, &quot;target&quot;: &quot;o1&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;输出&quot;, &quot;source_ref&quot;: &quot;route.md#L5&quot;, &quot;evidence&quot;: &quot;输出：样品批次表&quot;}, {&quot;id&quot;: &quot;e5&quot;, &quot;source&quot;: &quot;s2&quot;, &quot;target&quot;: &quot;o2&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;输出&quot;, &quot;source_ref&quot;: &quot;route.md#L9&quot;, &quot;evidence&quot;: &quot;输出：装配记录&quot;}, {&quot;id&quot;: &quot;e6&quot;, &quot;source&quot;: &quot;s3&quot;, &quot;target&quot;: &quot;o3&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;输出&quot;, &quot;source_ref&quot;: &quot;route.md#L13&quot;, &quot;evidence&quot;: &quot;输出：原始色谱数据&quot;}, {&quot;id&quot;: &quot;e7&quot;, &quot;source&quot;: &quot;s4&quot;, &quot;target&quot;: &quot;o4&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;输出&quot;, &quot;source_ref&quot;: &quot;route.md#L17&quot;, &quot;evidence&quot;: &quot;输出：结果表&quot;}, {&quot;id&quot;: &quot;e8&quot;, &quot;source&quot;: &quot;s2&quot;, &quot;target&quot;: &quot;qc2&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;判定&quot;, &quot;source_ref&quot;: &quot;route.md#L24&quot;, &quot;evidence&quot;: &quot;若气密性测试合格，则进入阶段 3&quot;}, {&quot;id&quot;: &quot;e9&quot;, &quot;source&quot;: &quot;qc2&quot;, &quot;target&quot;: &quot;s3&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;合格&quot;, &quot;source_ref&quot;: &quot;route.md#L24&quot;, &quot;evidence&quot;: &quot;若气密性测试合格，则进入阶段 3&quot;}, {&quot;id&quot;: &quot;e10&quot;, &quot;source&quot;: &quot;s3&quot;, &quot;target&quot;: &quot;qc3&quot;, &quot;kind&quot;: &quot;flow&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;判定&quot;, &quot;source_ref&quot;: &quot;route.md#L23&quot;, &quot;evidence&quot;: &quot;若回收率低于 90%，则返回阶段 2 重新调试&quot;}, {&quot;id&quot;: &quot;e11&quot;, &quot;source&quot;: &quot;qc3&quot;, &quot;target&quot;: &quot;s2&quot;, &quot;kind&quot;: &quot;feedback&quot;, &quot;style&quot;: &quot;&quot;, &quot;label&quot;: &quot;返回重新调试&quot;, &quot;source_ref&quot;: &quot;route.md#L23&quot;, &quot;evidence&quot;: &quot;若回收率低于 90%，则返回阶段 2 重新调试&quot;}], &quot;provenance&quot;: [{&quot;what&quot;: &quot;stage/task extraction&quot;, &quot;how&quot;: &quot;extract_materials.py candidates + manual confirmation against route.md&quot;}, {&quot;what&quot;: &quot;feedback loop&quot;, &quot;how&quot;: &quot;route.md#L23 marked as feedback to keep the return path explicit&quot;}]}</metadata>
+<rect x="0.00" y="0.00" width="1800.00" height="2436.00" rx="0.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="144.00" y="60.00" fill="#12233A" font-size="60.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">技术路线（合成示例）</tspan>
+</text>
+<text x="144.00" y="140.00" fill="#526173" font-size="34.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">source: route.md · synthetic self-check, not a formal case</tspan>
+</text>
+<g id="layer-zones" data-role="bands">
+<g id="zone-z1" data-order="1">
+<rect x="423.00" y="324.00" width="934.00" height="248.00" rx="28.00" fill="#F7F9FC" stroke="#D5DDE8" stroke-width="2.80"/>
+<text x="451.00" y="364.00" fill="#3B4A5E" font-size="32.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="451.00" dy="0.00">阶段 1：样品制备</tspan>
+</text>
+</g>
+<g id="zone-z2" data-order="2">
+<rect x="144.00" y="764.00" width="1492.00" height="266.00" rx="28.00" fill="#F4F8F4" stroke="#D5DDE8" stroke-width="2.80"/>
+<text x="172.00" y="804.00" fill="#3B4A5E" font-size="32.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="172.00" dy="0.00">阶段 2：装置搭建与调试</tspan>
+</text>
+</g>
+<g id="zone-z3" data-order="3">
+<rect x="166.00" y="1222.00" width="1448.00" height="266.00" rx="28.00" fill="#F7F9FC" stroke="#D5DDE8" stroke-width="2.80"/>
+<text x="194.00" y="1262.00" fill="#3B4A5E" font-size="32.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="194.00" dy="0.00">阶段 3：反应与检测</tspan>
+</text>
+</g>
+<g id="zone-z4" data-order="4">
+<rect x="402.00" y="1680.00" width="976.00" height="248.00" rx="28.00" fill="#F4F8F4" stroke="#D5DDE8" stroke-width="2.80"/>
+<text x="430.00" y="1720.00" fill="#3B4A5E" font-size="32.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="430.00" dy="0.00">阶段 4：数据分析与归档</tspan>
+</text>
+</g>
+</g>
+<g id="layer-edges" data-role="connections">
+<g id="edge-e1" data-source="s1" data-target="s2" data-kind="flow" data-style="arrow" data-source-ref="route.md#L20">
+<polyline points="674.00,544.00 674.00,654.00 458.00,654.00 458.00,841.60" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="458.00,865.00 448.00,839.00 468.00,839.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="474.00" y="737.50" width="166.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="557.00" y="759.50" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="557.00" dy="0.00">样品批次表</tspan>
+</text>
+</g>
+<g id="edge-e2" data-source="s2" data-target="s3" data-kind="flow" data-style="arrow" data-source-ref="route.md#L21">
+<polyline points="458.00,993.00 458.00,1126.00 458.00,1299.60" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="458.00,1323.00 448.00,1297.00 468.00,1297.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="474.00" y="1202.50" width="136.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="542.00" y="1224.50" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="542.00" dy="0.00">装配记录</tspan>
+</text>
+</g>
+<g id="edge-e3" data-source="s3" data-target="s4" data-kind="flow" data-style="arrow" data-source-ref="route.md#L22">
+<polyline points="458.00,1451.00 458.00,1598.00 674.00,1598.00 674.00,1748.60" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="674.00,1772.00 664.00,1746.00 684.00,1746.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="690.00" y="1663.00" width="196.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="788.00" y="1685.00" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="788.00" dy="0.00">原始色谱数据</tspan>
+</text>
+</g>
+<g id="edge-e4" data-source="s1" data-target="o1" data-kind="flow" data-style="arrow" data-source-ref="route.md#L5">
+<polyline points="897.00,480.00 923.00,480.00 925.60,480.00" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="949.00,480.00 923.00,490.00 923.00,470.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="872.00" y="432.00" width="76.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="910.00" y="454.00" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="910.00" dy="0.00">输出</tspan>
+</text>
+</g>
+<g id="edge-e5" data-source="s2" data-target="o2" data-kind="flow" data-style="arrow" data-source-ref="route.md#L9">
+<polyline points="744.00,929.00 770.00,929.00 772.60,929.00" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="796.00,929.00 770.00,939.00 770.00,919.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="719.00" y="881.00" width="76.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="757.00" y="903.00" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="757.00" dy="0.00">输出</tspan>
+</text>
+</g>
+<g id="edge-e6" data-source="s3" data-target="o3" data-kind="flow" data-style="arrow" data-source-ref="route.md#L13">
+<polyline points="722.00,1387.00 748.00,1387.00 750.60,1387.00" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="774.00,1387.00 748.00,1397.00 748.00,1377.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="697.00" y="1339.00" width="76.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="735.00" y="1361.00" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="735.00" dy="0.00">输出</tspan>
+</text>
+</g>
+<g id="edge-e7" data-source="s4" data-target="o4" data-kind="flow" data-style="arrow" data-source-ref="route.md#L17">
+<polyline points="918.00,1836.00 944.00,1836.00 946.60,1836.00" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="970.00,1836.00 944.00,1846.00 944.00,1826.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="893.00" y="1788.00" width="76.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="931.00" y="1810.00" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="931.00" dy="0.00">输出</tspan>
+</text>
+</g>
+<g id="edge-e8" data-source="s2" data-target="qc2" data-kind="flow" data-style="arrow" data-source-ref="route.md#L24">
+<polyline points="458.00,993.00 458.00,1094.00 1418.00,1094.00 1418.00,1025.40" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1418.00,1002.00 1428.00,1028.00 1408.00,1028.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="900.00" y="1046.00" width="76.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="938.00" y="1068.00" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="938.00" dy="0.00">判定</tspan>
+</text>
+</g>
+<g id="edge-e9" data-source="qc2" data-target="s3" data-kind="flow" data-style="arrow" data-source-ref="route.md#L24">
+<polyline points="1418.00,1002.00 1418.00,1140.00 458.00,1140.00 458.00,1299.60" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="458.00,1323.00 448.00,1297.00 468.00,1297.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="900.00" y="1092.00" width="76.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="938.00" y="1114.00" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="938.00" dy="0.00">合格</tspan>
+</text>
+</g>
+<g id="edge-e10" data-source="s3" data-target="qc3" data-kind="flow" data-style="arrow" data-source-ref="route.md#L23">
+<polyline points="458.00,1451.00 458.00,1520.00 1396.00,1520.00 1396.00,1483.40" fill="none" stroke="#1F4E79" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1396.00,1460.00 1406.00,1486.00 1386.00,1486.00" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<rect x="889.00" y="1472.00" width="76.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="927.00" y="1494.00" fill="#1F4E79" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="927.00" dy="0.00">判定</tspan>
+</text>
+</g>
+<g id="edge-e11" data-source="qc3" data-target="s2" data-kind="feedback" data-style="dashed" data-source-ref="route.md#L23">
+<polyline points="1396.00,1460.00 1396.00,1584.00 1668.00,1584.00 1668.00,668.00 458.00,668.00 458.00,841.60" fill="none" stroke="#9333EA" stroke-width="5.00" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polygon points="458.00,865.00 448.00,839.00 468.00,839.00" fill="#9333EA" stroke="none" stroke-width="2.00"/>
+<rect x="965.00" y="620.00" width="196.00" height="44.00" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="0.00"/>
+<text x="1063.00" y="642.00" fill="#9333EA" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1063.00" dy="0.00">返回重新调试</tspan>
+</text>
+</g>
+</g>
+<g id="layer-nodes" data-role="scientific-entities">
+<g id="node-s1" data-kind="step" data-source="route.md#L4" data-evidence="任务：采集样品并标定浓度" data-shape="rounded">
+<rect x="451.00" y="416.00" width="446.00" height="128.00" rx="20.00" fill="#F1F7EA" stroke="#5B8C3A" stroke-width="4.40"/>
+<ellipse cx="674.00" cy="416.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#5B8C3A" stroke-width="4.00"/>
+<ellipse cx="674.00" cy="544.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#5B8C3A" stroke-width="4.00"/>
+<text x="674.00" y="475.79" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="674.00" dy="0.00">采集样品并标定浓度</tspan>
+</text>
+</g>
+<g id="node-o1" data-kind="output" data-source="route.md#L5" data-evidence="输出：样品批次表" data-shape="rounded">
+<rect x="949.00" y="416.00" width="380.00" height="128.00" rx="20.00" fill="#F7F0DF" stroke="#8A6D3B" stroke-width="4.40"/>
+<rect x="957.00" y="424.00" width="364.00" height="112.00" rx="16.00" fill="none" stroke="#8A6D3B" stroke-width="2.40"/>
+<ellipse cx="1139.00" cy="416.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#8A6D3B" stroke-width="4.00"/>
+<ellipse cx="1139.00" cy="544.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#8A6D3B" stroke-width="4.00"/>
+<text x="1139.00" y="475.79" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1139.00" dy="0.00">样品批次表</tspan>
+</text>
+</g>
+<g id="node-s2" data-kind="step" data-source="route.md#L8" data-evidence="任务：连接管路并完成气密性测试" data-shape="rounded">
+<rect x="172.00" y="865.00" width="572.00" height="128.00" rx="20.00" fill="#F1F7EA" stroke="#5B8C3A" stroke-width="4.40"/>
+<ellipse cx="458.00" cy="865.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#5B8C3A" stroke-width="4.00"/>
+<ellipse cx="458.00" cy="993.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#5B8C3A" stroke-width="4.00"/>
+<text x="458.00" y="924.79" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="458.00" dy="0.00">连接管路并完成气密性测试</tspan>
+</text>
+</g>
+<g id="node-o2" data-kind="output" data-source="route.md#L9" data-evidence="输出：装配记录" data-shape="rounded">
+<rect x="796.00" y="865.00" width="380.00" height="128.00" rx="20.00" fill="#F7F0DF" stroke="#8A6D3B" stroke-width="4.40"/>
+<rect x="804.00" y="873.00" width="364.00" height="112.00" rx="16.00" fill="none" stroke="#8A6D3B" stroke-width="2.40"/>
+<ellipse cx="986.00" cy="865.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#8A6D3B" stroke-width="4.00"/>
+<ellipse cx="986.00" cy="993.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#8A6D3B" stroke-width="4.00"/>
+<text x="986.00" y="924.79" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="986.00" dy="0.00">装配记录</tspan>
+</text>
+</g>
+<g id="node-qc2" data-kind="decision" data-source="route.md#L24" data-evidence="若气密性测试合格，则进入阶段 3" data-shape="rounded">
+<rect x="1228.00" y="856.00" width="380.00" height="146.00" rx="20.00" fill="#FFF5D8" stroke="#B08900" stroke-width="4.40"/>
+<ellipse cx="1418.00" cy="856.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#B08900" stroke-width="4.00"/>
+<ellipse cx="1418.00" cy="1002.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#B08900" stroke-width="4.00"/>
+<text x="1418.00" y="902.04" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1418.00" dy="0.00">气密性判定</tspan>
+</text>
+<text x="1418.00" y="953.90" fill="#44546A" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1418.00" dy="0.00">合格 → 进入阶段 3</tspan>
+</text>
+</g>
+<g id="node-s3" data-kind="step" data-source="route.md#L12" data-evidence="任务：运行反应并采集 UV 信号" data-shape="rounded">
+<rect x="194.00" y="1323.00" width="528.00" height="128.00" rx="20.00" fill="#F1F7EA" stroke="#5B8C3A" stroke-width="4.40"/>
+<ellipse cx="458.00" cy="1323.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#5B8C3A" stroke-width="4.00"/>
+<ellipse cx="458.00" cy="1451.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#5B8C3A" stroke-width="4.00"/>
+<text x="458.00" y="1382.79" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="458.00" dy="0.00">运行反应并采集 UV 信号</tspan>
+</text>
+</g>
+<g id="node-o3" data-kind="output" data-source="route.md#L13" data-evidence="输出：原始色谱数据" data-shape="rounded">
+<rect x="774.00" y="1323.00" width="380.00" height="128.00" rx="20.00" fill="#F7F0DF" stroke="#8A6D3B" stroke-width="4.40"/>
+<rect x="782.00" y="1331.00" width="364.00" height="112.00" rx="16.00" fill="none" stroke="#8A6D3B" stroke-width="2.40"/>
+<ellipse cx="964.00" cy="1323.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#8A6D3B" stroke-width="4.00"/>
+<ellipse cx="964.00" cy="1451.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#8A6D3B" stroke-width="4.00"/>
+<text x="964.00" y="1382.79" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="964.00" dy="0.00">原始色谱数据</tspan>
+</text>
+</g>
+<g id="node-qc3" data-kind="decision" data-source="route.md#L23" data-evidence="若回收率低于 90%，则返回阶段 2 重新调试" data-shape="rounded">
+<rect x="1206.00" y="1314.00" width="380.00" height="146.00" rx="20.00" fill="#FFF5D8" stroke="#B08900" stroke-width="4.40"/>
+<ellipse cx="1396.00" cy="1314.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#B08900" stroke-width="4.00"/>
+<ellipse cx="1396.00" cy="1460.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#B08900" stroke-width="4.00"/>
+<text x="1396.00" y="1360.04" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1396.00" dy="0.00">回收率判定</tspan>
+</text>
+<text x="1396.00" y="1411.90" fill="#44546A" font-size="30.0" font-weight="normal" text-anchor="middle" dominant-baseline="central">
+<tspan x="1396.00" dy="0.00">&lt;90% → 返回阶段 2</tspan>
+</text>
+</g>
+<g id="node-s4" data-kind="step" data-source="route.md#L16" data-evidence="任务：积分峰面积并归档结果" data-shape="rounded">
+<rect x="430.00" y="1772.00" width="488.00" height="128.00" rx="20.00" fill="#F1F7EA" stroke="#5B8C3A" stroke-width="4.40"/>
+<ellipse cx="674.00" cy="1772.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#5B8C3A" stroke-width="4.00"/>
+<ellipse cx="674.00" cy="1900.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#5B8C3A" stroke-width="4.00"/>
+<text x="674.00" y="1831.79" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="674.00" dy="0.00">积分峰面积并归档结果</tspan>
+</text>
+</g>
+<g id="node-o4" data-kind="output" data-source="route.md#L17" data-evidence="输出：结果表" data-shape="rounded">
+<rect x="970.00" y="1772.00" width="380.00" height="128.00" rx="20.00" fill="#F7F0DF" stroke="#8A6D3B" stroke-width="4.40"/>
+<rect x="978.00" y="1780.00" width="364.00" height="112.00" rx="16.00" fill="none" stroke="#8A6D3B" stroke-width="2.40"/>
+<ellipse cx="1160.00" cy="1772.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#8A6D3B" stroke-width="4.00"/>
+<ellipse cx="1160.00" cy="1900.00" rx="8.40" ry="8.40" fill="#FFFFFF" stroke="#8A6D3B" stroke-width="4.00"/>
+<text x="1160.00" y="1831.79" fill="#10202F" font-size="42.0" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+<tspan x="1160.00" dy="0.00">结果表</tspan>
+</text>
+</g>
+</g>
+<g id="layer-legend" data-role="legend">
+<text x="144.00" y="1960.00" fill="#12233A" font-size="34.0" font-weight="bold" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">图例 Legend</tspan>
+</text>
+<rect x="144.00" y="2028.00" width="76.00" height="40.00" rx="12.00" fill="#F1F7EA" stroke="#5B8C3A" stroke-width="3.60"/>
+<text x="248.00" y="2048.00" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="248.00" dy="0.00">步骤/任务</tspan>
+</text>
+<rect x="432.00" y="2028.00" width="76.00" height="40.00" rx="12.00" fill="#F7F0DF" stroke="#8A6D3B" stroke-width="3.60"/>
+<text x="536.00" y="2048.00" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="536.00" dy="0.00">输出/产物</tspan>
+</text>
+<rect x="720.00" y="2028.00" width="76.00" height="40.00" rx="12.00" fill="#FFF5D8" stroke="#B08900" stroke-width="3.60"/>
+<text x="824.00" y="2048.00" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="824.00" dy="0.00">判定/决策</tspan>
+</text>
+<polyline points="1008.00,2048.00 1070.00,2048.00" fill="none" stroke="#1F4E79" stroke-width="4.80" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1088.00,2048.00 1068.00,2055.69 1068.00,2040.31" fill="#1F4E79" stroke="none" stroke-width="2.00"/>
+<text x="1112.00" y="2048.00" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="1112.00" dy="0.00">推进/输入输出</tspan>
+</text>
+<polyline points="144.00,2116.00 206.00,2116.00" fill="none" stroke="#9333EA" stroke-width="4.80" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polygon points="224.00,2116.00 204.00,2123.69 204.00,2108.31" fill="#9333EA" stroke="none" stroke-width="2.00"/>
+<text x="248.00" y="2116.00" fill="#1F2A37" font-size="30.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="248.00" dy="0.00">反馈/回流（虚线）</tspan>
+</text>
+</g>
+<g id="layer-annotations" data-role="notes">
+<text x="144.00" y="2180.00" fill="#6B7280" font-size="26.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">· 合成示例：仅用于自检，不代表真实研究计划。</tspan>
+</text>
+<text x="144.00" y="2224.00" fill="#8A94A6" font-size="24.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">来源 Source: route.md#L4, route.md#L5, route.md#L8, route.md#L9, route.md#L24, route.md#L12, route.md#L13, route.md#L23, route.md#</tspan>
+</text>
+<text x="144.00" y="2256.00" fill="#8A94A6" font-size="24.0" font-weight="normal" text-anchor="start" dominant-baseline="central">
+<tspan x="144.00" dy="0.00">L16, route.md#L17, route.md#L20, route.md#L21, route.md#L22</tspan>
+</text>
+</g>
+</svg>

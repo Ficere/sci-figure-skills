@@ -1,0 +1,109 @@
+{
+  "case_id": "synthetic-apparatus-01",
+  "status": "completed",
+  "output_root": "work/selfcheck/apparatus/output",
+  "absolute_paths": {
+    "editable_source": "work/selfcheck/apparatus/output/diagram.svg",
+    "export_png": "work/selfcheck/apparatus/output/diagram.png",
+    "export_pdf": "work/selfcheck/apparatus/output/diagram.pdf",
+    "record": "work/selfcheck/apparatus/output/changes.md",
+    "result": "work/selfcheck/apparatus/output/result.json"
+  },
+  "checks": {
+    "svg": {
+      "exists": true,
+      "is_svg": true,
+      "bytes": 22311,
+      "node_groups": 7,
+      "edge_groups": 6,
+      "layers": [
+        "layer-annotations",
+        "layer-edges",
+        "layer-legend",
+        "layer-nodes",
+        "layer-zones"
+      ],
+      "node_count_ok": true,
+      "edge_count_ok": true,
+      "has_metadata": true,
+      "viewbox": "0 0 2292 1512"
+    },
+    "png": {
+      "exists": true,
+      "is_png": true,
+      "not_blank": true,
+      "bytes": 222445,
+      "size": [
+        2292,
+        1512
+      ],
+      "distinct_colors_64x64": 963,
+      "luma_std": 19.8,
+      "orientation": "landscape",
+      "orientation_ok": true
+    },
+    "pdf": {
+      "exists": true,
+      "is_pdf": true,
+      "bytes": 246595,
+      "pages": 1
+    }
+  },
+  "validation_ok": true,
+  "sources": [
+    "apparatus.md#L4",
+    "apparatus.md#L5",
+    "apparatus.md#L6",
+    "apparatus.md#L7",
+    "apparatus.md#L8",
+    "apparatus.md#L9",
+    "apparatus.md#L17",
+    "apparatus.md#L12",
+    "apparatus.md#L13",
+    "apparatus.md#L14",
+    "apparatus.md#L15",
+    "apparatus.md#L16"
+  ],
+  "uncertainties": [],
+  "diagram": {
+    "type": "apparatus",
+    "orientation": "landscape",
+    "canvas_px": [
+      1146,
+      756
+    ],
+    "node_count": 7,
+    "edge_count": 6,
+    "zone_count": 3,
+    "legend_count": 5,
+    "pdf_vector": false
+  },
+  "files": {
+    "changes.md": {
+      "bytes": 4038,
+      "sha256": "b8bedceaa5fbc1c37e31f9b2cc769f6d38e36dc6ff6cd3cf5450ffc4bfb4da46"
+    },
+    "diagram.pdf": {
+      "bytes": 246595,
+      "sha256": "042adb74b316f39f1726d41f1dccd6d5c0a9139b136d7b816e3b98425c16768d"
+    },
+    "diagram.png": {
+      "bytes": 222445,
+      "sha256": "bec8651f994ee9e707d5048835cedfbe98cb5b2c83a7e1f44ae65a776493ca29"
+    },
+    "diagram.svg": {
+      "bytes": 22311,
+      "sha256": "9eed23913c6288619989e43d9eb53a173ea04c08a49ac3436143d8927b89706b"
+    },
+    "result.json": {
+      "bytes": 2581,
+      "sha256": "73c7e557dad301faccc6fe2f4eb7cfae2711053bc462aa9dc839029812791898"
+    }
+  },
+  "limitations": "",
+  "editable_source": "diagram.svg",
+  "export_png": "diagram.png",
+  "export_pdf": "diagram.pdf",
+  "record": "changes.md",
+  "result": "result.json"
+}

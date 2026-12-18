@@ -1,0 +1,27 @@
+{
+  "canonical": "work/selfcheck/route/work/canonical.json",
+  "errors": [],
+  "warnings": [],
+  "citations": {
+    "checked": 21,
+    "missing": [],
+    "unresolved": []
+  },
+  "node_count": 10,
+  "edge_count": 11,
+  "zone_count": 4,
+  "legend_count": 5,
+  "encoding_count": 0,
+  "node_kinds": [
+    "decision",
+    "output",
+    "step"
+  ],
+  "edge_kinds": [
+    "feedback",
+    "flow"
+  ],
+  "diagram_type": "route",
+  "orientation": "portrait",
+  "ok": true
+}
