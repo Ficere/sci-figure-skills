@@ -69,7 +69,7 @@
   incubator 在 series_b 组占位替换；
 - `finalize PASS`：12 个交付物非空；输出颜色 ⊆ 调色板 ∪ 保留中性色（`#a5a5a5` 保留）；
   字体全为 DejaVu Sans；字号 ⊆ {11,14,20}；线宽全 1.6；标签 A 5→5、B 4→4（术语替换后等价）；
-  方向保持；PNG 1280×720 非空白；`result.json` 含 `case_id` 与 5 个合同字段，`figures` 为
+  方向保持；PNG 1280×720 非空白；`result.json` 含 `case_id` 与其余 4 个合同字段（合同共 5 键），`figures` 为
   `["series_a.svg","series_a.png","series_b.svg","series_b.png"]`；
 - **人工看图**：打开输出的 `series_a.png`、`series_b.png`，中文标题/标签、两个样本管图标、读板机与
   培养箱图标、配色与线宽正常，标签无丢失（内置 Pillow 光栅器渲染）；
@@ -77,7 +77,7 @@
   PASS：字体/字号/线宽/颜色全部沿用既有配置，标签保留、plate_reader 素材占位替换，写入
   `upsert_log.json` 并追加 manifest；重复执行不加 `--replace` 会拒绝覆盖；
 - **确定性**：重跑 `apply_style`+`finalize` 输出 SVG 字节一致；
-- **8 个负例**逐个命中预期错误码：加调色板外颜色→`E_PALETTE_VIOLATION`、改字体→`E_FONT_MISMATCH`、
+- **7 个负例**逐个命中预期错误码：加调色板外颜色→`E_PALETTE_VIOLATION`、改字体→`E_FONT_MISMATCH`、
   删标签→`E_LABEL_LOST`、删 incubator 素材→`E_ASSET_NOT_USED`、把"样本管"改回"离心管"→
   `E_TERM_VARIANT_LEFT`、删归一化 svg→`E_OUTPUT_MISSING`、改画布方向→`E_ORIENTATION_CHANGED`。
 
