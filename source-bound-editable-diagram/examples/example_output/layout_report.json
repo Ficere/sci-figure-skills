@@ -1,0 +1,347 @@
+{
+  "skill": "source-bound-editable-diagram/1.0.0",
+  "canonical": "work/example_run/canonical.json",
+  "canonical_sha256": "d266b721e8c1aa70df593488efecd10f026c8caa9305decdfb650d5451f73753",
+  "canvas": [
+    2000,
+    1083
+  ],
+  "orientation": "landscape",
+  "formats": [
+    "svg",
+    "png",
+    "pdf"
+  ],
+  "dpi": 300,
+  "fonts": {
+    "regular": "/Library/Fonts/Arial Unicode.ttf",
+    "bold": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "italic": "/System/Library/Fonts/Supplemental/Arial Italic.ttf",
+    "cjk": "/Library/Fonts/Arial Unicode.ttf",
+    "has_pillow": true
+  },
+  "artifacts": {
+    "png": {
+      "path": "/app/output/figure.png",
+      "bytes": 206098,
+      "size": [
+        2000,
+        1083
+      ],
+      "sha256": "886ccff57e4315dd693d772af13386ebeff607b32f558835322918a971177a6d"
+    },
+    "svg": {
+      "path": "/app/output/figure.svg",
+      "bytes": 20451,
+      "sha256": "15c40e640f76dc4c61fe9d3c7be9a0b6f6a6198797908213f18848010a6c3386",
+      "editable_text_elements": 52,
+      "embedded_images": 0
+    },
+    "pdf": {
+      "path": "/app/output/figure.pdf",
+      "bytes": 136278,
+      "method": "pillow-raster-pdf",
+      "vector": false,
+      "sha256": "321eef53e55791b3be886479efd0678ca8dfa7833261d12f6f03be1889d4b7d2"
+    }
+  },
+  "warnings": [
+    "PDF exported via Pillow raster fallback (no vector SVG->PDF converter found); text is not selectable in this PDF. Editable SVG is delivered alongside."
+  ],
+  "layout": {
+    "schematic": {
+      "direction": "LR",
+      "layer_mode": "explicit",
+      "layers": {
+        "0": [
+          "e_il6"
+        ],
+        "1": [
+          "e_socs3",
+          "e_il6r"
+        ],
+        "2": [
+          "e_stat3"
+        ],
+        "3": [
+          "e_pd1"
+        ],
+        "4": [
+          "e_exhaust"
+        ]
+      },
+      "nodes": {
+        "e_il6": {
+          "x0": 144.0,
+          "y0": 169.92,
+          "x1": 364.0,
+          "y1": 255.76,
+          "cx": 254.0,
+          "cy": 212.84,
+          "w": 220.0,
+          "h": 85.84
+        },
+        "e_socs3": {
+          "x0": 538.0,
+          "y0": 114.0,
+          "x1": 702.0,
+          "y1": 199.84,
+          "cx": 620.0,
+          "cy": 156.92,
+          "w": 164.0,
+          "h": 85.84
+        },
+        "e_il6r": {
+          "x0": 532.0,
+          "y0": 225.84,
+          "x1": 708.0,
+          "y1": 311.68,
+          "cx": 620.0,
+          "cy": 268.76,
+          "w": 176.0,
+          "h": 85.84
+        },
+        "e_stat3": {
+          "x0": 876.0,
+          "y0": 169.92,
+          "x1": 1044.0,
+          "y1": 255.76,
+          "cx": 960.0,
+          "cy": 212.84,
+          "w": 168.0,
+          "h": 85.84
+        },
+        "e_pd1": {
+          "x0": 1212.0,
+          "y0": 169.92,
+          "x1": 1377.0,
+          "y1": 255.76,
+          "cx": 1294.5,
+          "cy": 212.84,
+          "w": 165.0,
+          "h": 85.84
+        },
+        "e_exhaust": {
+          "x0": 1545.0,
+          "y0": 169.92,
+          "x1": 1847.98,
+          "y1": 255.76,
+          "cx": 1696.49,
+          "cy": 212.84,
+          "w": 302.98,
+          "h": 85.84
+        }
+      },
+      "edges": [
+        {
+          "from": "e_il6",
+          "to": "e_il6r",
+          "id": "r_bind",
+          "type": "binds",
+          "style": "arrow",
+          "dashed": false,
+          "points": [
+            [
+              364.0,
+              212.84000000000003
+            ],
+            [
+              448.0,
+              212.84000000000003
+            ],
+            [
+              448.0,
+              268.76
+            ],
+            [
+              532.0,
+              268.76
+            ]
+          ],
+          "label": "binds",
+          "gid": "edge-r_bind"
+        },
+        {
+          "from": "e_il6",
+          "to": "e_stat3",
+          "id": "r_activate",
+          "type": "activates",
+          "style": "arrow",
+          "dashed": false,
+          "points": [
+            [
+              254.0,
+              255.76000000000002
+            ],
+            [
+              254.0,
+              337.68
+            ],
+            [
+              960.0,
+              337.68
+            ],
+            [
+              960.0,
+              255.76000000000002
+            ]
+          ],
+          "label": "activates",
+          "gid": "edge-r_activate"
+        },
+        {
+          "from": "e_socs3",
+          "to": "e_stat3",
+          "id": "r_inhibit",
+          "type": "inhibits",
+          "style": "inhibit",
+          "dashed": true,
+          "points": [
+            [
+              702.0,
+              156.92000000000002
+            ],
+            [
+              792.0,
+              156.92000000000002
+            ],
+            [
+              792.0,
+              212.84000000000003
+            ],
+            [
+              876.0,
+              212.84000000000003
+            ]
+          ],
+          "label": "inhibits",
+          "gid": "edge-r_inhibit"
+        },
+        {
+          "from": "e_stat3",
+          "to": "e_pd1",
+          "id": "r_pd1",
+          "type": "activates",
+          "style": "arrow",
+          "dashed": false,
+          "points": [
+            [
+              1044.0,
+              212.84000000000003
+            ],
+            [
+              1128.0,
+              212.84000000000003
+            ],
+            [
+              1128.0,
+              212.84000000000003
+            ],
+            [
+              1212.0,
+              212.84000000000003
+            ]
+          ],
+          "label": "promotes",
+          "gid": "edge-r_pd1"
+        },
+        {
+          "from": "e_stat3",
+          "to": "e_exhaust",
+          "id": "r_exhaust",
+          "type": "leads_to",
+          "style": "arrow",
+          "dashed": false,
+          "points": [
+            [
+              960.0,
+              255.76000000000002
+            ],
+            [
+              960.0,
+              350.68
+            ],
+            [
+              1696.4921875,
+              350.68
+            ],
+            [
+              1696.4921875,
+              255.76000000000002
+            ]
+          ],
+          "label": "leads to",
+          "gid": "edge-r_exhaust"
+        }
+      ]
+    },
+    "charts": [
+      {
+        "error": null,
+        "rows": 3,
+        "source": "/input/materials/expression.csv",
+        "x": "condition",
+        "series": [
+          {
+            "column": "Control",
+            "label": "Control",
+            "color": "#4c78a8"
+          },
+          {
+            "column": "Anti_IL6",
+            "label": "Anti-IL-6",
+            "color": "#f58518"
+          },
+          {
+            "column": "Anti_PD1",
+            "label": "Anti-PD-1",
+            "color": "#54a24b"
+          }
+        ],
+        "chart_type": "grouped_bar",
+        "ticks": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "values": [
+          [
+            42.1,
+            18.3,
+            9.4
+          ],
+          [
+            44.5,
+            39.6,
+            24.8
+          ],
+          [
+            41.8,
+            35.2,
+            31.0
+          ]
+        ],
+        "x_values": [
+          "Naive CD8+",
+          "Tumor-infiltrating CD8+",
+          "Exhausted CD8+"
+        ],
+        "id": "chart_pd1",
+        "panel": "B",
+        "data_sha256": "38d51f2a15a853b225f3a44d5000de7c4aeb4f915b19aed59ae6592cfcb3205e"
+      }
+    ]
+  },
+  "raster": {
+    "engine": "pillow",
+    "supersample": 2,
+    "text_rendered_as": "raster-on-png (SVG keeps editable text)"
+  },
+  "pdf_attempts": [
+    "cairosvg: ModuleNotFoundError"
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "figure_id": "figure-IL6-STAT3",
+  "case_id": "SYNTH-EXAMPLE-01",
+  "skill": "source-bound-editable-diagram/1.0.0",
+  "generated_at": "2026-12-18T23:27:03Z",
+  "canonical_sha256": "d266b721e8c1aa70df593488efecd10f026c8caa9305decdfb650d5451f73753",
+  "canonical_file": "canonical.json",
+  "input_dir": "/input",
+  "input_files": {
+    "case.json": {
+      "bytes": 692,
+      "sha256": "69e3a145330f11bf190acdc2a9a35c47220763ce1124a09f0dcf7dd642f783e1"
+    },
+    "materials/expression.csv": {
+      "bytes": 201,
+      "sha256": "38d51f2a15a853b225f3a44d5000de7c4aeb4f915b19aed59ae6592cfcb3205e"
+    },
+    "materials/mechanism.md": {
+      "bytes": 384,
+      "sha256": "f03277b0fa4558606effeeee3bbe0449568da78d6a9d4048fa22d69c38856c77"
+    },
+    "task.md": {
+      "bytes": 564,
+      "sha256": "681331bbc45f7aaf9de3b3ba20a326375f00bfc9d4bcdf7168fce96882613a55"
+    }
+  },
+  "elements": [
+    {
+      "kind": "entity",
+      "id": "e_il6",
+      "label": "IL-6",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 activates STAT3 in CD8+ T cells.",
+        "line": 4
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 4,
+        "where": "entity:e_il6"
+      }
+    },
+    {
+      "kind": "entity",
+      "id": "e_il6r",
+      "label": "IL-6R",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 binds IL-6R on the surface of CD8+ T cells.",
+        "line": 3
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 3,
+        "where": "entity:e_il6r"
+      }
+    },
+    {
+      "kind": "entity",
+      "id": "e_socs3",
+      "label": "SOCS3",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "SOCS3 inhibits STAT3 in CD8+ T cells.",
+        "line": 5
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 5,
+        "where": "entity:e_socs3"
+      }
+    },
+    {
+      "kind": "entity",
+      "id": "e_stat3",
+      "label": "STAT3",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 activates STAT3 in CD8+ T cells.",
+        "line": 4
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 4,
+        "where": "entity:e_stat3"
+      }
+    },
+    {
+      "kind": "entity",
+      "id": "e_pd1",
+      "label": "PD-1",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 promotes PD-1 expression in tumor-infiltrating T cells.",
+        "line": 6
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 6,
+        "where": "entity:e_pd1"
+      }
+    },
+    {
+      "kind": "entity",
+      "id": "e_exhaust",
+      "label": "CD8+ T-cell exhaustion",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 leads to exhaustion of CD8+ T cells.",
+        "line": 8
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 8,
+        "where": "entity:e_exhaust"
+      }
+    },
+    {
+      "kind": "relation",
+      "id": "r_bind",
+      "source_entity": "e_il6",
+      "target_entity": "e_il6r",
+      "type": "binds",
+      "label": "binds",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 binds IL-6R on the surface of CD8+ T cells.",
+        "line": 3
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 3,
+        "where": "relation:r_bind"
+      }
+    },
+    {
+      "kind": "relation",
+      "id": "r_activate",
+      "source_entity": "e_il6",
+      "target_entity": "e_stat3",
+      "type": "activates",
+      "label": "activates",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 activates STAT3 in CD8+ T cells.",
+        "line": 4
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 4,
+        "where": "relation:r_activate"
+      }
+    },
+    {
+      "kind": "relation",
+      "id": "r_inhibit",
+      "source_entity": "e_socs3",
+      "target_entity": "e_stat3",
+      "type": "inhibits",
+      "label": "inhibits",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "SOCS3 inhibits STAT3 in CD8+ T cells.",
+        "line": 5
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 5,
+        "where": "relation:r_inhibit"
+      }
+    },
+    {
+      "kind": "relation",
+      "id": "r_pd1",
+      "source_entity": "e_stat3",
+      "target_entity": "e_pd1",
+      "type": "activates",
+      "label": "promotes",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 promotes PD-1 expression in tumor-infiltrating T cells.",
+        "line": 6
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 6,
+        "where": "relation:r_pd1"
+      }
+    },
+    {
+      "kind": "relation",
+      "id": "r_exhaust",
+      "source_entity": "e_stat3",
+      "target_entity": "e_exhaust",
+      "type": "leads_to",
+      "label": "leads to",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 leads to exhaustion of CD8+ T cells.",
+        "line": 8
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 8,
+        "where": "relation:r_exhaust"
+      }
+    },
+    {
+      "kind": "group",
+      "id": "g_signaling",
+      "label": "IL-6/STAT3 signaling",
+      "members": [
+        "e_il6",
+        "e_il6r",
+        "e_socs3",
+        "e_stat3"
+      ],
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 activates STAT3 in CD8+ T cells."
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 4,
+        "where": "group:g_signaling"
+      }
+    },
+    {
+      "kind": "group",
+      "id": "g_outcome",
+      "label": "Exhaustion program",
+      "members": [
+        "e_pd1",
+        "e_exhaust"
+      ],
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 leads to exhaustion of CD8+ T cells."
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/mechanism.md",
+        "sha256": "f03277b0fa455860",
+        "line": 8,
+        "where": "group:g_outcome"
+      }
+    },
+    {
+      "kind": "chart",
+      "id": "chart_pd1",
+      "source": {
+        "file": "materials/expression.csv",
+        "quote": "Naive CD8+,42.1,3.2,44.5,2.9,41.8,3.5"
+      },
+      "verification": {
+        "status": "verified",
+        "detail": "quote found",
+        "resolved": "/input/materials/expression.csv",
+        "sha256": "38d51f2a15a853b2",
+        "line": 2,
+        "where": "chart:chart_pd1"
+      }
+    }
+  ],
+  "charts": [
+    {
+      "id": "chart_pd1",
+      "chart_type": "grouped_bar",
+      "data_file": "materials/expression.csv",
+      "resolved": "/input/materials/expression.csv",
+      "data_sha256": "38d51f2a15a853b225f3a44d5000de7c4aeb4f915b19aed59ae6592cfcb3205e",
+      "rows": 3,
+      "x": "condition",
+      "series": [
+        {
+          "column": "Control",
+          "label": "Control",
+          "color": "#4c78a8",
+          "error_column": "Control_sd"
+        },
+        {
+          "column": "Anti_IL6",
+          "label": "Anti-IL-6",
+          "color": "#f58518",
+          "error_column": "Anti_IL6_sd"
+        },
+        {
+          "column": "Anti_PD1",
+          "label": "Anti-PD-1",
+          "color": "#54a24b",
+          "error_column": "Anti_PD1_sd"
+        }
+      ],
+      "error_columns": {},
+      "values": [
+        [
+          42.1,
+          18.3,
+          9.4
+        ],
+        [
+          44.5,
+          39.6,
+          24.8
+        ],
+        [
+          41.8,
+          35.2,
+          31.0
+        ]
+      ],
+      "source": {
+        "file": "materials/expression.csv",
+        "quote": "Naive CD8+,42.1,3.2,44.5,2.9,41.8,3.5"
+      },
+      "error": null
+    }
+  ],
+  "legend_mapping": [
+    {
+      "chart": "chart_pd1",
+      "label": "Control",
+      "column": "Control",
+      "color": "#4c78a8"
+    },
+    {
+      "chart": "chart_pd1",
+      "label": "Anti-IL-6",
+      "column": "Anti_IL6",
+      "color": "#f58518"
+    },
+    {
+      "chart": "chart_pd1",
+      "label": "Anti-PD-1",
+      "column": "Anti_PD1",
+      "color": "#54a24b"
+    },
+    {
+      "kind": "relation",
+      "label": "Binding",
+      "type": "binds",
+      "style": null,
+      "color": null
+    },
+    {
+      "kind": "relation",
+      "label": "Activation",
+      "type": "activates",
+      "style": null,
+      "color": null
+    },
+    {
+      "kind": "relation",
+      "label": "Inhibition",
+      "type": "inhibits",
+      "style": null,
+      "color": null
+    },
+    {
+      "kind": "relation",
+      "label": "Leads to",
+      "type": "leads_to",
+      "style": null,
+      "color": null
+    }
+  ],
+  "verification_summary": {
+    "entities": 6,
+    "relations": 5,
+    "groups": 2,
+    "charts": 1,
+    "legend": 4,
+    "verified_sources": 14,
+    "note_only_sources": 0,
+    "unverified_sources": 0
+  },
+  "uncertainty": [
+    "Synthetic example for local self-check; not an evaluation case.",
+    "Error bars show the SD values supplied in materials/expression.csv; no inferential statistics are claimed."
+  ],
+  "unresolved": []
+}

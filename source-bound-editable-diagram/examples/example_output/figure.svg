@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2000" height="1083" viewBox="0 0 2000 1083" font-family="Arial, &#x27;Helvetica Neue&#x27;, Helvetica, &#x27;DejaVu Sans&#x27;, &#x27;Noto Sans CJK SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif">
+<title>IL-6/STAT3 signaling drives PD-1 expression and CD8+ T-cell exhaustion</title>
+<metadata>{&quot;figure_id&quot;: &quot;figure-IL6-STAT3&quot;, &quot;orientation&quot;: &quot;landscape&quot;, &quot;palette&quot;: [&quot;#1f77b4&quot;, &quot;#d62728&quot;, &quot;#2ca02c&quot;, &quot;#ff7f0e&quot;, &quot;#9467bd&quot;, &quot;#8c564b&quot;, &quot;#e377c2&quot;, &quot;#7f7f7f&quot;, &quot;#bcbd22&quot;, &quot;#17becf&quot;], &quot;skill&quot;: &quot;source-bound-editable-diagram/1.0.0&quot;, &quot;canonical_sha256&quot;: &quot;d266b721e8c1aa70df593488efecd10f026c8caa9305decdfb650d5451f73753&quot;, &quot;editable&quot;: true}</metadata>
+<rect x="0" y="0" width="2000" height="1083" fill="#ffffff"/>
+<g id="layer-background" data-layer="background" insensitive="false">
+<rect x="0" y="0" width="2000" height="1083" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+</g>
+<g id="layer-title" data-layer="title" insensitive="false">
+<text x="1000" y="66" font-size="34" fill="#1a1a1a" text-anchor="middle" style="font-weight:bold" data-role="figure-title">IL-6/STAT3 signaling drives PD-1 expression and CD8+ T-cell exhaustion</text>
+<text x="72" y="122" font-size="30" fill="#1a1a1a" text-anchor="start" style="font-weight:bold" data-role="panel-letter">A</text>
+</g>
+<g id="layer-relations" data-layer="relations" insensitive="false">
+<g id="edge-r_bind" class="element" data-gid="edge-r_bind">
+<polyline points="364,212.84 448,212.84 448,268.76 523,268.76" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="532,268.76 517,275.96 517,261.56" fill="#6a3d9a" stroke="none" stroke-width="1"/>
+</g>
+<g id="edge-r_activate" class="element" data-gid="edge-r_activate">
+<polyline points="254,255.76 254,337.68 960,337.68 960,264.76" fill="none" stroke="#1f7a3d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="960,255.76 967.2,270.76 952.8,270.76" fill="#1f7a3d" stroke="none" stroke-width="1"/>
+</g>
+<g id="edge-r_inhibit" class="element" data-gid="edge-r_inhibit">
+<polyline points="702,156.92 792,156.92 792,212.84 867,212.84" fill="none" stroke="#c0392b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9,6"/>
+<polyline points="873,227.84 873,197.84" fill="none" stroke="#c0392b" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="edge-r_pd1" class="element" data-gid="edge-r_pd1">
+<polyline points="1044,212.84 1128,212.84 1128,212.84 1203,212.84" fill="none" stroke="#1f7a3d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1212,212.84 1197,220.04 1197,205.64" fill="#1f7a3d" stroke="none" stroke-width="1"/>
+</g>
+<g id="edge-r_exhaust" class="element" data-gid="edge-r_exhaust">
+<polyline points="960,255.76 960,350.68 1696.49,350.68 1696.49,264.76" fill="none" stroke="#333333" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1696.49,255.76 1703.69,270.76 1689.29,270.76" fill="#333333" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g id="layer-nodes" data-layer="nodes" insensitive="false">
+<g id="node-e_il6" class="element" data-gid="node-e_il6">
+<rect x="144" y="169.92" width="220" height="85.84" rx="14" fill="#e4eff6" stroke="#1f77b4" stroke-width="2"/>
+</g>
+<g id="node-e_il6r" class="element" data-gid="node-e_il6r">
+<rect x="532" y="225.84" width="176" height="85.84" rx="14" fill="#e4eff6" stroke="#1f77b4" stroke-width="2"/>
+</g>
+<g id="node-e_socs3" class="element" data-gid="node-e_socs3">
+<rect x="538" y="114" width="164" height="85.84" rx="14" fill="#e4eff6" stroke="#1f77b4" stroke-width="2"/>
+</g>
+<g id="node-e_stat3" class="element" data-gid="node-e_stat3">
+<rect x="876" y="169.92" width="168" height="85.84" rx="14" fill="#e4eff6" stroke="#1f77b4" stroke-width="2"/>
+</g>
+<g id="node-e_pd1" class="element" data-gid="node-e_pd1">
+<rect x="1212" y="169.92" width="165" height="85.84" rx="14" fill="#fae5e5" stroke="#d62728" stroke-width="2"/>
+</g>
+<g id="node-e_exhaust" class="element" data-gid="node-e_exhaust">
+<rect x="1545" y="169.92" width="302.98" height="85.84" rx="14" fill="#fae5e5" stroke="#d62728" stroke-width="2"/>
+</g>
+</g>
+<g id="layer-node-labels" data-layer="node-labels" insensitive="false">
+<g id="node-e_il6" class="element" data-gid="node-e_il6">
+<text x="254" y="204.56" font-size="24" fill="#1a1a1a" text-anchor="middle" style="font-weight:bold" data-role="entity-label:e_il6">IL-6</text>
+<text x="254" y="234.4" font-size="16" fill="#4a4a4a" text-anchor="middle" style="font-style:italic" data-role="entity-sublabel:e_il6">pro-inflammatory cytokine</text>
+</g>
+<g id="node-e_il6r" class="element" data-gid="node-e_il6r">
+<text x="620" y="260.48" font-size="24" fill="#1a1a1a" text-anchor="middle" style="font-weight:bold" data-role="entity-label:e_il6r">IL-6R</text>
+<text x="620" y="290.32" font-size="16" fill="#4a4a4a" text-anchor="middle" style="font-style:italic" data-role="entity-sublabel:e_il6r">membrane receptor</text>
+</g>
+<g id="node-e_socs3" class="element" data-gid="node-e_socs3">
+<text x="620" y="148.64" font-size="24" fill="#1a1a1a" text-anchor="middle" style="font-weight:bold" data-role="entity-label:e_socs3">SOCS3</text>
+<text x="620" y="178.48" font-size="16" fill="#4a4a4a" text-anchor="middle" style="font-style:italic" data-role="entity-sublabel:e_socs3">feedback inhibitor</text>
+</g>
+<g id="node-e_stat3" class="element" data-gid="node-e_stat3">
+<text x="960" y="204.56" font-size="24" fill="#1a1a1a" text-anchor="middle" style="font-weight:bold" data-role="entity-label:e_stat3">STAT3</text>
+<text x="960" y="234.4" font-size="16" fill="#4a4a4a" text-anchor="middle" style="font-style:italic" data-role="entity-sublabel:e_stat3">transcription factor</text>
+</g>
+<g id="node-e_pd1" class="element" data-gid="node-e_pd1">
+<text x="1294.5" y="204.56" font-size="24" fill="#1a1a1a" text-anchor="middle" style="font-weight:bold" data-role="entity-label:e_pd1">PD-1</text>
+<text x="1294.5" y="234.4" font-size="16" fill="#4a4a4a" text-anchor="middle" style="font-style:italic" data-role="entity-sublabel:e_pd1">inhibitory receptor</text>
+</g>
+<g id="node-e_exhaust" class="element" data-gid="node-e_exhaust">
+<text x="1696.49" y="204.56" font-size="24" fill="#1a1a1a" text-anchor="middle" style="font-weight:bold" data-role="entity-label:e_exhaust">CD8+ T-cell exhaustion</text>
+<text x="1696.49" y="234.4" font-size="16" fill="#4a4a4a" text-anchor="middle" style="font-style:italic" data-role="entity-sublabel:e_exhaust">dysfunctional state</text>
+</g>
+</g>
+<g id="layer-relation-labels" data-layer="relation-labels" insensitive="false">
+<g id="edge-r_bind" class="element" data-gid="edge-r_bind">
+<rect x="381.5" y="188.84" width="49" height="22" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="406" y="205.84" font-size="16" fill="#6a3d9a" text-anchor="middle" style="font-weight:bold" data-role="edge-label:r_bind">binds</text>
+</g>
+<g id="edge-r_activate" class="element" data-gid="edge-r_activate">
+<rect x="570.5" y="313.68" width="73" height="22" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="607" y="330.68" font-size="16" fill="#1f7a3d" text-anchor="middle" style="font-weight:bold" data-role="edge-label:r_activate">activates</text>
+</g>
+<g id="edge-r_inhibit" class="element" data-gid="edge-r_inhibit">
+<rect x="716.5" y="132.92" width="61" height="22" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="747" y="149.92" font-size="16" fill="#c0392b" text-anchor="middle" style="font-weight:bold" data-role="edge-label:r_inhibit">inhibits</text>
+</g>
+<g id="edge-r_pd1" class="element" data-gid="edge-r_pd1">
+<rect x="1048" y="188.84" width="76" height="22" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="1086" y="205.84" font-size="16" fill="#1f7a3d" text-anchor="middle" style="font-weight:bold" data-role="edge-label:r_pd1">promotes</text>
+</g>
+<g id="edge-r_exhaust" class="element" data-gid="edge-r_exhaust">
+<rect x="1295.25" y="326.68" width="66" height="22" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="1328.25" y="343.68" font-size="16" fill="#333333" text-anchor="middle" style="font-weight:bold" data-role="edge-label:r_exhaust">leads to</text>
+</g>
+</g>
+<g id="layer-legend" data-layer="legend" insensitive="false">
+<polyline points="82,382.68 112,382.68" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="118,382.68 108,387.48 108,377.88" fill="#6a3d9a" stroke="none" stroke-width="1"/>
+<text x="128" y="386.68" font-size="17" fill="#1a1a1a" text-anchor="start" data-role="legend-label">Binding</text>
+<polyline points="219,382.68 249,382.68" fill="none" stroke="#1f7a3d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="255,382.68 245,387.48 245,377.88" fill="#1f7a3d" stroke="none" stroke-width="1"/>
+<text x="265" y="386.68" font-size="17" fill="#1a1a1a" text-anchor="start" data-role="legend-label">Activation</text>
+<polyline points="375,382.68 411,382.68" fill="none" stroke="#c0392b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8,5"/>
+<polyline points="411,375.68 411,389.68" fill="none" stroke="#c0392b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="421" y="386.68" font-size="17" fill="#1a1a1a" text-anchor="start" data-role="legend-label">Inhibition</text>
+<polyline points="524,382.68 554,382.68" fill="none" stroke="#333333" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="560,382.68 550,387.48 550,377.88" fill="#333333" stroke="none" stroke-width="1"/>
+<text x="570" y="386.68" font-size="17" fill="#1a1a1a" text-anchor="start" data-role="legend-label">Leads to</text>
+</g>
+<g id="layer-charts" data-layer="charts" insensitive="false">
+<rect x="134" y="472.68" width="15" height="15" rx="3" fill="#4c78a8" stroke="none" stroke-width="1.5"/>
+<rect x="229" y="472.68" width="15" height="15" rx="3" fill="#f58518" stroke="none" stroke-width="1.5"/>
+<rect x="332" y="472.68" width="15" height="15" rx="3" fill="#54a24b" stroke="none" stroke-width="1.5"/>
+<polyline points="134,838.68 1922,838.68" fill="none" stroke="#e6e6e6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,785.35 1922,785.35" fill="none" stroke="#e6e6e6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,732.01 1922,732.01" fill="none" stroke="#e6e6e6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,678.68 1922,678.68" fill="none" stroke="#e6e6e6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,625.35 1922,625.35" fill="none" stroke="#e6e6e6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,572.01 1922,572.01" fill="none" stroke="#e6e6e6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,518.68 1922,518.68" fill="none" stroke="#e6e6e6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,518.68 134,838.68" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,838.68 1922,838.68" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="349" y="614.15" width="54" height="224.53" rx="2" fill="#4c78a8" stroke="#4c78a8" stroke-width="1"/>
+<polyline points="376,597.08 376,631.21" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="368,597.08 384,597.08" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="368,631.21 384,631.21" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="405" y="601.35" width="54" height="237.33" rx="2" fill="#f58518" stroke="#f58518" stroke-width="1"/>
+<polyline points="432,585.88 432,616.81" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="424,585.88 440,585.88" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="424,616.81 440,616.81" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="461" y="615.75" width="54" height="222.93" rx="2" fill="#54a24b" stroke="#54a24b" stroke-width="1"/>
+<polyline points="488,597.08 488,634.41" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="480,597.08 496,597.08" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="480,634.41 496,634.41" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="945" y="741.08" width="54" height="97.6" rx="2" fill="#4c78a8" stroke="#4c78a8" stroke-width="1"/>
+<polyline points="972,729.88 972,752.28" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964,729.88 980,729.88" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="964,752.28 980,752.28" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1001" y="627.48" width="54" height="211.2" rx="2" fill="#f58518" stroke="#f58518" stroke-width="1"/>
+<polyline points="1028,607.21 1028,647.75" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1020,607.21 1036,607.21" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1020,647.75 1036,647.75" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1057" y="650.95" width="54" height="187.73" rx="2" fill="#54a24b" stroke="#54a24b" stroke-width="1"/>
+<polyline points="1084,629.08 1084,672.81" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1076,629.08 1092,629.08" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1076,672.81 1092,672.81" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1541" y="788.55" width="54" height="50.13" rx="2" fill="#4c78a8" stroke="#4c78a8" stroke-width="1"/>
+<polyline points="1568,780.55 1568,796.55" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1560,780.55 1576,780.55" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1560,796.55 1576,796.55" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1597" y="706.41" width="54" height="132.27" rx="2" fill="#f58518" stroke="#f58518" stroke-width="1"/>
+<polyline points="1624,692.01 1624,720.81" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1616,692.01 1632,692.01" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1616,720.81 1632,720.81" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1653" y="673.35" width="54" height="165.33" rx="2" fill="#54a24b" stroke="#54a24b" stroke-width="1"/>
+<polyline points="1680,655.75 1680,690.95" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1672,655.75 1688,655.75" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1672,690.95 1688,690.95" fill="none" stroke="#333333" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="layer-chart-labels" data-layer="chart-labels" insensitive="false">
+<text x="78" y="454.68" font-size="23" fill="#1a1a1a" text-anchor="start" style="font-weight:bold" data-role="chart-title:chart_pd1">B  PD-1+ fraction by CD8+ T-cell state</text>
+<text x="155" y="485.68" font-size="15" fill="#1a1a1a" text-anchor="start" data-role="chart-legend:Control">Control</text>
+<text x="250" y="485.68" font-size="15" fill="#1a1a1a" text-anchor="start" data-role="chart-legend:Anti-IL-6">Anti-IL-6</text>
+<text x="353" y="485.68" font-size="15" fill="#1a1a1a" text-anchor="start" data-role="chart-legend:Anti-PD-1">Anti-PD-1</text>
+<text x="134" y="506.68" font-size="17" fill="#1a1a1a" text-anchor="start" style="font-weight:bold">PD-1+ cells (%)</text>
+<text x="124" y="843.68" font-size="15" fill="#4a4a4a" text-anchor="end" data-role="y-tick">0</text>
+<text x="124" y="790.35" font-size="15" fill="#4a4a4a" text-anchor="end" data-role="y-tick">10</text>
+<text x="124" y="737.01" font-size="15" fill="#4a4a4a" text-anchor="end" data-role="y-tick">20</text>
+<text x="124" y="683.68" font-size="15" fill="#4a4a4a" text-anchor="end" data-role="y-tick">30</text>
+<text x="124" y="630.35" font-size="15" fill="#4a4a4a" text-anchor="end" data-role="y-tick">40</text>
+<text x="124" y="577.01" font-size="15" fill="#4a4a4a" text-anchor="end" data-role="y-tick">50</text>
+<text x="124" y="523.68" font-size="15" fill="#4a4a4a" text-anchor="end" data-role="y-tick">60</text>
+<text x="376" y="590.08" font-size="13" fill="#4a4a4a" text-anchor="middle" data-role="value-label">42.1</text>
+<text x="432" y="578.88" font-size="13" fill="#4a4a4a" text-anchor="middle" data-role="value-label">44.5</text>
+<text x="488" y="590.08" font-size="13" fill="#4a4a4a" text-anchor="middle" data-role="value-label">41.8</text>
+<text x="972" y="722.88" font-size="13" fill="#4a4a4a" text-anchor="middle" data-role="value-label">18.3</text>
+<text x="1028" y="600.21" font-size="13" fill="#4a4a4a" text-anchor="middle" data-role="value-label">39.6</text>
+<text x="1084" y="622.08" font-size="13" fill="#4a4a4a" text-anchor="middle" data-role="value-label">35.2</text>
+<text x="1568" y="773.55" font-size="13" fill="#4a4a4a" text-anchor="middle" data-role="value-label">9.4</text>
+<text x="1624" y="685.01" font-size="13" fill="#4a4a4a" text-anchor="middle" data-role="value-label">24.8</text>
+<text x="1680" y="648.75" font-size="13" fill="#4a4a4a" text-anchor="middle" data-role="value-label">31</text>
+<text x="432" y="860.68" font-size="15" fill="#1a1a1a" text-anchor="middle" data-role="x-tick">Naive CD8+</text>
+<text x="1028" y="860.68" font-size="15" fill="#1a1a1a" text-anchor="middle" data-role="x-tick">Tumor-infiltrating CD8+</text>
+<text x="1624" y="860.68" font-size="15" fill="#1a1a1a" text-anchor="middle" data-role="x-tick">Exhausted CD8+</text>
+<text x="1028" y="906.68" font-size="17" fill="#1a1a1a" text-anchor="middle" style="font-weight:bold">CD8+ T-cell state</text>
+</g>
+<g id="layer-source-notes" data-layer="source-notes" insensitive="false">
+<text x="78" y="936.68" font-size="13" fill="#4a4a4a" text-anchor="start" data-role="data-source">Data: materials/expression.csv (n = 3 rows; x = condition; series = Control, Anti_IL6, Anti_PD1) — &quot;Naive CD8+,42.1,3.2,44.5,2.9,41.8,3.5&quot;</text>
+</g>
+<g id="layer-notes" data-layer="notes" insensitive="false">
+<text x="72" y="986.68" font-size="14" fill="#4a4a4a" text-anchor="start" data-role="note">Sources: materials/mechanism.md; data: materials/expression.csv (synthetic example).</text>
+<text x="72" y="1006.68" font-size="14" fill="#4a4a4a" text-anchor="start" data-role="note">Synthetic example for local self-check; not an evaluation case.</text>
+<text x="72" y="1026.68" font-size="14" fill="#4a4a4a" text-anchor="start" data-role="note">Error bars show the SD values supplied in materials/expression.csv; no inferential statistics are claimed.</text>
+</g>
+</svg>

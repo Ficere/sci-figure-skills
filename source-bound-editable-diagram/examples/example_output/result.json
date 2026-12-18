@@ -1,0 +1,263 @@
+{
+  "case_id": "SYNTH-EXAMPLE-01",
+  "status": "completed",
+  "editable_source": "figure.svg",
+  "exports": "figure.svg; figure.png; figure.pdf",
+  "legend": "provenance.json#legend_mapping",
+  "provenance": "provenance.json",
+  "change_log": "changes.md",
+  "figure_id": "figure-IL6-STAT3",
+  "title": "IL-6/STAT3 signaling drives PD-1 expression and CD8+ T-cell exhaustion",
+  "deliverables": {
+    "svg": "figure.svg",
+    "png": "figure.png",
+    "pdf": "figure.pdf",
+    "changes": "changes.md",
+    "provenance": "provenance.json",
+    "export_report": "export_report.json",
+    "layout_report": "layout_report.json"
+  },
+  "absolute_paths": {
+    "svg": "/app/output/figure.svg",
+    "png": "/app/output/figure.png",
+    "pdf": "/app/output/figure.pdf",
+    "changes": "/app/output/changes.md",
+    "provenance": "/app/output/provenance.json",
+    "export_report": "/app/output/export_report.json",
+    "layout_report": "/app/output/layout_report.json"
+  },
+  "figures": [
+    {
+      "panel": "A",
+      "kind": "schematic",
+      "entities": 6,
+      "relations": 5
+    },
+    {
+      "panel": "B",
+      "kind": "chart",
+      "id": "chart_pd1",
+      "rows": 3
+    }
+  ],
+  "checks": {
+    "canonical_valid": true,
+    "svg_editable": true,
+    "svg_text_elements": 52,
+    "svg_embedded_images": 0,
+    "png_nonwhite_fraction": 0.1192,
+    "png_size": [
+      2000,
+      1083
+    ],
+    "pdf_vector": false,
+    "pdf_method": "pillow-raster-pdf",
+    "gate": "PASS"
+  },
+  "legend_mapping": [
+    {
+      "chart": "chart_pd1",
+      "label": "Control",
+      "column": "Control",
+      "color": "#4c78a8"
+    },
+    {
+      "chart": "chart_pd1",
+      "label": "Anti-IL-6",
+      "column": "Anti_IL6",
+      "color": "#f58518"
+    },
+    {
+      "chart": "chart_pd1",
+      "label": "Anti-PD-1",
+      "column": "Anti_PD1",
+      "color": "#54a24b"
+    },
+    {
+      "kind": "relation",
+      "label": "Binding",
+      "type": "binds",
+      "style": null,
+      "color": null
+    },
+    {
+      "kind": "relation",
+      "label": "Activation",
+      "type": "activates",
+      "style": null,
+      "color": null
+    },
+    {
+      "kind": "relation",
+      "label": "Inhibition",
+      "type": "inhibits",
+      "style": null,
+      "color": null
+    },
+    {
+      "kind": "relation",
+      "label": "Leads to",
+      "type": "leads_to",
+      "style": null,
+      "color": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "e_il6",
+      "kind": "entity",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 activates STAT3 in CD8+ T cells.",
+        "line": 4
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "e_il6r",
+      "kind": "entity",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 binds IL-6R on the surface of CD8+ T cells.",
+        "line": 3
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "e_socs3",
+      "kind": "entity",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "SOCS3 inhibits STAT3 in CD8+ T cells.",
+        "line": 5
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "e_stat3",
+      "kind": "entity",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 activates STAT3 in CD8+ T cells.",
+        "line": 4
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "e_pd1",
+      "kind": "entity",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 promotes PD-1 expression in tumor-infiltrating T cells.",
+        "line": 6
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "e_exhaust",
+      "kind": "entity",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 leads to exhaustion of CD8+ T cells.",
+        "line": 8
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "r_bind",
+      "kind": "relation",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 binds IL-6R on the surface of CD8+ T cells.",
+        "line": 3
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "r_activate",
+      "kind": "relation",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 activates STAT3 in CD8+ T cells.",
+        "line": 4
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "r_inhibit",
+      "kind": "relation",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "SOCS3 inhibits STAT3 in CD8+ T cells.",
+        "line": 5
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "r_pd1",
+      "kind": "relation",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 promotes PD-1 expression in tumor-infiltrating T cells.",
+        "line": 6
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "r_exhaust",
+      "kind": "relation",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 leads to exhaustion of CD8+ T cells.",
+        "line": 8
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "g_signaling",
+      "kind": "group",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "IL-6 activates STAT3 in CD8+ T cells."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "g_outcome",
+      "kind": "group",
+      "source": {
+        "file": "materials/mechanism.md",
+        "quote": "STAT3 leads to exhaustion of CD8+ T cells."
+      },
+      "verification": "verified"
+    },
+    {
+      "id": "chart_pd1",
+      "kind": "chart",
+      "source": {
+        "file": "materials/expression.csv",
+        "quote": "Naive CD8+,42.1,3.2,44.5,2.9,41.8,3.5"
+      },
+      "verification": "verified"
+    }
+  ],
+  "uncertainty": [
+    "Synthetic example for local self-check; not an evaluation case.",
+    "Error bars show the SD values supplied in materials/expression.csv; no inferential statistics are claimed."
+  ],
+  "change_records": [
+    {
+      "file": "changes.md",
+      "summary": "Generated from canonical provenance; lists every entity/relation source and export checks."
+    }
+  ],
+  "notes": [
+    "Synthetic example for local self-check; not an evaluation case.",
+    "Error bars show the SD values supplied in materials/expression.csv; no inferential statistics are claimed."
+  ],
+  "warnings": [
+    "[render] PDF exported via Pillow raster fallback (no vector SVG->PDF converter found); text is not selectable in this PDF. Editable SVG is delivered alongside."
+  ],
+  "errors": [],
+  "generated_at": "2026-12-18T23:27:03Z"
+}

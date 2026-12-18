@@ -1,0 +1,91 @@
+{
+  "figure_id": "figure-IL6-STAT3",
+  "canvas": [
+    2000,
+    1083
+  ],
+  "orientation": "landscape",
+  "fonts": {
+    "regular": "/Library/Fonts/Arial Unicode.ttf",
+    "bold": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "italic": "/System/Library/Fonts/Supplemental/Arial Italic.ttf",
+    "cjk": "/Library/Fonts/Arial Unicode.ttf",
+    "has_pillow": true
+  },
+  "raster": {
+    "engine": "pillow",
+    "supersample": 2,
+    "text_rendered_as": "raster-on-png (SVG keeps editable text)"
+  },
+  "pdf": {
+    "method": "pillow-raster-pdf",
+    "vector": false,
+    "pages": 1
+  },
+  "checks": {
+    "svg": {
+      "path": "figure.svg",
+      "bytes": 20451,
+      "text_elements": 52,
+      "layers": [
+        "background",
+        "chart-labels",
+        "charts",
+        "legend",
+        "node-labels",
+        "nodes",
+        "notes",
+        "relation-labels",
+        "relations",
+        "source-notes",
+        "title"
+      ],
+      "embedded_images": 0,
+      "entity_labels": 6,
+      "edge_labels": 5
+    },
+    "png": {
+      "path": "figure.png",
+      "bytes": 206098,
+      "signature_ok": true,
+      "size": [
+        2000,
+        1083
+      ],
+      "mode": "RGB",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "nonwhite_fraction": 0.1192,
+      "dark_fraction": 0.0276
+    },
+    "pdf": {
+      "path": "figure.pdf",
+      "bytes": 136278,
+      "header_ok": true,
+      "pages": 1,
+      "has_eof": true
+    }
+  },
+  "svg_editable": true,
+  "validation": {
+    "ok": true,
+    "summary": "0 errors, 0 warnings",
+    "counts": {
+      "entities": 6,
+      "relations": 5,
+      "groups": 2,
+      "charts": 1,
+      "legend": 4,
+      "verified_sources": 14,
+      "note_only_sources": 0,
+      "unverified_sources": 0
+    }
+  },
+  "warnings": [
+    "[render] PDF exported via Pillow raster fallback (no vector SVG->PDF converter found); text is not selectable in this PDF. Editable SVG is delivered alongside."
+  ],
+  "errors": [],
+  "gate": "PASS"
+}

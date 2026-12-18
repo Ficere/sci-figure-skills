@@ -1,0 +1,16 @@
+{
+  "case_id": "SYNTH-EXAMPLE-01",
+  "task_instruction": "Build an editable relationship schematic of the IL-6/STAT3 axis in CD8+ T cells and a bar chart of PD-1+ fractions from the supplied CSV. Deliver editable SVG, PNG/PDF exports, legend-data mapping and element-level provenance.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "editable_source": "可编辑的分层示意图源文件（SVG）",
+    "exports": "PNG 与 PDF 导出件",
+    "legend": "图例与数据映射",
+    "provenance": "每个元素到来源引文的映射",
+    "change_log": "修改与未确认项"
+  },
+  "source": {
+    "title": "Synthetic example (not an evaluation case)",
+    "doi": null
+  }
+}

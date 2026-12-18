@@ -1,0 +1,2 @@
+https://github.com/Ficere/sci-figure-skills/tree/main/source-bound-editable-diagram
+SKILL.md

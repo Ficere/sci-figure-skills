@@ -1,0 +1,15 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "completed | incomplete",
+  "figure_id": "figureXX",
+  "deliverables": {
+    "svg": "figure.svg", "png": "figure.png", "pdf": "figure.pdf",
+    "changes": "changes.md", "provenance": "provenance.json",
+    "export_report": "export_report.json", "layout_report": "layout_report.json"
+  },
+  "checks": {"gate": "PASS", "svg_editable": true, "pdf_vector": false},
+  "legend_mapping": [],
+  "sources": [],
+  "uncertainty": [],
+  "notes": []
+}

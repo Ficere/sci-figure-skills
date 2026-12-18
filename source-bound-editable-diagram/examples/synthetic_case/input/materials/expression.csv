@@ -1,0 +1,4 @@
+condition,Control,Control_sd,Anti_IL6,Anti_IL6_sd,Anti_PD1,Anti_PD1_sd
+Naive CD8+,42.1,3.2,44.5,2.9,41.8,3.5
+Tumor-infiltrating CD8+,18.3,2.1,39.6,3.8,35.2,4.1
+Exhausted CD8+,9.4,1.5,24.8,2.7,31.0,3.3

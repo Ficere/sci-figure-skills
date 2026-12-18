@@ -1,0 +1,65 @@
+{
+  "_comment": "Copy to /app/work/canonical.json, delete _comment keys, replace values with real source-bound content. Every entity/relation needs source {file, quote} or {note}.",
+  "schema_version": "1.0",
+  "figure_id": "figureXX",
+  "title": "",
+  "subfigure": "A",
+  "layout": {
+    "orientation": "landscape",
+    "width": 1800,
+    "direction": "LR",
+    "show_relation_labels": true,
+    "palette": ["#1f77b4", "#d62728", "#2ca02c", "#ff7f0e", "#9467bd"],
+    "footer": ""
+  },
+  "entities": [
+    {
+      "id": "e_example",
+      "label": "Entity name exactly as in the source",
+      "sublabel": "role / type (optional)",
+      "kind": "protein",
+      "compartment": "extracellular",
+      "layer": 0,
+      "order": 0,
+      "group": "g1",
+      "shape": "box",
+      "source": {"file": "materials/source.md", "quote": "exact sentence from the source file"}
+    }
+  ],
+  "relations": [
+    {
+      "id": "r_example",
+      "from": "e_example",
+      "to": "e_example2",
+      "type": "activates",
+      "label": "activates",
+      "source": {"file": "materials/source.md", "quote": "exact sentence from the source file"}
+    }
+  ],
+  "groups": [
+    {"id": "g1", "label": "Group label", "members": ["e_example"], "color": "#1f77b4",
+     "source": {"file": "materials/source.md", "quote": "exact sentence from the source file"}}
+  ],
+  "legend": [
+    {"label": "Activation", "type": "activates"}
+  ],
+  "charts": [
+    {
+      "id": "chart_a",
+      "panel": "B",
+      "chart_type": "grouped_bar",
+      "title": "",
+      "x": "condition",
+      "x_label": "",
+      "y_label": "",
+      "y_unit": "",
+      "data_file": "materials/data.csv",
+      "series": [
+        {"column": "Control", "label": "Control", "color": "#4c78a8", "error_column": "Control_sd"}
+      ],
+      "show_values": true,
+      "source": {"file": "materials/data.csv", "quote": "header line or first data row"}
+    }
+  ],
+  "notes": []
+}
