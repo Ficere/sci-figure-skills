@@ -70,7 +70,7 @@ XRD_SKILL_SCRIPTS=outputs/scripts python3 outputs/scripts/selfcheck.py --work wo
 
 | 合成案例 | 覆盖点 | 实测结果 |
 |---|---|---|
-| ① 注入错误（2 面板 × 2 样品；3 样品 A/B/C，5 类错误） | 图例名称错/图例颜色错（3 处）、峰位数值错（2 处）、hkl 错（2 处）、PDF 卡号错 + 有效卡号互换（3 处） | `status:completed`；**11 项修复**：`peak_label 2 + hkl_label 2 + card_number 3 + sample_name 1 + legend_color 3`；修复后 SVG 文本含 `25.3° (101)`、`36.1° (101)`、`33.9° (101)`、`PDF#78-1234`、`PDF#80-2222`、`PDF#71-5555`；两面板图例恢复为 `[(Sample A,#1f77b4),(Sample B,#d62728)]` / `[(Sample B,#d62728),(Sample C,#2ca02c)]`；**4 条曲线 `d` 完全一致**；PNG 由 `tools/svg2png.py` 重新导出（29,714 bytes）；`unresolved:0`；`audit` 检查 12 个峰位标签、4 个卡号、4 条曲线 |
+| ① 注入错误（2 面板 × 2 样品；3 样品 A/B/C，5 类错误） | 图例名称错/图例颜色错（3 处）、峰位数值错（2 处）、hkl 错（2 处）、PDF 卡号错 + 有效卡号互换（3 处） | `status:completed`；**11 项修复**：`peak_label 2 + hkl_label 2 + card_number 3 + sample_name 1 + legend_color 3`；修复后 SVG 文本含 `25.3° (101)`、`36.1° (101)`、`33.9° (101)`、`PDF#78-1234`、`PDF#80-2222`、`PDF#71-5555`；两面板图例恢复为 `[(Sample A,#1f77b4),(Sample B,#d62728)]` / `[(Sample B,#d62728),(Sample C,#2ca02c)]`；**4 条曲线 `d` 完全一致**；PNG 由 `tools/svg2png.py` 重新导出（29,902 bytes）；`unresolved:0`；`audit` 检查 12 个峰位标签、4 个卡号、4 条曲线 |
 | ② 干净模板 | 不应误报/误改 | **0 issues、0 unresolved**；文本列表与曲线 `d` 与原图一致；`audit` 检查 12 个峰位标签、4 个卡号、4 条曲线均判正确；`legend_swatches_checked:0`（没有需要改的 swatch） |
 | ③ 另一错误组合 | 仅图例颜色错 + 面板 b 两张有效卡号互换 + 峰位数值错 | `status:completed`；**4 项修复**：`legend_color 1 + peak_label 1 + card_number 2`；峰位 `20.0° (110)`→`27.4° (110)`；两张卡号互换被纠正；swatch 恢复 `[#1f77b4,#d62728]` |
 | ④ 失败路径（缺 data.json） | 任何输入都要有 result.json | `status:"failed"` + `FileNotFoundError: data.json not found under ...`；`result.json`、`issues.json` 仍写出 |
