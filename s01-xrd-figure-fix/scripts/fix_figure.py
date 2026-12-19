@@ -213,13 +213,14 @@ def detect_curves(shapes, W, H):
         w = s["bbox"][2] - s["bbox"][0]
         h = s["bbox"][3] - s["bbox"][1]
         if s["n_points"] >= 8 and w > 0.10 * W and (s["color"] or s["stroke"]):
-            if h >= 0.015 * H:
+            if h >= 0.025 * H:
                 cand.append(s)
     if not cand:
         for s in shapes:
             if s["tag"] in ("path", "polyline") and s["n_points"] >= 4:
                 w = s["bbox"][2] - s["bbox"][0]
-                if w > 0.10 * W and (s["color"] or s["stroke"]):
+                h = s["bbox"][3] - s["bbox"][1]
+                if w > 0.10 * W and h >= 0.012 * H and (s["color"] or s["stroke"]):
                     cand.append(s)
     # 排除同色/同形状的大外框（4 点矩形）
     out = []
@@ -625,6 +626,11 @@ class Fixer:
                         # hkl-only
                         mh = hkl_only_re.match(txt)
                         if mh and cal and peaks:
+                            # 面板底部 25% 可能是标准卡片棒/hkl 标注，不当作样品峰位标签修改
+                            if frame is not None:
+                                ftop, fbot = frame["bbox"][1], frame["bbox"][3]
+                                if t["y"] > ftop + 0.75 * (fbot - ftop):
+                                    continue
                             val = px2val(t["center_x"], cal)
                             if val is None:
                                 continue

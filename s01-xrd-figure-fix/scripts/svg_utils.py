@@ -291,6 +291,7 @@ class SvgDoc:
         self.index = {}
         self._abs_cache = {}
         self._build(self.root, None)
+        self.css_rules = self._parse_css()
         self.width = self._num(self.root.get("width"), 0) or self._num(self.root.get("viewBox", "0 0 0 0").split()[2] if self.root.get("viewBox") else 0, 0)
         self.height = self._num(self.root.get("height"), 0) or self._num(self.root.get("viewBox", "0 0 0 0").split()[3] if self.root.get("viewBox") else 0, 0)
         if not self.width or not self.height:
@@ -301,6 +302,39 @@ class SvgDoc:
                 if len(parts) == 4:
                     self.width, self.height = parts[2], parts[3]
         self.all_nodes = list(self.index.keys())
+
+    def _parse_css(self):
+        rules = []
+        for el in self.root.iter():
+            if local(el.tag) != "style" or not el.text:
+                continue
+            txt = re.sub(r"/\*.*?\*/", "", el.text, flags=re.S)
+            for m in re.finditer(r"([^{}]+)\{([^{}]*)\}", txt):
+                decl = parse_style(m.group(2))
+                for sel in m.group(1).split(","):
+                    sel = sel.strip()
+                    if not sel or sel.startswith("@"):
+                        continue
+                    token = sel.split()[-1]
+                    if token.startswith("."):
+                        rules.append(("class", token[1:], decl))
+                    elif token.startswith("#"):
+                        rules.append(("id", token[1:], decl))
+                    elif re.match(r"^[a-zA-Z][a-zA-Z0-9_-]*$", token):
+                        rules.append(("tag", token.lower(), decl))
+        return rules
+
+    def _css_decls(self, node):
+        out = {}
+        if not getattr(self, "css_rules", None):
+            return out
+        classes = set((node.get("class") or "").split())
+        nid = node.get("id")
+        t = local(node.tag).lower()
+        for typ, key, decl in self.css_rules:
+            if (typ == "class" and key in classes) or (typ == "id" and nid == key) or (typ == "tag" and key == t):
+                out.update(decl)
+        return out
 
     @staticmethod
     def _num(v, default=0.0):
@@ -327,6 +361,9 @@ class SvgDoc:
                 return style[name], node
             if node.get(name) is not None:
                 return node.get(name), node
+            css = self._css_decls(node)
+            if name in css:
+                return css[name], node
             if not inherited:
                 break
             node = self.parent.get(node)

@@ -53,7 +53,8 @@ def note(msg):
 # ==========================================================================
 _PAIR_KEYS = ["figure_size", "physical_size", "size_mm", "size_cm", "size_in", "size_inches",
               "dimensions", "output_size", "page_size", "canvas_size", "figure_dimensions",
-              "target_size", "image_size", "artwork_size", "figure_size_mm", "figure_size_in"]
+              "target_size", "image_size", "artwork_size", "figure_size_mm", "figure_size_in",
+              "figsize", "fig_size", "figsize_in", "figure_inches", "target_figsize"]
 
 
 def _container_for(spec_data, names):
@@ -116,6 +117,7 @@ def resolve_requirements(data, spec_path: str = ""):
     width_v = take("width", ["width_mm", "figure_width_mm", "physical_width_mm", "size_width_mm",
                              "image_width_mm", "width_cm", "figure_width_cm", "width_in",
                              "figure_width_in", "width_inches", "figure_width_inches",
+                             "width_inch", "figure_width_inch", "fig_width", "fig_width_in",
                              "figure_width", "physical_width"])
     height_v = take("height", ["height_mm", "figure_height_mm", "physical_height_mm",
                                "size_height_mm", "image_height_mm", "height_cm",
@@ -124,11 +126,12 @@ def resolve_requirements(data, spec_path: str = ""):
                                "figure_height", "physical_height"])
     width_key = s.find(["width_mm", "figure_width_mm", "physical_width_mm", "size_width_mm",
                         "width_cm", "figure_width_cm", "width_in", "figure_width_in",
-                        "width_inches", "figure_width_inches", "figure_width",
-                        "physical_width"])[1] or ""
+                        "width_inches", "figure_width_inches", "width_inch", "figure_width_inch",
+                        "fig_width", "fig_width_in", "figure_width", "physical_width"])[1] or ""
     height_key = s.find(["height_mm", "figure_height_mm", "physical_height_mm",
                          "size_height_mm", "height_cm", "figure_height_cm", "height_in",
                          "figure_height_in", "height_inches", "figure_height_inches",
+                         "height_inch", "figure_height_inch", "fig_height", "fig_height_in",
                          "figure_height", "physical_height"])[1] or ""
     if width_v is None or height_v is None:
         pair, ppath, pkey = _container_for(data, _PAIR_KEYS)
@@ -184,6 +187,7 @@ def resolve_requirements(data, spec_path: str = ""):
     # ---- 字体 ----
     font_v = take("font", ["font", "font_family", "font_name", "required_font",
                            "font_families", "fonts", "typeface", "family"])
+    font_dict = font_v if isinstance(font_v, dict) else None
     if isinstance(font_v, str):
         font_v = [x.strip() for x in re.split(r"[,;/，、]", font_v) if x.strip()]
     elif isinstance(font_v, (list, tuple)):
@@ -195,6 +199,11 @@ def resolve_requirements(data, spec_path: str = ""):
                      "font_embed", "embedding", "subset_fonts", "font_subset"])
     if fv is None:
         fv, fp = s.find(["embedded_font", "embed"])
+    if fv is None and font_dict is not None:
+        for k in ("embed", "embedded", "embed_font", "font_embed", "embed_fonts", "required"):
+            if k in font_dict:
+                fv = font_dict[k]
+                break
     req["font_embed"] = fv
     if fp:
         s.used.add(fp)
@@ -220,15 +229,22 @@ def resolve_requirements(data, spec_path: str = ""):
                                                      "all_line_width_pt"]))
     req["min_line_width_pt"] = as_dpi(take("min_line_width", [
         "min_line_width_pt", "min_line_width", "min_linewidth", "line_width_min",
-        "minimum_line_width", "min_stroke_width", "min_line_width_mm"]))
+        "minimum_line_width", "min_stroke_width", "min_line_width_mm", "min_width_pt",
+        "min_width", "minimum_linewidth", "line_width_min_pt"]))
     # 单位若是 mm 则换算为 pt
     mlw_key = s.find(["min_line_width_pt", "min_line_width", "min_linewidth", "line_width_min",
-                      "minimum_line_width", "min_stroke_width", "min_line_width_mm"])[1] or ""
+                      "minimum_line_width", "min_stroke_width", "min_line_width_mm",
+                      "min_width_pt", "min_width", "minimum_linewidth", "line_width_min_pt"])[1] or ""
     if req["min_line_width_pt"] is not None and ("mm" in mlw_key or "inch" in mlw_key):
         req["min_line_width_pt"] = req["min_line_width_pt"] * 72.0 / 25.4
     req["min_font_size_pt"] = as_dpi(take("min_font_size", [
         "min_font_size_pt", "min_font_size", "min_fontsize", "minimum_font_size",
-        "font_size_min", "min_text_size_pt"]))
+        "font_size_min", "min_text_size_pt", "min_size", "minimum_size"]))
+    if req["min_font_size_pt"] is None and font_dict is not None:
+        for k in ("min_size", "minimum_size", "min", "min_font_size"):
+            if k in font_dict:
+                req["min_font_size_pt"] = as_dpi(font_dict[k])
+                break
 
     # ---- 文件大小上限 ----
     size_v = None

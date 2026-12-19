@@ -798,6 +798,10 @@ def _capacity_like(hl):
         return False
     if any(k in hl for k in ("capacity", "容量")):
         return True
+    if re.search(r"(?<![a-z])cap(?![a-z])", hl):
+        return True
+    if re.search(r"(?<![a-z])q[_\-]?(dis|chg|dchg|discharge|charge|d|q)(?![a-z])", hl):
+        return True
     if hl in ("cap", "q", "q_mah", "q_mah_g", "charge_cap", "discharge_cap", "chg_cap", "dis_cap"):
         return True
     if re.match(r"^(q|cap)[_\-]?(chg|dis|charge|discharge|dchg)?[_\-]?(mah|ah|g)?$", hl):
@@ -814,7 +818,8 @@ def classify_header(h):
     if _capacity_like(hl):
         # 工步列可能叫 charge_discharge capacity? 不太可能；容量列优先
         return ("capacity", {"header": h, "raw": hl})
-    if any(k in hl for k in ("cycle", "循环", "圈")) or re.match(r"^(n|no\.?|index|idx)$", hl):
+    if any(k in hl for k in ("cycle", "循环", "圈")) or re.match(r"^(n|no\.?|index|idx)$", hl) \
+            or re.search(r"(?<![a-z])cyc(?![a-z])", hl):
         return ("cycle", None)
     if any(k in hl for k in ("voltage", "电压", "potential", "电位")) or hl in ("v", "volt", "volts", "e"):
         return ("voltage", None)
