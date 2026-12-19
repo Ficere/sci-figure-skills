@@ -14,6 +14,10 @@ pixel edits) and degrade gracefully where possible.
 | `figure-text-correction-bilingual-typesetting` | [`g04-text-localize`](g04-text-localize) | Correct labels/units/symbols and typeset long or Chinese–English bilingual labels (wrap, shrink, fit) with per-label verification in `labels_check.json` |
 | `research-figure-reading` | [`research-reading-02-figure-parsing`](research-reading-02-figure-parsing) | Research Reading 02: parse supplied figures and literal source tables — figure types (photo/schematic/plot/spectrum/micrograph), axis scale/ticks/units (stated vs not stated), legend/series/points/error bars/features, pixel↔value calibration (linear/log), verbatim table fidelity, typed claims (direct_read/inferred/cannot_determine), unprovided figures listed as gaps only |
 
+| `scientific-artwork-export-preflight` | [`s06-export-preflight`](s06-export-preflight) | Export matplotlib artwork per requirements to TIFF/PDF/EPS and preflight the real file (size/DPI/colour/compression/font embed/transparency/line width/file size/legibility); `preflight.json` + `result.json` |
+| `battery-charge-discharge-cycling-plot` | [`s02-battery-cycling`](s02-battery-cycling) | Battery cycling figures from CSV + JSON config: charge/discharge step recognition, specific-capacity unit conversion, cycle numbering, retention baseline, CE definition, missing-data handling; `figure.svg` + `result.json` |
+| `xrd-figure-audit-repair` | [`s01-xrd-figure-fix`](s01-xrd-figure-fix) | Audit and repair two-panel XRD figure packages against `data.json` (peak labels/hkl, PDF card numbers, sample names, legend colours), never touching curve geometry; `figure.svg` + re-exported `figure.png` + `issues.json` |
+
 Each package includes a `SUBMISSION.md` (好任务/好作品/好效果), a synthetic
 `scripts/selfcheck.py` end-to-end test, and `reference/quality_checklist.md`.
 No test-case answers are included; every label, relation and edit is supplied

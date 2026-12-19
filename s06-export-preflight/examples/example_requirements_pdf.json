@@ -1,0 +1,14 @@
+{
+  "case_id": "SYN-S06-PDF",
+  "file_name": "figure_s6.pdf",
+  "format": "PDF",
+  "width_mm": 120,
+  "height_mm": 80,
+  "dpi": 600,
+  "color_mode": "RGB",
+  "font": "DejaVu Sans",
+  "embed_font": true,
+  "transparent": true,
+  "min_line_width_pt": 0.5,
+  "max_file_size_kb": 2048
+}

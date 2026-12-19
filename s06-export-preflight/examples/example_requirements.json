@@ -1,0 +1,15 @@
+{
+  "case_id": "SYN-S06-TIFF",
+  "file_name": "figure_s6.tiff",
+  "format": "TIFF",
+  "width_mm": 85,
+  "height_mm": 60,
+  "dpi": 300,
+  "color_mode": "RGB",
+  "compression": "LZW",
+  "font": "DejaVu Sans",
+  "embed_font": true,
+  "transparent": false,
+  "min_line_width_pt": 0.5,
+  "max_file_size_kb": 4096
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "SYN-S06-EPS",
+  "file_name": "figure_s6.eps",
+  "format": "EPS",
+  "width_mm": 90,
+  "height_mm": 60,
+  "dpi": 600,
+  "color_mode": "CMYK",
+  "font": "DejaVu Sans",
+  "embed_font": true,
+  "transparent": false,
+  "min_line_width_pt": 0.5,
+  "max_file_size_kb": 4096
+}

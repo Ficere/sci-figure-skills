@@ -1,0 +1,12 @@
+{
+  "case_id": "SYN-S02-A",
+  "active_mass": 2.5,
+  "active_mass_unit": "mg",
+  "target_cycle": 10,
+  "retention_baseline": 1,
+  "capacity_type": "discharge",
+  "ce_definition": "discharge/charge",
+  "figure_width": 1600,
+  "missing_policy": "gap",
+  "profile_cycles": [1, 5, 10]
+}
