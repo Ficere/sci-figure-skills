@@ -1,0 +1,243 @@
+{
+ "case_id": "selfcheck-line",
+ "status": "completed",
+ "image": {
+  "path": "work/selfcheck/case_line/input/figure.png",
+  "width": 900,
+  "height": 640,
+  "decoder": "stdlib-png",
+  "format": "PNG"
+ },
+ "meta_keys": [
+  "case_id",
+  "series",
+  "x_axis",
+  "y_axis"
+ ],
+ "frame": {
+  "x0": 117.25,
+  "y0": 69.25,
+  "x1": 849.75,
+  "y1": 561.75,
+  "source": "auto"
+ },
+ "background": "#ffffff",
+ "calibration": {
+  "x": {
+   "scale": "linear",
+   "method": "detected_ticks",
+   "a": 0.01370533091307938,
+   "b": -1.6390907164775363,
+   "residual": 0.0032647712731428413,
+   "frame_values": [
+    -0.03214066691897921,
+    10.007014226911666
+   ],
+   "pixel_span": [
+    117.25,
+    849.75
+   ],
+   "tick_pairs": [
+    [
+     119.5,
+     0.0
+    ],
+    [
+     265.5,
+     2.0
+    ],
+    [
+     411.5,
+     4.0
+    ],
+    [
+     557.5,
+     6.0
+    ],
+    [
+     703.5,
+     8.0
+    ],
+    [
+     849.0,
+     10.0
+    ]
+   ],
+   "detected_ticks": [
+    119.5,
+    265.5,
+    411.5,
+    557.5,
+    703.5,
+    849.0
+   ]
+  },
+  "y": {
+   "scale": "linear",
+   "method": "detected_ticks",
+   "a": -0.2042303438225038,
+   "b": 114.24746232749598,
+   "residual": 0.04866174007928237,
+   "frame_values": [
+    -0.47893331479552614,
+    100.10451101778759
+   ],
+   "pixel_span": [
+    561.75,
+    69.25
+   ],
+   "tick_pairs": [
+    [
+     559.5,
+     0.0
+    ],
+    [
+     461.5,
+     20.0
+    ],
+    [
+     363.5,
+     40.0
+    ],
+    [
+     265.5,
+     60.0
+    ],
+    [
+     167.5,
+     80.0
+    ],
+    [
+     70.0,
+     100.0
+    ]
+   ],
+   "detected_ticks": [
+    70.0,
+    167.5,
+    265.5,
+    363.5,
+    461.5,
+    559.5
+   ]
+  }
+ },
+ "ticks_detected": {
+  "x": [
+   119.5,
+   265.5,
+   411.5,
+   557.5,
+   703.5,
+   849.0
+  ],
+  "y": [
+   70.0,
+   167.5,
+   265.5,
+   363.5,
+   461.5,
+   559.5
+  ]
+ },
+ "palette_peaks": [
+  {
+   "color": "#d6292a",
+   "count": 2119
+  },
+  {
+   "color": "#282828",
+   "count": 1785
+  },
+  {
+   "color": "#1f77b4",
+   "count": 1352
+  },
+  {
+   "color": "#297db6",
+   "count": 687
+  },
+  {
+   "color": "#9bc2dc",
+   "count": 219
+  },
+  {
+   "color": "#e36f70",
+   "count": 205
+  },
+  {
+   "color": "#eda4a4",
+   "count": 186
+  },
+  {
+   "color": "#629ec9",
+   "count": 162
+  },
+  {
+   "color": "#f5d3d3",
+   "count": 105
+  },
+  {
+   "color": "#cde0ee",
+   "count": 75
+  }
+ ],
+ "series": [
+  {
+   "name": "A",
+   "type": "line",
+   "color": "#1f77b4",
+   "match_color": "#1f77b4",
+   "points": 728,
+   "bars": 0,
+   "stats": {
+    "components": 1,
+    "kept": 1,
+    "dropped": 0
+   }
+  },
+  {
+   "name": "B",
+   "type": "line",
+   "color": "#d62728",
+   "match_color": "#d6292a",
+   "points": 728,
+   "bars": 0,
+   "stats": {
+    "components": 1,
+    "kept": 1,
+    "dropped": 0
+   }
+  }
+ ],
+ "legend_boxes": [
+  [
+   696,
+   88,
+   738,
+   123
+  ]
+ ],
+ "legend_location": "upper right",
+ "excluded_boxes": [],
+ "grid_lines": {
+  "rows": [],
+  "cols": []
+ },
+ "svg_stats": {
+  "text_elements": 16,
+  "vector_elements": 19,
+  "raster_embedded": false,
+  "bytes": 21627
+ },
+ "warnings": [],
+ "limitations": [
+  "Recovered values are estimates read from the raster image; they are not the original measurements.",
+  "Axes, colours and legend are reconstructed from meta.json and the image; typography/fonts may differ from the original plotting software."
+ ],
+ "timing_sec": 0.33,
+ "skill": {
+  "name": "curve-image-digitizer",
+  "version": "1.0"
+ }
+}

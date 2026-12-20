@@ -1,0 +1,47 @@
+{
+ "case_id": "selfcheck-line",
+ "x_axis": {
+  "label": "time (s)",
+  "scale": "linear",
+  "ticks": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "range": [
+   0,
+   10
+  ]
+ },
+ "y_axis": {
+  "label": "signal",
+  "scale": "linear",
+  "ticks": [
+   0,
+   20,
+   40,
+   60,
+   80,
+   100
+  ],
+  "range": [
+   0,
+   100
+  ]
+ },
+ "series": [
+  {
+   "name": "A",
+   "color": "#1f77b4",
+   "type": "line"
+  },
+  {
+   "name": "B",
+   "color": "#d62728",
+   "type": "line"
+  }
+ ]
+}
