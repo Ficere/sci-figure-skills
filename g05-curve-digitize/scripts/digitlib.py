@@ -1892,21 +1892,18 @@ def _guess_contract_file(field, files):
             or "chart" in s or "image" in s or "fig" in s):
         if "figure.svg" in files:
             return "figure.svg"
-    if "report" in s or "detail" in s or "log" in s or "info" in s or "diagnostic" in s:
+    if ("report" in s or "detail" in s or "log" in s or "info" in s
+            or "diagnostic" in s or "summary" in s or "stat" in s or "metric" in s
+            or "check" in s):
         if "digitize_report.json" in files:
             return "digitize_report.json"
     return None
 
 
 def build_result(case_id, spec, out_dir, files, status, summary, limitations, errors=None):
+    """Assemble result.json: case_id + contract fields + status/summary/limits."""
     contract = spec.get("output_contract") or {}
-    result = {
-        "case_id": case_id,
-        "status": status,
-        "skill": {"name": SKILL_NAME, "version": SKILL_VERSION},
-        "outputs": {"data_csv": "data.csv", "figure_svg": "figure.svg",
-                    "report": "digitize_report.json"},
-    }
+    mapped = {}
     for field, cspec in contract.items():
         val = None
         required = None
@@ -1918,27 +1915,44 @@ def build_result(case_id, spec, out_dir, files, status, summary, limitations, er
         if val is None:
             val = _guess_contract_file(field, files)
         else:
-            base = os.path.basename(str(val))
+            val = str(val)
+            base = os.path.basename(val)
             if base in files:
-                val = base
-            elif str(val) in files:
-                pass
+                # keep the contract's own value (filename or absolute path)
+                if val not in files and not os.path.isabs(val):
+                    val = base
             else:
-                g = _guess_contract_file(field, files) or _guess_contract_file(str(val), files)
+                g = _guess_contract_file(field, files) or _guess_contract_file(val, files)
                 if g:
                     val = g
-        result[field] = val
-        if required is True and val and val not in files:
+        mapped[field] = val
+        if required is True and val and os.path.basename(str(val)) not in files:
             errors = errors if errors is not None else []
             errors.append("required contract artifact missing: %s -> %s" % (field, val))
-    result.setdefault("data_csv", "data.csv")
-    result.setdefault("figure_svg", "figure.svg")
-    result["files"] = sorted(files)
-    result["absolute_paths"] = {f: str(Path(out_dir) / f) for f in sorted(files)}
-    result["summary"] = summary
-    result["limitations"] = limitations
+    result = {
+        "case_id": case_id,
+        "status": status,
+        "skill": {"name": SKILL_NAME, "version": SKILL_VERSION},
+        "outputs": {"data_csv": "data.csv", "figure_svg": "figure.svg",
+                    "report": "digitize_report.json"},
+        "data_csv": "data.csv",
+        "figure_svg": "figure.svg",
+        "files": sorted(files),
+        "absolute_paths": {f: str(Path(out_dir) / f) for f in sorted(files)},
+        "summary": summary,
+        "limitations": list(limitations),
+    }
     if errors:
         result["errors"] = errors
+    for field, val in mapped.items():
+        if field == "case_id":
+            # case_id is authoritative; keep ours (from case.json/meta/image name)
+            if not result.get("case_id") and val:
+                result["case_id"] = val
+            continue
+        if field in result and field not in ("data_csv", "figure_svg"):
+            result["recovery_" + field] = result[field]
+        result[field] = val
     return result
 
 

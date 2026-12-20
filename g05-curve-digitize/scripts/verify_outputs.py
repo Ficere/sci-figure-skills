@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -200,8 +201,23 @@ def main():
             got = res.get(field)
             if required:
                 ok("contract field %r mapped" % field, got is not None, got)
-            if got and got in ("data.csv", "figure.svg", "digitize_report.json"):
-                ok("contract file %r exists" % got, (out / got).exists())
+            if got:
+                base = Path(str(got)).name
+                if base in ("data.csv", "figure.svg", "digitize_report.json"):
+                    ok("contract file %r exists" % got, (out / base).exists())
+                else:
+                    ok("contract file %r mapped to an output file" % got,
+                       (out / base).exists())
+        # also check absolute contract paths as given
+        for field, cspec in contract.items():
+            val = None
+            if isinstance(cspec, dict):
+                val = cspec.get("value") or cspec.get("path") or cspec.get("file")
+            elif isinstance(cspec, str):
+                val = cspec
+            if val and os.path.isabs(str(val)):
+                ok("contract absolute path %r exists (or its file in outdir)" % val,
+                   Path(str(val)).exists() or (out / Path(str(val)).name).exists())
         files = res.get("files") or []
         for f in files:
             ok("listed output %r exists" % f, (out / f).exists())
